@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-11-28T20:29-03:00",
+ "atualizado": "2026-11-29T03:38-03:00",
  "wti": {
   "ultimo": 83.08,
   "var_abs": -0.6,
   "var_pct": -0.72,
   "semana_abs": -0.13,
   "semana_pct": -0.16,
-  "min_dia": 82.57,
-  "max_dia": 84.18
+  "min_dia": null,
+  "max_dia": null
  },
  "brent": {
   "ultimo": 90.84,
@@ -15,8 +15,8 @@
   "var_pct": 0.22,
   "semana_abs": -1.14,
   "semana_pct": -1.24,
-  "min_dia": 89.86,
-  "max_dia": 91.34
+  "min_dia": null,
+  "max_dia": null
  },
  "usd": {
   "ultimo": 5.543,
