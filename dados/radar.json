@@ -1,33 +1,63 @@
 {
- "atualizado": "2026-12-04T23:48-03:00",
+ "atualizado": "2026-12-05T14:50-03:00",
  "itens": [
   {
-   "tema": "trib",
-   "titulo": "Entrada em vigor da reforma tributária pode virar obstáculo para empresas em recuperação judicial",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3JTaE43ZDFxLTRuZlM1dlAxeFpBUGdTSTFEWDdia2NENmtjX09LWWxMRzNEZHFyTVRtSVJnSTZveHZvZXkzQ2RGbVRITV9HSHdfWl9pMTBNTDZzSUNmeVdFNVJuejVxdVNOdjhyUmVka1JfVGdYMk9QQlU0eDRfc0NEUkpKaVhfTldqQ2tWWVVDblNYbHhCMUt5R1RUZW82Z1dleHRPaExzNkhQ?oc=5",
-   "fonte": "Estadão",
-   "site": "estadao.com.br",
-   "publicado": "2026-12-04T21:19-03:00",
-   "repercute": 18,
+   "tema": "comb",
+   "titulo": "Agrocultura | Etanol de milho, tornado no RS e previsão do tempo | 05/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmxfWlgwTWVNOGxjV2hRaUp3UWxuODB1bnhTY1p0d2otYjBNNWpUY3AxSlZMcDlZU1M0NXNTbzZJMUg1aTJBM3U2SHRFNTVGT1NNRUNUUXdJZlRWWENheDUxSjhmODc2cU9hVVYtbWoxSGROTXFKTXprTE5DbWRDal9hbFNwTTREdWszeUdtenZsaENKTWdxWkpSYkZTZXNoU3U2SHg2WkZVNU9iTnVaNm0wSF9pZl94S3RTMnJoU3JnS28zUDkxLWdiWXJWcjl4ZGctMzd3?oc=5",
+   "fonte": "TV Cultura",
+   "site": "cultura.uol.com.br",
+   "publicado": "2026-12-05T12:59-03:00",
+   "repercute": null,
    "dado": null
   },
   {
+   "tema": "pag",
+   "titulo": "Caso Entrepay expõe brecha, e BC estuda registro de recebíveis 'rio acima'",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjFZdzE4MHRNTng5dHZURkt4cFpaNkZuN2lia3lwX285Y3BXeXNwMHZ1bmZQdVFucjhlamVDN29VcFZKZUZITHd5aXV0NnRib1ItWkFsUjBzdHFvdGVrR2FBcHhEWFhqcmNCOHRFZkVERklZWE11TVItRk5QRUJyQ3g2Tk1tM0RWQUJwTmxiVTFwTHAzXzhGeDZ2WGRHZXc0UTlZOWV2b2dvc1Z2MnlWeEdGZ2s?oc=5",
+   "fonte": "Finsiders Brasil",
+   "site": "finsidersbrasil.com.br",
+   "publicado": "2026-12-05T11:00-03:00",
+   "repercute": null,
+   "dado": "Banco Central"
+  },
+  {
    "tema": "comb",
-   "titulo": "Brasil recebe primeiro navio com etanol importado dos EUA",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybHJoQkpyaEFNMnhIejJUTk1yUU5yX19scWlYdGVSVklKMFFuazJPcFpkTW5kTVF1MzFfTEhRTDREb1FYOWV2cHlLZV9fUm9WbWhIdTFKZWs1eVFZdTJ5M1J6M3FjUjNWUW1F?oc=5",
-   "fonte": "CNN Brasil",
-   "site": "cnnbrasil.com.br",
-   "publicado": "2026-12-04T21:00-03:00",
+   "titulo": "Itaú, Petrobras e mais 2 ações são as preferidas de 5 casas; veja as recomendações para dezembro",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZjF0Ukl5MnhBeVE2QW9XTGtGc1Q4NmtYY1d3WUdEOHZIWUZNY0RpbS12ei1hMmktQk10ZUFObUhHQXk5RlFYNlg4YjhLVXJCckphRVc1STU2Y2RTcnFVb3l0MTU3VWVsOUh5RjF0NjhKcEN0YmxOWjJZNFhQbkU2V0VMOVloQ2M2R0VzbmhZa19yNEp4Y0MtWG0zQjRlM2JCRTlFbWhGRHk4YnpZbWVOa1diVDZHMU1aa1k3NmpEeVhhMHZIYUVnTTFleElUb1pGY1ZhaHotaTVCdGpsOFJ4NXhjMHRxUzl6RW50TQ?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-05T09:31-03:00",
    "repercute": null,
    "dado": null
   },
   {
    "tema": "trib",
-   "titulo": "Ministra Regina Helena Costa lança nova edição de obra sobre o Código Tributário Nacional",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVHRWbEd3aGRDYXllXzF2NDc4UnVRTnhYWDl5SmNoVzgzY2JKSFhkbjctelRKalZEMng5LXFRcHFwUkdRLTd2MEZtaVpOWlByN1o3ZmFlZTFNU2tfZDdKVmFPS2JiUkdUX3I2bVpnbjFCd1dtakJWNVVRU0dZNDVSV25RaUpTdWZIQkpvT0hTT2JSaldjU3lmeGlsQ2lRUHZkN0c5QWRZOWtrZDlTRmFSMQ?oc=5",
-   "fonte": "Consultor Jurídico",
-   "site": "conjur.com.br",
-   "publicado": "2026-12-04T20:50-03:00",
+   "titulo": "Entrada em vigor da reforma tributária pode virar obstáculo para empresas em recuperação judicial",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWowUk93b01KdjhnVXMtekFmM2pxQnBRQkY1d0VFVUxDQXh1VGhZQlJIX0twU2pZOGpTMXl3WGVhWmJYSFQySzJmcjBRRktQTElhWnN2OGlMcnl3R2VRTVU1TlZEeDJUN2pLaWxpTExOZlJoN2NhYVpFUDdwNnd1ZnZ0TFQ0QUpZbWJYQmRQQlZiTXJPSXc3eU1MYUM3Wll2MkHSAacBQVVfeXFMTzhYdmJQRVZwanlESlpqZFVWOGZxNURmY3lDREZNOVRNQUQybnllX05CZ0FZWjlTa1k3Smtxd3Z1ZmoxdGZHaGlqUFdfN3huU3NoMGdPSWp4b2t4dkE1YXA1dXhtM0NJUWg4T1d3TUdlLVU2MTV5V1ExU1YyRjExYUYyVG1IbXpGUnFxeTBWWDFfSjY3U0V0cjBneG9lT3FYdWZYMldRLWM?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-05T09:00-03:00",
+   "repercute": 15,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petrobras reajusta preço do querosene de aviação em 0,8%",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0x0NUwwci1xN1VpX1hPd01lcm9rZHNGaF9GN0lBUXc4bnlycnFyUzJCOWFCeXVybHJ1a3RDdFh0OGxDbE9YcEw5aDhnMVBRVFFfYThzYlpFM3ZlYWhseGJwVDdlM3VjejNVVWcyTFM2Y2tqRlBQc1N1WENQUkp1SnQ1LVhtWFcwSnNQdTNSRHZEdTJuM083cE1YeUJvd0dXWnlB?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-05T08:56-03:00",
+   "repercute": 8,
+   "dado": null
+  },
+  {
+   "tema": "pag",
+   "titulo": "Escolha os benefícios do seu cartão de crédito como Warren Buffett escolhia suas ações",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdURReE12LUpaY1l4b0VMX0I0TDMwdHdwS2hSWFJBM3A2U29mOFktTzFKSE1DZW9raTRQVjhQWnhfZ052NlAwOUlqMmVIVV9qZ0Fvanl2cng0dnlabW9OSk00UGRFel9TVS1Cd2NrRE9FUFUtZm1OVlhmWHlKbzJ0R3pKWElKNF91QXBBUGdDWkdHNExzN1VPVVhRX25JQVYzbDJrYXAwYlVWM3p0cm83SDhKbXB0MTd6czlSZzVvU2Z1X2V0Q0UyWU9MeXhZWHY1MmdyWGwtZ1pOc0VlRzhFMUxTV0k1U1k?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-05T07:03-03:00",
    "repercute": null,
    "dado": null
   },
@@ -43,18 +73,8 @@
   },
   {
    "tema": "comb",
-   "titulo": "Petróleo tem queda em pregão de menor liquidez e com excedente de oferta em foco",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTml4bGdxNzhQYUE1VWN3bkRrNnpLMDRCQUJYdkxLRGRHb2FRNHI3N3MyT3VuNlAwSTFNT3hGTUhGRmhaUzBIY0otcG9NUkt5X2FkM2dab1lkTF9TWERLRmhPUDAxWW9MS1Bqb05UWlQ2Zm05VjNfSHhuT3FmamN0THlPMHFndTJpLTRTUGJWSVlCX0NMb3lmYVZ4VzA4M0J5UTJTWGRyYTRvWXFQa1B3VUFfNEQ1ODNGREJtbjZuYVNCV1pKQkNDZWFoWDBub2RCbnhVd9IB4wFBVV95cUxNWW5VR21YVUhydGFMc0ZDTWRyazRDVGpScm5EbmRLeXp1TjBqS2lhWHFTNnAwN0lLTTk4cWQ3TVhVSTNIYTIxRExiTEJockhnYlFqOEtqN21ROU5GMmtnMlVoRHVMTjNXWC0ta3poU1JpVTZZNXdYV0M2eEpnV1dBcGxxMDNzZG9tZnU1NXFmSXpoSENOMXpQT01rODJ6SWdKVUJJemhfa0tua0ZTYnpVZWQ0NzFyRXVrbWwzaWs2azk1VUhDN3RWanpOSG5HalV0VEJUX2plbUpPMndjRWEzVGlQaw?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-04T17:30-03:00",
-   "repercute": 6,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Queda do preço açúcar e alta do petróleo favorecem etanol brasileiro",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSndRZjJNRnRMakdPbjdoaVRXOHBGRVFsTkVWVGczT09ybnhqVC1lMUo1bG8xRjd6TEhIQ2JRc1dPemJnMmRWSkN2clpHUWVzbHNrcWNfNDFVdFpndGg1eWdsYmxKVjlVYXByR3ZEWG5TcFhoWmFldWs0clY4cHZscnBKZkV3Y3F5Ulh3emVBTGxmN3VWYjV1MjY5b25EMUsxd1V6R2VXbmU1UmhtT0d0aVBhT3JqRGkyOVFlS1p3WXRuUQ?oc=5",
+   "titulo": "IMO reconhece etanol de cana como alternativa para navegação",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGphRHdNbXFTSDBFeEhvSk45RFBhTXAtYVlmc1U0Z3d6Z3gxZE9Ndk1rZWNobkt3emV1NWZhUlZKVHlBbWNSdkZrWlJwVG9yMjhZNmI3UjhucEtkSUR2eXJiU0FaLUhMc2NzSUVkaDBseXhSX01GX3BJb1JyNXA1Q1RObHo0VzBhZ2o4bHU1a2NqUHZ3c1N0MGlCUQ?oc=5",
    "fonte": "CNN Brasil",
    "site": "cnnbrasil.com.br",
    "publicado": "2026-12-04T17:04-03:00",
@@ -62,32 +82,12 @@
    "dado": null
   },
   {
-   "tema": "comb",
-   "titulo": "Gasolina mantém preço médio de R$ 6,47 na primeira semana de dezembro, aponta ANP",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkdJSDFfM21WYmQ2TFdTS0luQjRtZUUtOVVib0NxNjczNDNLbkc1dU9hc0hfOGR4RFp4d0FraVgxMTVBMm9kY05HclhSSDBuNGNxYVlHU0xNeHZWNmgwYjlUWEo5d0hwdG5iN2tRLUFGM0xLMUdmTjFTcVJ4YTFiRUY3ekRfbTMzb2hNakwwVW43dS0wTjZwaTlBU2NFOUhFQ2RBLWlQT29QajdPalc4WWlBVQ?oc=5",
-   "fonte": "Times Brasil | CNBC",
-   "site": "timesbrasil.com.br",
-   "publicado": "2026-12-04T17:00-03:00",
-   "repercute": null,
-   "dado": "ANP"
-  },
-  {
-   "tema": "pag",
-   "titulo": "Banco Central alerta empresas sobre restrições ao modelo de Crypto as a Service",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGZ4NDFpbHowNE5CbVlFdlhxTzZDOWdMQkg1YkVJR19OWWpYUnNLd0VaYXViWU9WTmNfcThKTjhkVEwxZjl6STFhb2R5OFBfSE5Ja3cxU0haSkdBZGtUQnhwYXpMcUlhdFJUaTNadFR1OE9BV1p0Yk5fMHMwejFlYkRzSEtlR0FTazFreU5xUFVTNzBCZXpOUFlzTEtHZWZYZ1RnYUdiUWNpRFVpalA0WTd4RHNNQdIBuwFBVV95cUxQOHlUdXBrV0ZBd1docmZyVUdMWmNrN2pDRlQ0V2VQQVFXa1VQZlptLTFNRkYwbTVSaC1mYzFtSUhkTlJwOXpuZTNFd1RfaGlRTlFvcUF3T3dhT2FJc2w5a01Cc0VOWk00RGxqdWl2WC1mUHRKRDgxeDFxRjBOUnNncEVUa3B2VGgySXBvTDIzeEFoSWpUbFZBN1hfdmdVdUZkeGpBWWFpYjVDTXFxckVKVzVQdjhTUDBMeUZV?oc=5",
-   "fonte": "Portal do Bitcoin",
-   "site": "portaldobitcoin.uol.com.br",
-   "publicado": "2026-12-04T11:19-03:00",
-   "repercute": null,
-   "dado": "Banco Central"
-  },
-  {
-   "tema": "pag",
-   "titulo": "México aprova novas regras para redes de adquirência",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SNDNRUDhLeVVyc3NZRkg5R1l3aXRVa09jcVpwTFJoa052LXVtVlBJY3dvd0JsOWxtMC1vYUNWWmk0T040bncxTzlGRVk1NVJiT1EwSzN5WjFRNnRlWkJHTHE3YkpxcFZKVXJJbEpzbWgwMEF6MmZ0TA?oc=5",
-   "fonte": "Mobile Time",
-   "site": "mobiletime.com.br",
-   "publicado": "2026-12-04T10:03-03:00",
+   "tema": "trib",
+   "titulo": "Empresas podem ficar livres de multas apesar de erros com IBS e CBS em 2027. Veja como",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tR1RSbk44MGxsRFVXdzdZTkpnZkV2RXRiSmtsUWtmVHlSMEwwbXhoeUFGdVNINlZWX1IwVG5CWkJGdnc5QlF6bXlMNmV0dExaMC11VEJfLVIwSXZSbHVSemwyTkcxdldVZjh5d0I0Qlo2ZEFUUk14ckpFWmF1UdIBgwFBVV95cUxPLVNoc2VaN1o0NzBqZmpSX0dXVVVhaUw5eTFvdWhSTnFBZjVlZ0RzT0lrT2VhMktYUFNteThUOFp3UEM4cVFTcTBWZFJqTTdtbGRaTlh6N3llbm1VUlRHbm9tM3gyUGtubUxxRnZHTWVrRG9nZTFIdUxFZTR0aGxwVmxYNA?oc=5",
+   "fonte": "InvestNews",
+   "site": "investnews.com.br",
+   "publicado": "2026-12-04T16:18-03:00",
    "repercute": null,
    "dado": null
   }
