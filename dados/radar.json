@@ -1,6 +1,36 @@
 {
- "atualizado": "2026-12-06T03:49-03:00",
+ "atualizado": "2026-12-06T14:43-03:00",
  "itens": [
+  {
+   "tema": "trib",
+   "titulo": "O preço da cesta básica vai cair com a reforma tributária? Entenda",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzE3RVZkR24yYVJVeW1aWnRfclBQTmlCaktPMkVkT3JnUXFCaWhtYktyLVpHeUh3dVhGOHJJalJUeENqQnVlcUlGRDVBTWJnX2lFYml3SGNLNk9pWlU5U3UxdkJRVlhxVW5XTmhNaDEwR2F0cmY2LU5zZDhYZmN6bWFLcVNQUHBSVnBKeXhHVmRiaHU0NW1fZlAyakZNSUp2eGlZMUg2clE?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-06T09:00-03:00",
+   "repercute": 11,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Organização marítima reconhece etanol brasileiro para abastecimento de navios",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSmFMWmxvWnp0UE1CMlM1YTg5c0U1U05maWQxdVdVaFNXdmZGaHVUZXdKWjNiWGVnR0hGVHpDRHQyZlhuc2h0dmVaT0l4X0huWjZVQlVMXzIyQlRSV3JrVE95SWJLbEFaQ2pDOF85N0tHckNpQ0VoUEhqLVJ2a3dUU01DYnBOZVNsQ3VCRVlyWVRMNUVGRzAwSlhXOU9maVZxa2M2ZzdmZDl2TDdYN0lHQzRqX0FMNnpjRlRlb0ZCYkR6ck43Ti1MNEt5RW1SSERIN1o3dTRXMA?oc=5",
+   "fonte": "Correio do Povo",
+   "site": "correiodopovo.com.br",
+   "publicado": "2026-12-06T08:05-03:00",
+   "repercute": 3,
+   "dado": null
+  },
+  {
+   "tema": "pag",
+   "titulo": "Pix: Veja dicas de como empreendedores podem aproveitar melhor a ferramenta",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOFpyN2JUdXZmR1NWWDBTcmJDYkRVYjFVcU9EWm5oc1c0RXdQREwzSFp2RXFJb0YtQ3UycDlrMjJhcWN4cDVYWHFfR3NicHIyTkp0LU8wd2t0ZGlxeW4zS1RRUlVvWTI5bmJFWkdCb3RqV2VfYWJHYTFaNHphbFdRR1liREpFejZNSTRVS0RPMXQwZ2Z0NjhJejM5cVZ1LUhGbGQ2UU5vT1JRVHdoWTZSMExBNTR2NkpVTGdwNzJScl9DMW04djhNX1M3VnpaTjFHeWF2V3l4YUNCb0pvcVh4czM5d1Rtdw?oc=5",
+   "fonte": "CNN Brasil",
+   "site": "cnnbrasil.com.br",
+   "publicado": "2026-12-06T08:00-03:00",
+   "repercute": null,
+   "dado": null
+  },
   {
    "tema": "comb",
    "titulo": "Petrobras reajusta preço do querosene de aviação em 0,8%",
@@ -8,7 +38,7 @@
    "fonte": "Estadão",
    "site": "estadao.com.br",
    "publicado": "2026-12-06T00:44-03:00",
-   "repercute": 7,
+   "repercute": 5,
    "dado": null
   },
   {
@@ -32,16 +62,6 @@
    "dado": null
   },
   {
-   "tema": "comb",
-   "titulo": "IMO reconhece etanol de cana como alternativa para navegação",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGphRHdNbXFTSDBFeEhvSk45RFBhTXAtYVlmc1U0Z3d6Z3gxZE9Ndk1rZWNobkt3emV1NWZhUlZKVHlBbWNSdkZrWlJwVG9yMjhZNmI3UjhucEtkSUR2eXJiU0FaLUhMc2NzSUVkaDBseXhSX01GX3BJb1JyNXA1Q1RObHo0VzBhZ2o4bHU1a2NqUHZ3c1N0MGlCUQ?oc=5",
-   "fonte": "CNN Brasil",
-   "site": "cnnbrasil.com.br",
-   "publicado": "2026-12-05T19:30-03:00",
-   "repercute": 4,
-   "dado": null
-  },
-  {
    "tema": "pag",
    "titulo": "Painel: Restaurantes acusam empresas de vale-refeição de descumprirem decreto e cobrar altas taxas",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUsyZDZBM2g1ejVRcEEtZzdBS2QzdzBDbFdfNmxlOG9HWlJ3eU9pWFFvUDdBanJsSTRROUFWYzVCU0xlRUdVZV90RllsSTB0b045c1pvZHVURFhlenctY292LV83UVJQU2swRGxmTzdkRzU1WHNZWktXVkI2NXdVSExEZVhKNW9fX0lnVS1pVk1GajVHVV9oYldnckFtNU1Od0JHeXVlb0d4T0E5ZElVdTBlREJTcTBBdEF2NklHcE5wT0ZrT2dzcTJjWU5pNWJvcXVsbWFwbUZDMWhoaE9aVmFmMA?oc=5",
@@ -60,26 +80,6 @@
    "publicado": "2026-12-05T16:53-03:00",
    "repercute": null,
    "dado": "ANP"
-  },
-  {
-   "tema": "comb",
-   "titulo": "Agrocultura | Etanol de milho, tornado no RS e previsão do tempo | 05/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmxfWlgwTWVNOGxjV2hRaUp3UWxuODB1bnhTY1p0d2otYjBNNWpUY3AxSlZMcDlZU1M0NXNTbzZJMUg1aTJBM3U2SHRFNTVGT1NNRUNUUXdJZlRWWENheDUxSjhmODc2cU9hVVYtbWoxSGROTXFKTXprTE5DbWRDal9hbFNwTTREdWszeUdtenZsaENKTWdxWkpSYkZTZXNoU3U2SHg2WkZVNU9iTnVaNm0wSF9pZl94S3RTMnJoU3JnS28zUDkxLWdiWXJWcjl4ZGctMzd3?oc=5",
-   "fonte": "TV Cultura",
-   "site": "cultura.uol.com.br",
-   "publicado": "2026-12-05T12:59-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Reforma tributária: cooperativas consideram decreto uma ameaça a 29 milhões de pessoas cooperadas",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPby1ZOXBjV25xcmZ1eDJiaTRmQklaWTNJSG42NVJjX2pZQ0RZMV80UXZ0U251Zng5dENIUGFxWGFSVWRkdjFWd2J4bnl0VUpXa3hMWXppdFJzRzMyUGJ4MThkNFAyQUh1dWZmNUp2M3YyZzE4aGRaNG1lUTQ5SjFqNTZUN1dxQjd2SUpxaUcxMEJuQXFac0p4MkQ3enBPQU5tUGhaeU9yNDYwMUM2dUNpVzJHakZ0YUJzVWNNa2tuUVpFcGI1RHBWMHJiYjY2SXRXTk56UTVxdjc?oc=5",
-   "fonte": "Estadão",
-   "site": "estadao.com.br",
-   "publicado": "2026-12-05T10:47-03:00",
-   "repercute": 12,
-   "dado": null
   },
   {
    "tema": "trib",
