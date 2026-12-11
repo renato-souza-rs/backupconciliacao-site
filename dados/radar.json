@@ -1,15 +1,75 @@
 {
- "atualizado": "2026-12-09T23:42-03:00",
+ "atualizado": "2026-12-10T23:26-03:00",
  "itens": [
   {
-   "tema": "trib",
-   "titulo": "Como a reforma tributária atinge a lógica do agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0lreTg1dm5qUzNPMVdaTWpESXdHMUE4bWJ6VUlwenFVY2h0cDZGeXZPQllManlNNTNGX0NvT2RSY0dtZ1dDeUp3QVhRbGtYTUh3WElaSllKSVNpSWlia3ZNcmlocWJLVTN3OTFERExuRDVWcDRfblhtaTZtdUs2Wm5lZXBVNlVGTnVnZg?oc=5",
-   "fonte": "Consultor Jurídico",
-   "site": "conjur.com.br",
-   "publicado": "2026-12-09T21:28-03:00",
+   "tema": "comb",
+   "titulo": "Investimentos em petróleo e gás devem somar US$ 126 bilhões entre 2026 e 2030 no Brasil, diz IBP",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMlJYcEt2TEdfdjhwbkYxSDd5MFBJNTlJeEpGdC03VHRmZnRPejRmSWp4UXBYWG55VHpLeVRNMWdQei1KdnFnVWRiREstX0htLUpMSDZjdW81dFk0MHdLNXVrVlVVR1cxRjhuQkQ4WnhwXzZtSC14cGdEVWRlOFJKVWpGaDEzVVlKV25YZEczbWVLM1ZCYUpZN1N0ajUyekRrS1ZPSlZxQVctY216NWl2TS1iSFZFOUtzRnk4VExmRjhXc1RVWVFIM0hGTm1QVTIxR1RtRUw2X3V6RzlrLW01RFctRQ?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-10T20:00-03:00",
    "repercute": null,
    "dado": null
+  },
+  {
+   "tema": "trib",
+   "titulo": "Confederações empresariais recorrem ao STF para ampliar prazo da reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaHFBZnpkZlBVZmlfT3hTNUdlUndBVXAyTWx5amc0c2M2bDVPTHZTaUlkY0dRdTZ1em1OMHBJTjM0Ym9Ra1pSSWN0Z3RqX1Roc0tVOXVQOEJnTEdNdXhNMzFxNVg5SlhZQy1CeFR3RXVLejlldnhxaFZRd3Bpbk43MFQ0NTZYQl9UV1ZqUERmeW91TGJyTk00WWZhWWdudXEzMEI1UFNTQ3V3NHo2aFZMNE9NeV85N3pGNWpxdENCWG9jaGNHWWFnb0xpZHUybnVZOW4wb2hjVEw5akdWdXJQY3pXVUlmQUZjb2pMWjhsWlRoTGI2N1pz?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2026-12-10T19:57-03:00",
+   "repercute": 16,
+   "dado": "STF"
+  },
+  {
+   "tema": "comb",
+   "titulo": "Governo prorroga desoneração de etanol e gasolina até o final de 2026",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWZmQUhGQTRyMk9qUW5SdDZTSWxqVW5nTHR1dzNrNnEtQjNOSlZ1d09QTURuckRNTkZUVnphUUVQc0xBQzhoQzJNWkpOZmpqYlBERXNYX0JxX0ZNdTd5eFdoQlZENFFVM05XYllvNTRqT0toQURNRjZzbElWNGc1dkl6aFE1R1NiRU8tTkdzRlBHTjlhMGRhYXdhakJMLVYxUWZqT3lCNzUyZ3NyYXJzUTlzVFFPUFF5T0NoUEV6dDRRQmE1a29V0gHWAUFVX3lxTFBDOUJ1Z1hCV3BtMXBZVndzNFh2T0EyR0pWZ21fSG1EU0p2V0lHZVczVmxVT1BRMGV1UFk0cS12T016dmlpbjBUbTdNV0M1Y1FyZDRyUWdVR0ptMEM4ZDJGX0V4RUxKSmh0ckRPVmF4UGNCbzloYk0zMktUWEZ2WGVVanh5aUFZd2lvandyVW9iX2tHWlVMQVFMMFhiYUpYei1ZUTZBdUh1cm8wWXVuZ0VYQ2xmcm93dFgxNHk2R1V5TE9RYXNRR1JGclVUWFB3djZsaFpWZHc?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2026-12-10T19:56-03:00",
+   "repercute": 10,
+   "dado": null
+  },
+  {
+   "tema": "trib",
+   "titulo": "Imposto Seletivo: especialistas alertam para risco de avanço do mercado ilegal e impacto sobre famílias de baixa renda",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQmV5Y2xGdVFhbzhYRFRiZXctTXpCVWhJZ09QZVB1N0w4UzA3djNmcFAwQlNwTmROMVluZVp6a2lnQ0EwVDFFM3RWYW52d0pQaGxBT2JVd1dYaVdMQm5jSjJOSzVUVWRvZWNjZTR3cENncTNBbExIRkhoZWwtWGE3dFg0SEVUS2QtcFlfaGdtbU5lQXNlY0RYR2U0bFUxRFVaNXFrRk1fQ0ZITjVpME1uZkROQTd2NjZNRXFXMTlUbV93S0tjZ3RORUxiTFhYZmRYQVRBTGlCX09HZlRqZ29aN3o3RE0tQUI5VjhrVUxVcGljNmZMOTE2TF9UbHFjNGVoZ1BBei0tVdIBlgJBVV95cUxQQnpyNEpaT1E3LTdENkVFeEc4cDNCc1JVQTVmWXRfdnJUcEZ6eWpmTUkydG1femp2MkRhcTFWaU5zTl9tSmdLTjNkemtCNVhEeDR6dUZxRGtVQWhFZVBYbHRJZmNxbGdpTk53MC1uVk4xMFlVM0Ftbjd2aUJydzRQSzZMZ3hEeTZmaWU4WGNOQmxMYWo4bm1PWkZfR1pEbmMwbFY3eDNaOUpWTFFFTWVBbkhieU41UmRjTXFubTRmUUJFdzJqUjRtbHVncDZMUnFxLVVyb0pVajc2MG1lcDhPMFNqTXpPMTB4eDc0aHhoS0lTdHBxS2R5eHZBLV82RW1qNE8wM3Vmd0NZeVM0ajQ0czFxanNsdw?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2026-12-10T17:38-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "trib",
+   "titulo": "STJ veda créditos de PIS/Cofins para produtos com alíquota zero",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd3VIZWlhblNuTkJFOFBXQ203bUowODJjUXZXdmdTRnNUOFlRSFhUOWZsbk15UVhUS3JWUXVNZC1SMDBpaXU5aVZfWFQwcXZtY3ppNHNFTUw1VTJQaVh4SWN0SWJzbFo2dFVqY3lUdEc5LUdDSHhEazNmYjhudTFUdWtxQ2QtUmdHZTgtQ3ptVjRicFFFaHRZb0Uzb0xjX3JvaloteDYxblVJend6RV9xSUJ1TldaWWxMcmlNUGN1Q1JzbTByTy1sT3FGZ9IBywFBVV95cUxQd3VIZWlhblNuTkJFOFBXQ203bUowODJjUXZXdmdTRnNUOFlRSFhUOWZsbk15UVhUS3JWUXVNZC1SMDBpaXU5aVZfWFQwcXZtY3ppNHNFTUw1VTJQaVh4SWN0SWJzbFo2dFVqY3lUdEc5LUdDSHhEazNmYjhudTFUdWtxQ2QtUmdHZTgtQ3ptVjRicFFFaHRZb0Uzb0xjX3JvaloteDYxblVJend6RV9xSUJ1TldaWWxMcmlNUGN1Q1JzbTByTy1sT3FGZw?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-10T17:10-03:00",
+   "repercute": 3,
+   "dado": "STJ"
+  },
+  {
+   "tema": "pag",
+   "titulo": "Milei tira placa do Banco Central e redefine missão da autoridade monetária",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlgtYzVWbFN5LUw3TDA1Y1FsVHhzVjJoeVlMRG1uY0NNVi1yYmhQb21GTlY4bWg5MnFfY3JVemVQOXRXUXlqcHJrRzZPUW5yeHQ5UmFYUlotRElTZHZ4TEwyXzVQdVF6Ukw4ZmlnWm5hNFZwOHB5dGFsMHh5WnVHUlNUYWM0WFpsLUVFOW1xa0JBaTBvYy1lUjBTUGI0S1VOeFdBTFVKenM?oc=5",
+   "fonte": "BM&C",
+   "site": "bmcnews.com.br",
+   "publicado": "2026-12-10T16:41-03:00",
+   "repercute": null,
+   "dado": "Banco Central"
+  },
+  {
+   "tema": "pag",
+   "titulo": "Milei promulga reforma do Banco Central da Argentina",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhRUzdzUS1qaUd6OEdRU0t1Sm91NGVielNORTE2V0o5cXpITlF1dE96Z2JFazg5NXJBTGlHUFFEcFlFRFlMd3daTmp4eE9QUXMwalVxZHVRV25JVTI5RzRGdXNXSXQ4eW1lby1vMTFwQmh0Z2JoZTlld1A4R1pEMGxpRWJCRDJmejllM2xtVG44Y1F2dXVtV1VTbnRLYm53M3o3YWZJcVFNb2xFNlZNNg?oc=5",
+   "fonte": "CNN Brasil",
+   "site": "cnnbrasil.com.br",
+   "publicado": "2026-12-10T16:17-03:00",
+   "repercute": 4,
+   "dado": "Banco Central"
   },
   {
    "tema": "comb",
@@ -17,78 +77,18 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU1Qb0Z6NkpQa3JfcDFLa3pJdGJNRk9UTm1oaG9SX21Od2xWNVhBZUc4WEhEdHN5UTBSQlNtNmVwdHliSmN5cFVCZGVmQS1NeVpWd2xXOVEzeWwxQkVYVjdEMW9NN3FaV05ieUtjVXhFV1NxZy1STTBEVnNxSG5hWVJ4VGotNDRLNktMdEZ1Qlo2NXN4eWFUVTUyRFZBUmpTcmZOMXYxaGF3VUnSAboBQVVfeXFMTWFsakVfRGJYS0F4MU5wOFhaOVBkRnlrVWtpZTJSUmhLbTBVVmlmYUtVdmhvT3ZaSzZBa3ZpM1c3YVFQVmZVcFE4XzQ2M2VrLVZyWnBKSTI4bzVpSmJ0VzZEYnZhQnFhRERvRWN1ejZOQndDdUFHcDl2LUdzakFkc2hSeWxYTmhvcmhKVTJwcGEzVUtmajMtQTFNMklaeEFIM0J4TTR6RWN6bWpQdHFUTUlHcHJFS3liU0hR?oc=5",
    "fonte": "Valor Econômico",
    "site": "valor.globo.com",
-   "publicado": "2026-12-09T17:51-03:00",
-   "repercute": 5,
+   "publicado": "2026-12-10T12:06-03:00",
+   "repercute": 6,
    "dado": null
   },
   {
    "tema": "trib",
-   "titulo": "IRPJ e CSLL incidem após habilitação de crédito tributário, decide STJ",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM24yUjE5dUVESXlCU2drZzZrUHVWMF9nSldFYlc5MWtBX0VZbmZITURtZ0tmUW9ua3pNQ2dxbHRHYUhOV3RTSWFlVm5hc1Z3b3MxQXB2b0N3cEhrTmlRb3hGLW8zMzVFbjJxTERoX3ZBY0YzSFBaUld5VVhFdzltRmh2NmJNa3JYbFBHdWtKMEFPUHVuNWpMdmJxTXZPNDJqeFI5UHVnTkMtUzF2UDZPMEpR?oc=5",
-   "fonte": "Migalhas",
-   "site": "migalhas.com.br",
-   "publicado": "2026-12-09T17:51-03:00",
-   "repercute": null,
-   "dado": "STJ"
-  },
-  {
-   "tema": "comb",
-   "titulo": "STJ confirma critério da ANP para repartição de royalties entre municípios — Advocacia-Geral da União",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRlJvYkhqLWFBQlhKZUZ6Vjd2S1lHdWtxN1dLQ2tLM2F1VkUyNHpwblBrZkhqVHdYZlJHSldyZGl2UlpPUlMxZU1YN2M2dHhoQmZ4V3dsb2R5SERVM2E4Y3VyMXYyaTRUQml2U1BlMDJGZ1RVOVlDQnZfYUZtdi0zazVweG5PdXdKSG9LNXlKdVZVTUtMNFJpZmJpRXJiclZnME9mb0UycWVQRGlmQ3IycTlQTWt0VWRHckI3YUNGazZUTXYtTXBvUDRsWXloUUNN?oc=5",
-   "fonte": "Governo Federal",
-   "site": "gov.br",
-   "publicado": "2026-12-09T17:19-03:00",
-   "repercute": null,
-   "dado": "ANP"
-  },
-  {
-   "tema": "pag",
-   "titulo": "Armazém Solidário aceita cartões de Vale Alimentação (VA) e Vale Refeição (VR) como formas de pagamento nos caixas",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSGZQZFMxMnZMU1B5ZEZ6XzNUXzRzVHp4NGZZZDVQby1RYlVUTVRqZHlUSzZ6My1JNUF2cGZVcGg2a2lobnBzZDNSUnVnRlNZQThsQUZaTVBwRzFHNTQwVjJ2azVCVldVSTc5eWdCRzFpYWIyQmhOLVhiZUswRG1LOHBHYlRTQXBkSnFlbDIzQ0lIYjQ5YWpjUG0zazRfbVZXM0V6SlVJWC1OejFCUXJ2eXIwUGNBQmhET002TE1aR1h3aS14RWhqNnByT2VIeGpxbGg3ZTlYWGh4cGhKWUM4VkpDcF8teDU3enRZN1FMUko1Uy1tWFA0bGZrWmhpb2cyVzd2Q1pIVDUxX3VkOTdwYnIxckUxUQ?oc=5",
-   "fonte": "Prefeitura",
-   "site": "prefeitura.sp.gov.br",
-   "publicado": "2026-12-09T16:51-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "STJ veda créditos de PIS/Cofins para produtos com alíquota zero",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV24xUUdEaVV4XzA5Y2pFcUNPcktsczd0cC03cDBqRldSM180S0Q2VHZlNnplb0Y4S1NFd3lQYUhXRnNJYk1XX2JqQnkwbWhUUlp2eU51Z2g1cjFWbWlaU1FHbmcxQkc2TXRPcWhIZENQVk5pemdpZ1gyM3FIc0VLdHBFSFVPSGtqdWhxSGh6U0dDLUt1TjRtLUF4aklwX0VuYWxhUDRUeVhYWjBkSUE1VFVaVkU2WjNwdFQ0bdIBywFBVV95cUxQd3VIZWlhblNuTkJFOFBXQ203bUowODJjUXZXdmdTRnNUOFlRSFhUOWZsbk15UVhUS3JWUXVNZC1SMDBpaXU5aVZfWFQwcXZtY3ppNHNFTUw1VTJQaVh4SWN0SWJzbFo2dFVqY3lUdEc5LUdDSHhEazNmYjhudTFUdWtxQ2QtUmdHZTgtQ3ptVjRicFFFaHRZb0Uzb0xjX3JvaloteDYxblVJend6RV9xSUJ1TldaWWxMcmlNUGN1Q1JzbTByTy1sT3FGZw?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-09T16:26-03:00",
+   "titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzBvc2VZOF9TWmVMU1ktaVhxQnhkellhOFh3QUh0ZGtGX0RNVXhfRWJGR0VOM0hVQXhxY2NYR05GNlRoVTFNejVKdVVwUkpSZ3Y4QkZxcHQ0dktWajl5V0JpY0hWRkxHV1VvR0czWTdOUm13bk9DdkhCMVNhaWVBUDZSOEhjZ3hkNjc4SGlucHI2QdIBlwFBVV95cUxQZWU3c3BpTklSOVdJRkZFRnctX1BFNVNjelRSQzFnVTNFUXhVaFpsdHppSzc2ZjBKUTFzd3kxTHhJQnJ4UG5MdmR4S1N6cU9rRUdQNHdvSGFKU09Lb3ZocU9zamhDUzVqaldhRm1tZTdmN3hhNzB1OHVkRTd6Ul9xZXZFZVJ3VW9pVDR0UFlXdVRtQTNIVk13?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-10T10:11-03:00",
    "repercute": 3,
-   "dado": "STJ"
-  },
-  {
-   "tema": "pag",
-   "titulo": "MP recomenda corte no vale-alimentação em licenças de 4,5 mil servidores de Prudente",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRU5WQzVZSnR0SlNaUDNmclI2S2o3dFhfLVZ6M1BCSlp1dlU4aG11SVVvSDNudWp3Zzc5TkFWYXR1aExRMEZERF9Bc0prUzJpYmlmY1Bjalg4R2JkWElDZTFTeThyNFQzdFJHWGItM19QTGQyZjlYdDlISGJfbVQ5VGl6djY4dnRkVWxXZkJ1RUdpbzJSanhDRy1yZnZUMXp0TWExVm5IZzd2ZjNiLTJLRnBFc2I5MXVuTjVneUFnaF9WM1lyTk80TDZVRVd3TWdmRXdqRU5Ybmo5eEszbmFyQXRWUkZVU2dYOXVFaHdsX3VpcUZ1NEhfVExGOWw3ZjlxRDF0QW5vdEFyNlhnalc40gGPAkFVX3lxTE1FTlZDNVlKdHRKU1pQM2ZyUjZLajd0WF8tVnozUEJKWnV2VThobXVJVW9IM251andnNzlOQVZhdHVoTFEwRkREX0FzSmtTMmliaWZjUGNqWDhHYmRYSUNlMVN5OHI0VDN0UkdYYi0zX1BMZDJmOVh0OUhIYl9tVDlUaXp2Njh2dGRVbFdmQnVFR2lvMlJqeENHLXJmdlQxenRNYTFWbkhnN3ZmM2ItMktGcEVzYjkxdW5ONWd5QWdoX1YzWXJOTzRMNlVFV3dNZ2ZFd2pFTlhuajl4SzNuYXJBdFZSRlVTZ1g5dUVod2xfdWlxRnU0SF9UTEY5bDdmOXFEMXRBbm90QXI2WGdqVzg?oc=5",
-   "fonte": "G1",
-   "site": "g1.globo.com",
-   "publicado": "2026-12-09T12:56-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Gasolina fica mais barata em Natal, aponta Procon",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemwzZjhIbkZ0bHRSMzloRlFrV0ptbEZ1UHo0VHhXYzJsTHF2US11WkM4TXpLYTU1TlhuMnN0djJNNl8tX2tFSE1VOE9FMnVEOTc0NWI3OFpFak5IMUJ2QVZTN1BIVktoa1RUSGFrWXdRYU1XenpPbkJ1dW5oOFQ1bDFQRWY0Mk9Jam1CX3BaT25LSDN5dzlMRzlWVm82Skp6WjhjLVpJeE9hdzZBY1dLTk5lZFUyTkV6S3R5TWFyODVxckR2UVFN0gHHAUFVX3lxTE16bDNmOEhuRnRsdFIzOWhGUWtXSm1sRnVQejRUeFdjMmxMcXZRLXVaQzhNekthNTVOWG4yc3R2Mk02Xy1fa0VITVU4T0UydUQ5NzQ1Yjc4WkVqTkgxQnZBVlM3UEhWS2hrVFRIYWtZd1FhTVd6ek9uQnV1bmg4VDVsMVBFZjQyT0lqbUJfcFpPbktIM3l3OUxHOVZWbzZKSnpaOGMtWkl4T2F3NkFjV0tOTmVkVTJORXpLdHlNYXI4NXFyRHZRUU0?oc=5",
-   "fonte": "G1",
-   "site": "g1.globo.com",
-   "publicado": "2026-12-09T09:05-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3U3cUJmQ0l1al9oWUlGVkd2WklNTTNTckNYZkNoaXIwZDltbS1MMkxsMzBianZwdzBiem1ra2twMHctWi02d3dWQzRudTdFTG9tM1ZOa3BkQWJDQ0tZSkVXdDNCTW1hWU1EZlA1Z3VILURvTS00WERjcm9rd3A1WW9DTkZMelhXcGR6ZWphMGU5NUExRjg5a09fNTc0RnJZcGx3d3d2c0Nmc29NQTFQeFpIQmM3SktnbEVuSjNsQTIweGUyZ3hxZmJLdkEwMnRi0gHWAUFVX3lxTFBYM3g3TUEyZllTTkRnSHMyRW5lUjRYcC05QzJabEtZNFh1T2o0N2wtU3EwWE9rQkxiLWVkVXRsMXhPYTE4emVyQXFRZUhaamRFa3ZKUS10LU15RnhkczF5NEdXbjFHU0VyN0xhandiYTd0UkpZaGtXWEw1WUVVV1lrdVEwSHhzSU1OcXFFc05ITlRjZmFZZnlUdmwzVVJrcU1PRDV3akphTGZlSlZMendkMmhET2FfLV9vdHlmVk1TN0RaNWdyUjFfYlRVR19PZGdKRkpyTVE?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-09T08:28-03:00",
-   "repercute": null,
    "dado": null
   }
  ]
