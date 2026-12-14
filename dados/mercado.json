@@ -1,22 +1,22 @@
 {
- "atualizado": "2026-12-12T22:00-03:00",
+ "atualizado": "2026-12-13T21:40-03:00",
  "wti": {
-  "ultimo": 77.2,
-  "var_abs": -4.71,
-  "var_pct": -5.75,
-  "semana_abs": -5.95,
-  "semana_pct": -7.16,
-  "min_dia": 75.68,
-  "max_dia": 79.84
+  "ultimo": 77.51,
+  "var_abs": 0.31,
+  "var_pct": 0.4,
+  "semana_abs": -4.08,
+  "semana_pct": -5.0,
+  "min_dia": 77.11,
+  "max_dia": 77.56
  },
  "brent": {
-  "ultimo": 83.04,
-  "var_abs": -5.13,
-  "var_pct": -5.82,
-  "semana_abs": -8.59,
-  "semana_pct": -9.37,
-  "min_dia": 82.02,
-  "max_dia": 88.04
+  "ultimo": 83.4,
+  "var_abs": 0.36,
+  "var_pct": 0.43,
+  "semana_abs": -6.49,
+  "semana_pct": -7.22,
+  "min_dia": 83.1,
+  "max_dia": 83.41
  },
  "usd": {
   "ultimo": 5.7407,
@@ -28,8 +28,8 @@
   "max_dia": null
  },
  "brent_brl": {
-  "ultimo": 476.71,
-  "var_abs": -28.89,
-  "var_pct": -5.71
+  "ultimo": 478.77,
+  "var_abs": 2.59,
+  "var_pct": 0.54
  }
 }
