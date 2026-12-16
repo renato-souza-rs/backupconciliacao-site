@@ -1,64 +1,84 @@
 {
- "atualizado": "2026-12-16T01:12-03:00",
+ "atualizado": "2026-12-16T16:22-03:00",
  "itens": [
   {
-   "tema": "trib",
-   "titulo": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm5McHVTYnc1b1BIVWZDTXFncXVGakhoQ3E5ZEdubGJtMHpfWkwyZmtDMmhiZWFzZ0d4TVU2enAtYXZHSWQ2S3RqenMwekdUUnNjYU9Id09nU2JERnIzTXVveWlzM1hVQkdiM1B5OXp0ajBqV0tTXy10MTJ0MFJZaTNFTWQ5aTNGVzNCb3hJcFRUaE4temFlNHNsd0xJc2JBUFN0OU56dWdqLW9kbFBDYzZnQWPSAcMBQVVfeXFMTkhTTVJqei1EQUdEMnVLS19nM1FKd2xGTi1kcXhPclJRa1hYb2hsN2pOeUtYaERnM1ZIeDlKZkltQkQ3aTJsSkIyU2g0Q2JfSzhqcWt4V1VZLTRiOEpLTDRSTU5OSnFyZG54aDJpZUl5QkI2QmJDU2VCOERCZV9tS0R4am45T2dLbW5tSUpyOWZRYjJlWHlXYVJySm1VakpPX20wWHFCYm9iSmF1OVdPVjd3RHBjZldUTVFoZWRIOUFmemxn?oc=5",
-   "fonte": "O GLOBO",
-   "site": "oglobo.globo.com",
-   "publicado": "2026-12-15T20:02-03:00",
-   "repercute": 14,
+   "tema": "pag",
+   "titulo": "Fim da 6x1: Ministro do Trabalho diz que seria ‘mesquinharia’ empresa reduzir vale-refeição",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcmpvdHZSckE4REwxRGVHMUU2emdhbTl3QTNNcm9sWVBfSVpHNGJqdU1waTlONU1LVEJlUkVJVGwwRThwM2dUbUlKWUk3YTdFeVFZSTJLeFFfSFJBZWM3dzZZZUhocWtMenkzRHQ4bTA4T1cyeGhiWGJTSDg1Y1cyZ002eWlhcVI2MmtCYmUyelgxRjRuRi1zaXRoNzBaR2dvdDZBTVQ5OFR0QWVNbk9zWGRfUGtkTXpWRDNZ0gHAAUFVX3lxTE1PZGNydHlwWHotbHVVR25zNGJuNWZlVW5fVE96M0RmN0xmanlTeW53cXVnTWM3TWpvaU1adXFjNmVKSXEwVlBxT0hVS3J0VEk3MFAtRUk5QTk4cFBwbnprcmYxTjYyTDBrRjBkQ3JCZml4TlBjcUlmczg5a1BiWnIxU1E4bFBMMzEyYVZpalQ4ZHhVZWw3Y19Hamh1R3hXZkVtWWQ1aFJzd3V0NFlxR25SZGliNzRSUWx2czJaYUNjcA?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-16T16:00-03:00",
+   "repercute": 6,
    "dado": null
   },
   {
-   "tema": "comb",
-   "titulo": "Petróleo tem leve alta em meio a perspectivas de excesso de oferta e riscos no Golfo Pérsico",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVlBRMmtobVp3dUk4QUgzNkRrNnlWanhxS2ZTVGZDaDVPZ1NBOWFidkxES1RMbjRybW50aGhra0ctVTNTZHZfWTBIb3lvWXF0RHRFd3c5S01zalFpZzlzME4wUV93WURXWG5Kd0gzcF9KWEZmZEhwQnNmazg0ZHFDeXFUR0FEcWZ0cE1yelhNc0w4LWhqM2RaVVE4cHljOUFzSmd3ckpNdUdYSnFqLUFYUWliQWtQUDhRSWJha1hra2VUMHItVmxKbXBiQlNPbXRZZ21CNUgzaFJiQnF5ZkI1eE1FNmbSAfMBQVVfeXFMTXNqYUhhYWp4RTlrX09QQmtPek9ub0gxcVZwSFZLcG11WDlBVEl1YTNGM0FiQXUtdFNmUUZvbC1EOUYzUFJJX2VpaFhPQW9pbWZkcVJ5S2Q1c3htbm1SOUM1M191QWptS1FCRHhWTnJIWkJwVXJMaUVHd2lWVXJBT1NHNFY2VzdmeE5iUG5wMWVYRFNVb0NXS08ybG1WckdILXhjLXZzcUM4Z19MWEppaGJjQUtHOUEtckIxQ05sTWRhTFRsbjRVSlhiZDdJLWt3VHQ5Rm81enFFRVd2VEt0WG13TlJLOWVpSjNhdnM1TlFfbl9R?oc=5",
+   "tema": "trib",
+   "titulo": "Ministro Dias Toffoli nega pedido para postergar reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEYwSk1FZzV2TXlId2wzSElidlNkRzI4SVpfRmI4VDctTXZKb3hEOUlvTnA0X3ZtanJrZ09CUlpMWndGQ3NWLUJQcTgxMGN1UklubFk4YmUwVWRreHBtWGVFYTlJVWliY01vSWw4UzFWSjNUNG1sd0lNck5wNDdkdXpBc2FSRHdwUnVId1llaTk0WGhqNno5QXM2LUhINDgzVUs1SC1XSDFCbXNQZ25aMW1WaHBpeGZXcUZrYlBxYUxGNmZR0gHTAUFVX3lxTE1tYjQzRHByWW5iTUpCN2xqbXpobzJVZXhsYkVVb3ZjVTRzal8zc1VSOW50SlRLYlRLaE9UdHZxbG12Q0N4aUE2bVBoa3pCcWZFQ2RvRWxYdFZIYzgzT01PcS10eXByNm1UR3dycWtKV2RYT3lPTi10S0p4NnFPSmpuTFU2V3A2VlZ5VFhKM3ZrblJPX0g1RkZLS2J0NDNILUxzd1llM3dNQnBqcDRxUmZOdFE4XzRzcFdOWjQxNC1XTXEyRHJqbzhRUDF3LU84MWRyT0E?oc=5",
    "fonte": "Valor Econômico",
    "site": "valor.globo.com",
-   "publicado": "2026-12-15T19:24-03:00",
-   "repercute": 7,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONld4akRKUHFXdzJpWkxYaFlNU2ItVWIxTU9rVnZfUGZaSEpQT2RhUlpKWnpJaUZxRlRIbkY1Z1NzZzJnT0xOVTNBUE5WV0lJNjVfdUpPZmpzSU9nakM4dTVHemRNRE5RNDhGSXE2YUcwbEhTSkhTQ2NWREM0VTY4ZDdTQWlIRTB1NUs5emdEdEZRX3BvRWtsb3NveXBRbXRHM3ctdXFQdTF5ck9iMnYzVWF2YURLeDYx?oc=5",
-   "fonte": "JOTA Info",
-   "site": "jota.info",
-   "publicado": "2026-12-15T19:15-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Dois pesos, duas medidas: O IBS e a CBS nascem no contrato, mas o redutor de ajuste dependeria do cartório?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalhHQjZFQ2FZMUNsVDNEN090VWVseW5IX2ZRVjZUVlpWRVltaFg4Qkx3RGMyZUpjNmNvdVJleUh5OUVKdmczUHFaaHlxWGlMYkkzZ2JGZXc0bllCWW9xd0dnNWNpY3Rwd0ZVMGlzZGlVc0lfRm82eExkMVdzczBtOUZSaUNhbjRWRkc4TlRVV0NNdXhkM3Y5NTRmendxQWM?oc=5",
-   "fonte": "Migalhas",
-   "site": "migalhas.com.br",
-   "publicado": "2026-12-15T17:55-03:00",
-   "repercute": null,
+   "publicado": "2026-12-16T15:50-03:00",
+   "repercute": 21,
    "dado": null
   },
   {
    "tema": "comb",
-   "titulo": "Petrobras anuncia novo recorde de produção no Campo de Búzios",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRDdBNDhvREZlZUx4MlFKYjZ4ZVlIMEZjeTVUanp3QVNaSTl2dDh6VjREYnVJX3FoMUJJV1pqU3ltdUNaeGpRSzFmWjB0X1VKTFBtMlgyWjZKeWllRVZpYkRUend1alRUVjNjTEVJV1VrUVNaTlZvcEQxN1Rjak94MVZUdFYyUmRpSnBuOHUxb2pGX3R2dkZfVDJaUkNTZw?oc=5",
-   "fonte": "CNN Brasil",
-   "site": "cnnbrasil.com.br",
-   "publicado": "2026-12-15T17:26-03:00",
+   "titulo": "ANP aprova regras para certificar combustível sustentável de aviação",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTjFRdVlIVFgtMjM2WjUxaHVlY2I4ZzR3SUZoQTlVdmZuUjNVdXVCUGlNVFFPSVJnRUx2R2xyaEFheHo0c2I2X1ZCT1JFU250NG02NkdZTWZMRTdvaTVxb1p6aWRQZGFBOXRPMkpWVy1Ia1Rzcl9LMWRIMFpSTkY1MGxIaVdXV2lSNXBnLXA1Nk5TZ1BoX1pndW4tWmRwLUJxLUxxZWNUcnlCaHU0OE5xNnJhTTQzV3huUGhWdVRaVTNZSkF0NmxiY2FCcVR5VktqWm44?oc=5",
+   "fonte": "UOL Economia",
+   "site": "economia.uol.com.br",
+   "publicado": "2026-12-16T15:46-03:00",
+   "repercute": 4,
+   "dado": "ANP"
+  },
+  {
+   "tema": "comb",
+   "titulo": "O preço do monopólio: a briga bilionária entre Petrobras e ANP que pode acabar por R$ 1,6 milhão",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDRjN6dFA2VTRBYTAxSExPN3FZSUYwanFRcTlabFBnUlJ6eE5uTFVkWVp1bnhCRVdrWldRcERxQ2k0MXhpcXd5WnFJMDRQNHpiLXNmeFZYdlduRE94SFZwb2sxQllCckdVTC12eklhRVg0YTg3T1RZ0gF8QVVfeXFMTUxFdEktX3Y0WmVzR2prMFpDbTR5LTRwZ3E4cFNMczFKNUViRmFlRzRPaDhkaWtET19Hb0RIdm1ORGxJVmlMU3BseFR2SnZIcDRDYzZ0ak4zTmhzTjlEYTQzbGNkVVNteWVwM3ZZSmtoTnpObzAxRDUta1JhSg?oc=5",
+   "fonte": "InvestNews",
+   "site": "investnews.com.br",
+   "publicado": "2026-12-16T14:42-03:00",
    "repercute": 3,
+   "dado": "ANP"
+  },
+  {
+   "tema": "trib",
+   "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTEZTOGFTN3hCQjJrN1FmM1pMZjR2V3Fma29nMVl0ZE9kckx6dnVxN1pZLTNrdkVjUUF5NWNSTmVDVUFCMUplQlJKcVlESXZoLXYxczFKWjJuLTJOSW14TFhYQmlrUml2NkxhOWFMVzIxVDZTZl9zbGxNbVpZekRkRnBOWHhINUlUR2Izb2VfTThRU1JqaEtkd29CWURhZXd3TDlIOExVVG1DSFpCX2V5a1NQR0ppc3BVZWs1dldZaWlsbEZReVh0RmJ0MDZSdWZfTFpQaEQtWmUtT3gxWWVMeFdaYUstUnRnenk1TFJwMGQzYW5nV3lxMEF6QQ?oc=5",
+   "fonte": "Governo Federal",
+   "site": "gov.br",
+   "publicado": "2026-12-16T14:29-03:00",
+   "repercute": null,
+   "dado": "Receita Federal"
+  },
+  {
+   "tema": "comb",
+   "titulo": "Estoques de petróleo dos EUA têm queda inesperada na semana de 11 de dezembro",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2IzaVczZGdKS2VGbGktSUxFbVRXemU2NElDQUVya2dieWxKc25WQmhZUDRXUU5iU3V0LWhyUEJONkNtZ3hocVMzSGJ6VUpxTEtLMTRkWWdNNGlDMFZwVms2elcySDBjZ1dlT2Znc1AwbUh6UDZTQnpmN2Fpc1N1T3Qxc2YxdzdsaDVKeWhiMm9INXd3bklVaGtDcTFLUzV3YTc0dlR3RXQ5V29Rd1ZYckRRaGNvMDRMSmtaXzhzQ3pieHcweC1oSlBFc2tucGdf0gHfAUFVX3lxTE9lTXdRXzFBSzBIOUJQT0N2V2JpTlNhVHcyMFF6X3dRY3M1TTRBNmdXSktQNkl2WFZzajFzZFBRUGhtVDNVTkxlQmFaaFR2T1FJSThDLTVTVXZrTnowLUJsV0dwXzJoMkFTQWkzZnM0c3Zod2VsQWQzR1pDTDZoS1FSRUZfTUFfcmhoUmFTdE1sbG1aLTFxVW1TVnlDZmtjM0Z3YUFzSjBzT3p3UWhIWXI1aHBRMGcwR2VBQjJnTlVlcFZseGN0V1VjNm1MakNpRXhRTXhiT3ZkYkJiTF9ITTQ?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-16T13:49-03:00",
+   "repercute": 6,
    "dado": null
   },
   {
    "tema": "pag",
-   "titulo": "Dois homens são investigados por golpes de R$ 134 mil com maquininhas de cartão em Natal",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMjg1ekE2a1RvTVdRZmJEMGs5NGRRUmM2bEFQb3FCMTFoUW1ubjBBTEJ0eVItMGZfRThNMzUtZGV1aHdfTE0yYmhJSk5xemg2ZzZGdTEyNnhQSGpQNkdUSEowNXpoUjE4ZEFaRkJ2U2FWOS1EZEhVVlVKUktLc19hdFBwQ1hMQjA5WVl1bHoyS2dGWHBNNng4UWJtQmxfZEgzaWZ0T0FfZ0pySU5ZR1daZmtqVUtkSjR5WEkxX0xBXzF3YVAyVmQ2em1mNTVvN2p3WXVTdVRQN2FJY0NVcEVza1dweWF0Y1hlUEVUNNIB-wFBVV95cUxPVkxvdm11cDhzME91XzdVZW1raFhxR2JULWhWVmhTTUVDV3oxNTFVTVh2R1l6QzZkTFlnMF8zelhoRl9HNTk1TVVRNlFCdW1ETy1FeUR3azRiZkNJOXltOGJTY2twWExMVndnNmxkbVhSMVkyZThZOGctQ3NEakFaSkxiS1JjUmpPN1Q4R1ZnNnNTeXE1eVlzcEN5OG9SaDk5VlU4QjBkVjlvWUx3SC11TlNwTDRVZW9ENUVjcTRlMUs3c1ZLTEhUbVM2SE8zN3BXeGV6VTIzVHdZdlNYSGZaZFlKTXhPbjRvVUtZa0FXSGo4TlptbENvRGd5bw?oc=5",
-   "fonte": "G1",
-   "site": "g1.globo.com",
-   "publicado": "2026-12-15T16:09-03:00",
+   "titulo": "Saiba como evitar o golpe da maquininha e o que fazer para tentar reaver o dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2R6MVE2MEVsalJULVlXZW9lRU40R1RwODBwbFFsTWVXeUtRZ2lCelJzYTJqWjRwVkhsMk84UW14V2gyTEMtWkJkb3o2UGgwczNjZk1EU0ZDTVJBU2x2QWZ3b1lMb09rcVcyc1BkZkxncDFyLWJQOHc2OXNQbVZCaU9nY0h3UFY1Zmltdkl4OXFjdWFqSmJrTi05MlpXdU1kTGZJd254aHB6WDlzc2tCeWt2bEpKd2lrYXB1bGZPWlBIWVp4aGh6Y24xSUt2T0ZqaTdz?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "site": "www1.folha.uol.com.br",
+   "publicado": "2026-12-16T09:00-03:00",
    "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petróleo cai diante da perspectiva de excesso de oferta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUlMeDFrRkNaM3RDRnRPZDhhWTNqUjZmdmxiZmlFLVdObWtsMkhQLXBtM0d1SzNUcHhaQm9UWDFlbkJiMGZZc0VjUDBuT3V1MXBQajdISl9zeTI3azhEbk5qdEsyY0ZGV1E2WU16QVlNLXc2VV9rTDdVMGdPYXBZb1RFOGxlQV9yaFk2eXo5TzJkMERCelJTUG95OEdWMmk5UFNQQUZxWUlhRVg2MjVYby1Kb2I5ZEM0dGR3?oc=5",
+   "fonte": "UOL Notícias",
+   "site": "noticias.uol.com.br",
+   "publicado": "2026-12-15T19:24-03:00",
+   "repercute": 5,
    "dado": null
   },
   {
@@ -68,27 +88,7 @@
    "fonte": "Valor Econômico",
    "site": "valor.globo.com",
    "publicado": "2026-12-15T11:15-03:00",
-   "repercute": 8,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Empresas podem usar saldo credor de PIS e Cofins para compensar débitos da CBS",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGtjOEktSDd0UjJybzNWdlREYUpSUy1weGlVSzVkdzJjSnlfdGhEMmJLdDVWZTdoeDJiQW9oc1owMWo2bXFsLWVOdWRXOFBVYWZDMTZkcVRVUHlEaUhtdDlPMFR6cXF6NlB1dU8ydWhiQkFnRDkyTzN3SXplMnZRNU5uTGZtekxpNXlsVDNqaHU4eS12V3hPeWZEUjVkT1Y3NWhYSVJQVEFpT2lJLXZQdQ?oc=5",
-   "fonte": "Consultor Jurídico",
-   "site": "conjur.com.br",
-   "publicado": "2026-12-15T10:43-03:00",
-   "repercute": 3,
-   "dado": null
-  },
-  {
-   "tema": "pag",
-   "titulo": "Benefício a bancos pode reduzir em R$ 15 bi pagamento de impostos",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeS1kZWZBZGprd1pacGx6MGFFSmh0SWstNER2UF95b1VsSHY2eTJLZUc3YVJkQktySWVWVDBXZ3ZneDBHVV9ORWVrdldPWkRnekJ5cmdIY25NQVVLak1ONWFab1JaWFNCTnE1SlQ1bTR1MmUtTXFuaVUzdlM1NmpGZno5bW8yX3M5MHJjMjZqbXJya3ZVSEZzTG9pVFJGMm95MURia0dtSEQ0YzhnQWc?oc=5",
-   "fonte": "Poder360",
-   "site": "poder360.com.br",
-   "publicado": "2026-12-15T06:05-03:00",
-   "repercute": null,
+   "repercute": 7,
    "dado": null
   }
  ]
