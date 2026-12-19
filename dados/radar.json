@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-19T11:54-03:00",
+ "atualizado": "2026-12-19T16:01-03:00",
  "itens": [
+  {
+   "tema": "comb",
+   "titulo": "Combustíveis: veja os preços da gasolina e do etanol em São José e Taubaté",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYm41TXdJUi1lNUh3UFlibGl2QkVIeElrR2tGcm82M2FsVjA4dkY0cHhBU2F4UVBSdnN3NnVWcjRLd05IY2dkc0pobFJjZmZPZ05qMk9jWnN0Z055RzRkQWo1cjQ2V2VaRXVuWk5GMTdEZS16a2NLVG1JNG4yZWwtOGc2dG1EUnNVQ0JJeFBldDA0Y1ptREpLRTE4QXNIdmVhZ2U5Q0FVN0FSNldUeGNVd2JaME1xeERiTzJNWUhNWkg4cmFnTG8xZjJaenFGYTVjUGRURWJpWHU1Q0Z0VW5lck94MlRKWDFCQ1kxOUpUX2ZEYWZEdHfSAYQCQVVfeXFMTkhlQTNCdTNPZVJYYmZyMnktcGV0eG4wTTBfTkZXT1JxVlRWVi1ZMUJ1NEROOGJON21fMkxaN0hCcWlsWUpIMlVnWGpRMWhvX1Q3SURUX05yUkZUYnd3RDY5SENFWWtYdzQwakdNUTAxejBXME5WVjhMLVltOFNoNDZrejdpZjltd0ZqVTc5Tm8xdjJaQklhTERjM0lMM2g1cVBrTFF0bllzRU43VC1KM25JNVF3dldONUk4RDd6VndnY3djbHpOVC02ZndhR3E2V3ZZQTFYN091OV9qQjctZkJMOGk1S3RNYWxINUJSZk8tdEhPM3dXODR5ZW45djItYUhydVo?oc=5",
+   "fonte": "G1",
+   "site": "g1.globo.com",
+   "publicado": "2026-12-19T14:06-03:00",
+   "repercute": null,
+   "dado": null
+  },
   {
    "tema": "trib",
    "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
@@ -8,16 +18,6 @@
    "fonte": "JOTA Info",
    "site": "jota.info",
    "publicado": "2026-12-19T10:12-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGlYbmk4Sll1VVpiRHFsTWVpRXVtSnotUVpzMV9XWXgzRjZSaWFBOHVvTmxNSk8xcHpacno4bGJOOUNfTkZlam5pS0JfTzF2bFIzc0l6b1BPaFlMX0tBaWdOMEdnRXFpd3FMdXVPZU44alg4T3poZks2c3BCTHk5OEhjMU5HbzhtVTEyMEtLQVEyT3VMcXdPaHJkM2YwZ0dJY1NCU1VSMUhaY09NTEE?oc=5",
-   "fonte": "Portal Contábeis",
-   "site": "contabeis.com.br",
-   "publicado": "2026-12-19T09:00-03:00",
    "repercute": null,
    "dado": null
   },
@@ -33,23 +33,13 @@
   },
   {
    "tema": "comb",
-   "titulo": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeEVxSGpzSGdpdUN2ZElZS19vWUU0bG1MLVF2NkluRlB1eHV4R3NtRTZKdHVsVk1yS3lPMTU4OWR5UmMzV2RKWjF5WENLOHZvV2d4aGtIZ0kyUXNKVVEwQy1IbzRtVVU3X0doVGc3MkdyaXlpbmktWS04TGZVRGw2T1F3Ym50b0tDVnYxeV96akczR3VBQm1IS2lDLXZ1Ym5BSUNpeTJ6Q1JmQzlaQUVnVFFONlFtS2xMOVBsU3BSNFNDNy1xME9mTW5YRk53dmsyQXfSAdcBQVVfeXFMUHIxRElTSS1uSE95d2ZGd2lHS2NjQnNLRGlFYmNNelYxWHJUSDY1aTdCS0VoOTFSMVBSWjlubkViMVRDNFlYUFhNbXlJVW01djduSHlIVWd5THpTb1Jaa0RHOWlYblhvSzFfbFNCQ3VLeUNuSHU3Q1ZQU2tPNEw5c2VXTDRuQ2xIalVqems1QThrUHNfalFWa29WYzRwV3hhRVZuX1pWNHN1OTZfNGlKeG0zUDlvY3hEdFNYcGFZdkF6NGR6UmI3eTRTeno3U3ZlOE9PMEVCa1E?oc=5",
-   "fonte": "Estadão",
-   "site": "estadao.com.br",
+   "titulo": "Gasolina sobe em Teresina (PI) nesta semana; veja preço do litro",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc29oamZfNWFTY0dfVDFfRHNfNE5aVWFwTUotaHYwS09qcG1oelRETUZKNE4xNkVyRkFlbUdvdWM3VzlSdGEzU2tpYXJDZEotT1l1T3IwMUVwX2tscmlaYWxibUtoeFQ3VndfSzh3TFRYaFJ2cC1GajhnQmkzR0JDMWdfZ2xJS1ZheUlwc3ItcnFoSnFzaDN5RXo5RmFGUkJhMkk4Q3VpbGZ5NUJaQmdJb09yNWdsX3lZVmN3OWttUQ?oc=5",
+   "fonte": "UOL Economia",
+   "site": "economia.uol.com.br",
    "publicado": "2026-12-19T06:25-03:00",
-   "repercute": 4,
+   "repercute": null,
    "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGhLb3lvR0E2RFBieS1rNkoyeDR6bG1NSDFxUi1LVWxDUHBTLVRpdUNOUU41SFRZQzFEUjBqd3FidE9iUjBILXljbEZuN18wM3VXUjJ6V1BXZVMycG1aTEIwZ2lyY3hxcnJKVnJYODZIV0pfS2JuYllkaE9ad1o2bTI3Vm9HNFdPQ3BTQVJWeklKYm5zUlhaY194S1hsTUlKNWJSWjUxQWYzMkdZbGFvWURpVC1YcEFPQmhGYTNjYXZqMThuamZycWN5VVNTX0lPcHhycmF30gHkAUFVX3lxTE1QeklBNThENDZGXzBxNGV5VmJEdm1DM2pJNFFfQjRzQ2F2elo4bmdrMGFUN3oyRVhkRnV6Zkk4Skdici1LMWYwU1Q1azVaX204M2pfNVFaOGVzTzVMcS13bFBpa1FWSWxwX2FvNWl0YjlTTnB5bjYwWlo5WUVsQzV4aDhJVHVqOTZ2ejhBNzlZel9kSzNZU0c3b2Q5VU5TamtNa3ZhUnRkOEQwcXNWQVlmcHRtc0U3dHFQTTZqWXJ4OWpwcDZSTjdtd2VYcUVfYzFxeHltNFFYRWg0RklRM2VGcndmeQ?oc=5",
-   "fonte": "O GLOBO",
-   "site": "oglobo.globo.com",
-   "publicado": "2026-12-19T06:13-03:00",
-   "repercute": 18,
-   "dado": "STF"
   },
   {
    "tema": "comb",
@@ -62,12 +52,12 @@
    "dado": null
   },
   {
-   "tema": "pag",
-   "titulo": "Agência de Comunicação - Cartões avançam na economia brasileira mesmo com expansão do Pix",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaW9uZXlBQkgxSzlTMzJBSzhiTUpSb0I3U0tBTWJGNmNtNmZyQkJJYkg2ck1QSVFCRHBMRzc1bGQzOXRHWGZTbWYtLWtlT2h0a3Q4b3VNQ29OeF80NkMyajJPNnNyeHNJenB6dEFZT1JkVzd4N3hJOHV5bzBVT25HaExYdkVzMU8wUU82QW9QSHh0VnQyV0p1MWlOaXNhaHNadUw4VWpfekhQTmxNSGVFaTgxcVlaY0RncXAtRzkxdzdSYkZrSUpUQVI2NmtsZHRfSmFz?oc=5",
-   "fonte": "Estadão Blue Studio",
-   "site": "bluestudio.estadao.com.br",
-   "publicado": "2026-12-18T19:46-03:00",
+   "tema": "comb",
+   "titulo": "Etanol registra alta de 3,18% na primeira quinzena de dezembro, enquanto diesel cai 0,45%, aponta IPTL",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR3lKTEJHNHMydlpqbWtPdUxLS2oxSnd5ZC1mTWc2MHdESUV0V3lCODR3QlRCVV9CZE5jZjVQbkx4a3JHaGdxdmx3M3BpajVmTmFnczBNRmxyelJxNTdoLW5iZW9aVGNnODFrWmFacFN5N0syZTBRVUY4MzZwRUM5T0NEbWFsc0N4UC05UXJMMUpSRjEzdUViQWdjRnlLRll3QmMyd2xvRW1ORHVYRHhjVEI3Y3gzYjBsVkpRRmV4QS0ybE1LZFFTRlAyb2FMWWh6dmNoNl9qYjRKaExWMFpzMDhJX2VQdw?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "site": "timesbrasil.com.br",
+   "publicado": "2026-12-18T20:19-03:00",
    "repercute": null,
    "dado": null
   },
@@ -82,14 +72,24 @@
    "dado": null
   },
   {
-   "tema": "comb",
-   "titulo": "ANP suspende votação de tarifas de transporte de gás após impasse sobre investimentos",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2VYZHM3Qms3cVNRMTZLMzk1Q3pWTG1OWktkMVFRWDVCUUFqOWUyUWU4cy0tTU92MFZObWlxaHNjR2xwWVR3XzU2NkNjYVZCS2d6bks0Vm83QzFTUDlKR25GalduelNpWVc3Q1pHMFNlMmlHUlR3UUtVOFh5YlF2M2Nidy1mMmNqUlYxc1lkZG9nTEk4Ylc2UVlEcFBwVzEtbEh5M0Z5eVZuVTI3?oc=5",
-   "fonte": "Times Brasil | CNBC",
-   "site": "timesbrasil.com.br",
-   "publicado": "2026-12-18T17:15-03:00",
-   "repercute": 3,
-   "dado": "ANP"
+   "tema": "pag",
+   "titulo": "De mudança, Banco Central da Coreia do Sul pode ter primeira greve em 76 anos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVHZLbTN0bWYxMnZFYVhHQnlkcUZMWVBPT0RqdG5Yd1VlZ25kdFV2RmVjQTdIZEo3RTVuZnMxV05qUV9JTnQtUzEwUjJWSTRaMEwyVTA2UUo3RmNjVDl3TXpKZ2poVm5YZlJuelpWcGRfaHF1M2ZvdlNxNUZnTVh4OEdwTTgxMHFSSWE5a0V1enZMRmJqVXhJYkRvZkxDQ0tCZkJoMkZUSTJjNXVVNlBadA?oc=5",
+   "fonte": "Exame",
+   "site": "exame.com",
+   "publicado": "2026-12-18T11:08-03:00",
+   "repercute": null,
+   "dado": "Banco Central"
+  },
+  {
+   "tema": "trib",
+   "titulo": "TJ/RJ mantém honorários contra Estado por cobrar ICMS já pago",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXVwbGVpQnJxVnFWaXE1X1h4aVJNWUtHUjlhYjVyTFRhT1g2MHczSVk5U1EteEhodEE0OEZzQVIwMUVaWWkzMlFhYUhadDBqZ2dFc3NEX2RDZktCWWM5eTcxdjdDUXVYeS0tSnUwNUdtSjU0Um50b1FCXzBibkJYV3dSeVloc2gzWjJzYlBSZkI1c3VxTG1jU0VtZ1VqRUo2Q1QtaklBNA?oc=5",
+   "fonte": "Migalhas",
+   "site": "migalhas.com.br",
+   "publicado": "2026-12-17T18:15-03:00",
+   "repercute": null,
+   "dado": null
   }
  ]
 }
