@@ -19,6 +19,9 @@
 // Uso (Playwright instalado; não precisa de package.json no site):
 //   npm i -g playwright && npx playwright install chromium
 //   NODE_PATH=$(npm root -g) node scripts/testar_paginas.js [pasta-dos-prints]
+// Com um Chrome já instalado, sem baixar o navegador do Playwright:
+//   PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i -g playwright
+//   CHROME_PATH=/caminho/do/chrome NODE_PATH=$(npm root -g) node scripts/testar_paginas.js
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -129,7 +132,7 @@ async function testarCookies(navegador, BASE, largura) {
   const srv = servidor().listen(0, "127.0.0.1");
   await new Promise(r => srv.on("listening", r));
   const BASE = "http://127.0.0.1:" + srv.address().port;
-  const navegador = await chromium.launch();
+  const navegador = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   let falhas = 0;
   for (const largura of [1366, 390]) {
     const pc = await testarCookies(navegador, BASE, largura);
