@@ -5,7 +5,8 @@ Em todas as páginas:
   - nenhum rastreador (Google Analytics, Metricool) direto no HTML: a medição só entra
     pelo site.js, depois do aceite no aviso de cookies;
   - todo JSON-LD é JSON válido;
-  - o FAQ visível (#faq: <summary> e <p>) é IDÊNTICO ao JSON-LD FAQPage.
+  - o FAQ visível (#faq: <summary> e <p>) é IDÊNTICO ao JSON-LD FAQPage;
+  - o formulário #form-lead tem o campo oculto Origem igual ao seu data-origem.
 Nos guias (/guias/<slug>/):
   - title <= 60 e meta description <= 155 caracteres;
   - JSON-LD Article + BreadcrumbList + FAQPage, com 4 perguntas;
@@ -65,6 +66,8 @@ class Leitor(HTMLParser):
         self.title = self.desc = ""
         self.tem_resposta = self.tem_tabela = self.tem_ol = False
         self.form_origem = None
+        self.tem_form = False
+        self.campos_origem = []   # valor de cada <input type=hidden name=Origem> do #form-lead
         self.texto_conteudo = []
         self.texto_main = []      # todo o texto do <main> (semelhança entre páginas)
         self.nome_atual = ""     # último item da trilha (aria-current), ex.: nome da operadora
@@ -96,7 +99,11 @@ class Leitor(HTMLParser):
         if "data-origem" in a:
             self.origens.append((tag, a["data-origem"]))
         if tag == "form" and a.get("id") == "form-lead":
+            self.tem_form = True
             self.form_origem = a.get("data-origem")
+        if (tag == "input" and a.get("type") == "hidden" and a.get("name") == "Origem"
+                and self._dentro(lambda t, x: t == "form" and x.get("id") == "form-lead")):
+            self.campos_origem.append(a.get("value"))
         if "resposta" in classes:
             self.tem_resposta = True
         if "relacionado" in classes:
@@ -200,6 +207,10 @@ def verificar(caminho, erros, sitemap, llms):
     for trecho in IDENTIFICACAO:
         if trecho not in rodape:
             erros.append(f"{rel}: rodapé sem \"{trecho}\" (razão social e CNPJ de quem opera o site)")
+
+    # O contato precisa chegar dizendo de qual formulário veio.
+    if p.tem_form and (not p.form_origem or p.campos_origem != [p.form_origem]):
+        erros.append(f"{rel}: #form-lead com data-origem={p.form_origem!r} e campo oculto Origem={p.campos_origem} (precisam ser iguais)")
 
     objs = []
     for bruto in p.jsonld:

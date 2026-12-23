@@ -12,8 +12,9 @@ Publicado em **https://backupconciliacao.com.br** via GitHub Pages.
 - `operadoras/` — uma página por operadora (índice + 1 pasta por operadora)
 - `sobre/` — quem está por trás (Organization + Person em JSON-LD)
 - `estilo.css` / `site.js` — estilo e script **compartilhados** por todas as páginas
-  (número do WhatsApp, menu mobile, eventos GA4 `click_whatsapp` / `click_email` /
-  `click_cta` / `generate_lead`, todos com o parâmetro `origem`)
+  (número do WhatsApp, menu mobile, envio do formulário, eventos GA4 `click_whatsapp` /
+  `click_email` / `click_cta` / `lead_whatsapp` / `form_erro` / `generate_lead`, todos com o
+  parâmetro `origem`)
 - `llms.txt` — resumo do site para buscadores de IA
 - `llms-full.txt` — texto integral dos guias, operadoras e Sobre (gerado por
   `scripts/gerar_llms_full.py` a partir do HTML; rode de novo ao editar uma dessas páginas)
@@ -30,7 +31,12 @@ Antes de abrir PR, rode:
   entre páginas de operadora (máx. 60%) e `llms-full.txt` atualizado.
 - `NODE_PATH=$(npm root -g) node scripts/testar_paginas.js [pasta-dos-prints]` — Playwright
   em 1366 e 390 px: sem rolagem horizontal, sem erro de console, FAQ = JSON-LD no navegador,
-  Origem do formulário e evento `click_cta` (requer `npm i -g playwright`).
+  Origem do formulário, evento `click_cta` e o contato inteiro (envio, campanha, mensagens,
+  `?teste=1`, privacidade), com o serviço de formulário interceptado. Requer `npm i -g playwright`.
+  - `CHROME_PATH=/caminho/do/chrome` usa um Chrome já instalado. Nesse caso instale só a biblioteca:
+    `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i -g playwright`.
+  - `SO_NOVOS=1` roda só os testes de contato, sem percorrer todas as páginas.
+  - Nunca rode `npm i` na raiz do site: o `verificar_paginas.py` leria o `node_modules`.
 - Todos os dados exibidos são **ilustrativos e fictícios** (LGPD) — nenhuma informação real de cliente.
 
 ## Aviso de cookies (LGPD)
@@ -49,6 +55,33 @@ da ANPD: cookie de medição não é necessário para o site funcionar).
 - Efeito na medição: quem recusa não aparece no GA4 nem no Metricool. Os números passam a ser
   um piso, não o total de visitas.
 
+## Formulário de contato e origem
+
+A chave `FORM_SERVICO_ATIVO`, no bloco do formulário em `site.js`, escolhe o caminho do envio:
+
+| Valor | O que acontece no envio |
+|---|---|
+| `false` (atual) | Abre o WhatsApp da empresa com os dados preenchidos. O serviço de formulário não é chamado. |
+| `true` | Envia pelo FormSubmit (e-mail para `contato@`). Aos 3 s sem resposta oferece WhatsApp e e-mail e continua esperando; em erro, ou aos 20 s, avisa a falha com os mesmos botões, sem apagar os dados. |
+
+Só troque para `true` depois de provar a entrega: abra o site com **`?teste=1`** no endereço, envie o
+formulário e confira a chegada na caixa. `?teste=1` força o caminho do serviço, põe `[TESTE] ` no assunto
+e no começo das mensagens de WhatsApp e não dispara `generate_lead`, `lead_whatsapp` nem `form_erro`.
+
+De onde veio o contato, sem gravar nada no aparelho:
+
+- **`Pagina`** e **`Campanha`** vão no envio pelo serviço, junto com `Origem`. `Campanha` junta os
+  `utm_*` do endereço, na ordem source, medium, campaign, content e term: `google / cpc / busca_jan27`.
+- Os `utm_*` acompanham a pessoa pelos links internos. `gclid`, `gbraid`, `wbraid` e `teste`, não.
+- **Referência nas mensagens** de WhatsApp e e-mail: terminam com `(ref. <origem> · <utm_campaign>)`.
+  No formulário, a origem é `form_…` (caminho do WhatsApp), `reserva_…` (demora ou falha do serviço)
+  ou `pos_envio_…` (link depois do recebido).
+- O nome da campanha (`utm_campaign`) aparece para o visitante na mensagem do WhatsApp: use nomes
+  neutros, como `busca_jan27`.
+
+O que a pessoa digitou nunca fica em `href` nem em `src` e nunca vai ao `dataLayer`: o Google Analytics
+registra o endereço completo dos cliques em links de saída.
+
 ## Como medir (Search Console + GA4)
 
 Cada CTA tem um `data-origem` que identifica a página e a posição do botão:
@@ -58,7 +91,9 @@ os eventos:
 
 | Evento GA4 | Quando dispara |
 |---|---|
-| `generate_lead` | formulário "Use e pague após 30 dias" enviado com sucesso (o lead de verdade) |
+| `generate_lead` | formulário "Use e pague após 30 dias" recebido pelo serviço (só com `FORM_SERVICO_ATIVO = true`) |
+| `lead_whatsapp` | WhatsApp aberto com os dados do formulário (no envio ou pelos botões do aviso) |
+| `form_erro` | falha no envio pelo serviço, com `motivo`: `http_<status>`, `recusado`, `rede` ou `tempo_esgotado` |
 | `click_whatsapp` | clique em qualquer link de WhatsApp |
 | `click_email` | clique em qualquer link de e-mail |
 | `click_cta` | clique nos demais botões com `data-origem` (ex.: "Use e pague após 30 dias" do topo) |
@@ -68,12 +103,13 @@ Configuração única no GA4 (Administrador):
 1. **Exibição de dados › Definições personalizadas › Criar dimensão personalizada**: nome
    `Origem`, escopo **Evento**, parâmetro `origem`. (Só vale para eventos a partir da criação.)
 2. **Exibição de dados › Eventos**: marcar `generate_lead` como **evento principal**
-   (key event). Opcional: `click_whatsapp` também.
+   (key event). Enquanto `FORM_SERVICO_ATIVO` for `false`, `lead_whatsapp` também é evento
+   principal: é nele que o contato aparece. Opcional: `click_whatsapp` também.
 
 Rotina mensal:
 
 - **GA4 › Explorar › Formato livre**: linhas = `Origem` (e `Caminho da página`), valores =
-  `Contagem de eventos`, filtro `Nome do evento` = `generate_lead`. Mostra quantos leads
+  `Contagem de eventos`, filtro `Nome do evento` = `generate_lead` (e `lead_whatsapp`). Mostra quantos leads
   cada guia e cada operadora gerou. Repita com `click_whatsapp` e `click_cta`.
 - **Search Console › Desempenho › Resultados da pesquisa**: filtro de página contendo
   `/guias/` (depois `/operadoras/`). Veja impressões, cliques e as consultas de cada página;
@@ -86,7 +122,7 @@ Rotina mensal:
 
 1. Abra `index.html` em qualquer editor.
 2. **Número do WhatsApp**: edite a constante `WHATSAPP` em `site.js` (formato `55DDDNUMERO`).
-3. Commit + push para `main` → o GitHub Pages republica em ~1 min.
+3. Branch e pull request; o dono faz o merge → o GitHub Pages republica em ~1 min.
 
 ## Deploy
 
