@@ -497,6 +497,11 @@ section.mm-monitor{padding-top:30px}
 .cta-msg.ok{background:rgba(46,125,50,.3);color:#d6f5d8}
 .cta-msg.erro{background:rgba(198,40,40,.3);color:#ffdede}
 .cta-msg a{text-decoration:underline}
+/* espera, texto e botoes do aviso do formulario */
+.cta-msg.espera{background:rgba(255,255,255,.14);color:#fff}
+.cta-msg-txt{display:block}
+.cta-msg a{display:inline-block;margin-top:8px}
+.cta-msg .btn{margin:12px 4px 0;white-space:normal}
 .cta .cta-ou{font-size:.95rem;margin:28px auto 14px}
 
 /* pagina /radar/: a secao fica visivel mesmo sem dado novo */

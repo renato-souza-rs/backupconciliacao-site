@@ -251,6 +251,7 @@ function testesDeContato() {
     await c.clicarMsg("Abrir o WhatsApp de novo");
     const b = await c.abertas();
     exigir(b.length === 2 && b[1].texto.includes("Postos (CNPJs): 8;") && (await c.eventos("lead_whatsapp")).length === 2, "Abrir o WhatsApp de novo");
+    await c.pg.fill('#form-lead [name="CNPJs"]', PESSOA.CNPJs);
     await conferirPrivacidade(c, exigir, true);
     exigir(c.envios.length === 0, "chamou o serviço de formulário");
   });
@@ -469,6 +470,16 @@ function testesDeContato() {
     exigir(v.length === 2 && v.every(Boolean), "botões encobertos: " + v.join());
     exigir(await c.pg.evaluate(() => document.documentElement.scrollWidth) <= 390, "rolagem horizontal");
     if (PRINTS) { fs.mkdirSync(PRINTS, { recursive: true }); await c.pg.screenshot({ path: path.join(PRINTS, `contato-390-${chave ? "falha" : "whatsapp"}.jpg`), type: "jpeg", quality: 80 }); }
+  });
+
+  if (PRINTS) teste("prints do aviso em 1366 px", async abrir => {
+    fs.mkdirSync(PRINTS, { recursive: true });
+    for (const [nome, chave, servico] of [["whatsapp", false], ["demora", true, () => null], ["falha", true, () => ({ status: 500, json: {} })], ["recebido", true, () => OK_JSON]]) {
+      const c = await abrir({ chave, servico });
+      await c.enviar();
+      await c.pg.waitForFunction(() => !document.getElementById("form-msg").hidden);
+      await c.pg.locator("#contato").screenshot({ path: path.join(PRINTS, `contato-1366-${nome}.jpg`), type: "jpeg", quality: 80 });
+    }
   });
 
   teste("14: ?enviado=1 e eventos de clique continuam", async (abrir, exigir) => {

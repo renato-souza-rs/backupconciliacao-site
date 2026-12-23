@@ -603,8 +603,9 @@
 </section>
 
 <!-- ========== CTA / CONTATO ==========
-     Formulario via FormSubmit (e-mail para contato@). O site.js envia por
-     fetch; sem JS o form posta direto e volta com ?enviado=1.
+     Com FORM_SERVICO_ATIVO = false (site.js), o envio abre o WhatsApp com os
+     dados. Com true, vai por fetch ao FormSubmit (e-mail para contato@).
+     Sem JS o form posta direto ao FormSubmit e volta com ?enviado=1.
      ATIVACAO: o 1o envio dispara um e-mail de confirmacao do FormSubmit para
      contato@ — sem clicar nele, nenhum lead chega. -->
 <section id="contato">
@@ -616,6 +617,7 @@
         <input type="hidden" name="_subject" value="Novo contato pelo site — use e pague após 30 dias">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://backupconciliacao.com.br/?enviado=1#contato">
+        <input type="hidden" name="Origem" value="form_home">
         <div class="hp" aria-hidden="true"><label>Não preencha<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
         <label>Seu nome<input type="text" name="Nome" required autocomplete="name" maxlength="80"></label>
         <label>Rede ou empresa<input type="text" name="Rede" required autocomplete="organization" maxlength="120"></label>
@@ -674,7 +676,7 @@
       </div>
     </div>
     <p class="disclaimer">
-      <strong>Aviso:</strong> os dados de clientes exibidos nesta página são ilustrativos e fictícios, e as telas do sistema usam dados de demonstração, sem qualquer informação real de clientes. O total de empresas refere-se aos CNPJs ativos em clientes. As medições citadas (mais de R$ 800 milhões em vendas de cartão e mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas) vêm de dados históricos de redes clientes, anonimizados. O formulário de contato é processado pelo serviço FormSubmit, que entrega a mensagem por e-mail.
+      <strong>Aviso:</strong> os dados de clientes exibidos nesta página são ilustrativos e fictícios, e as telas do sistema usam dados de demonstração, sem qualquer informação real de clientes. O total de empresas refere-se aos CNPJs ativos em clientes. As medições citadas (mais de R$ 800 milhões em vendas de cartão e mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas) vêm de dados históricos de redes clientes, anonimizados. O formulário de contato abre o WhatsApp com os dados ou, com o serviço FormSubmit ativo, é entregue por e-mail.
     </p>
     <div class="copy">© <span id="ano">2026</span> Backup Conciliação · 42.183.883 RENATO DE AGUIAR SOUZA · CNPJ 42.183.883/0001-62 · Todos os direitos reservados · <a href="/privacidade/">Política de privacidade</a></div>
   </div>
