@@ -1,0 +1,31 @@
+# Avisa o IndexNow (Bing, Copilot e outros) quando uma página do site muda no main.
+# A lista, a espera pela publicação e o envio estão em scripts/avisar_indexnow.py.
+# Sem segredo: a chave IndexNow é pública, é o arquivo *.txt de 32 caracteres da raiz.
+name: Aviso aos buscadores (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/index.html"
+      - "sitemap.xml"
+      - "llms*.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # precisa do commit anterior ao push para saber o que mudou
+          persist-credentials: false
+
+      - name: Avisar as páginas alteradas
+        env:
+          ANTES: ${{ github.event.before }}
+          DEPOIS: ${{ github.sha }}
+        run: python3 scripts/avisar_indexnow.py "$ANTES" "$DEPOIS"
