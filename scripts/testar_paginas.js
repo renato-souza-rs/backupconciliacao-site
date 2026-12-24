@@ -4,6 +4,7 @@
 //   - sem rolagem horizontal (scrollWidth <= largura da janela);
 //   - sem erro de console nem erro de JavaScript;
 //   - FAQ visível (#faq) idêntico ao JSON-LD FAQPage, no DOM já renderizado;
+//   - na página de venda: formulário na primeira tela, com e sem o aviso de cookies, e a origem;
 //   - nos guias e operadoras: formulário com Origem certa e evento GA4
 //     "click_cta" disparado com a origem do botão do topo.
 // Os scripts de terceiros (GA, Metricool) são bloqueados: o teste é do nosso código.
@@ -139,6 +140,7 @@ async function testarCookies(navegador, BASE, largura) {
 const SERVICO = "formsubmit.co";
 const HOME = { url: "/", origem: "form_home", base: "home" };
 const GUIA = { url: "/guias/taxa-cielo-acima-do-contrato-posto/", origem: "guia_taxa_cielo_acima_do_contrato_posto", base: "guia_taxa_cielo_acima_do_contrato_posto" };
+const VENDA = { url: "/conciliacao-de-cartoes-para-postos/", origem: "lp_cartoes_postos", base: "lp_cartoes_postos" };
 // Dados fictícios, com caracteres que quebrariam um HTML ou um endereço montado por concatenação.
 const PESSOA = { Nome: 'Fulana "Exemplo" <b>& Cia</b>', Rede: "Rede Fictícia #1 & Filhos", CNPJs: "7", WhatsApp: "(11) 90000-1234" };
 const UTM = "utm_source=google&utm_medium=cpc&utm_campaign=busca_jan27";
@@ -240,7 +242,7 @@ function testesDeContato() {
   const t = [];
   const teste = (nome, fn) => t.push({ nome, fn });
 
-  for (const pagina of [HOME, GUIA]) teste(`1 e 10: chave false abre o WhatsApp com os dados (${pagina.url})`, async (abrir, exigir) => {
+  for (const pagina of [HOME, GUIA, VENDA]) teste(`1 e 10: chave false abre o WhatsApp com os dados (${pagina.url})`, async (abrir, exigir) => {
     const c = await abrir({ pagina, chave: false });
     await c.enviar();
     exigir(await c.esperarMsg("Abrimos o WhatsApp com os seus dados. É só tocar em Enviar."), "mensagem: " + await c.msg());
@@ -566,6 +568,59 @@ function testesDeContato() {
     }
   });
 
+  // Página de venda: o formulário precisa aparecer sem rolar, com e sem o aviso de cookies.
+  for (const [largura, altura] of [[1366, 768], [390, 740]]) for (const escolha of [null, "aceito"]) {
+    const situacao = `${largura}×${altura} ${escolha ? "sem" : "com"} o aviso de cookies`;
+    teste(`16: primeira tela da página de venda, ${situacao}`, async (abrir, exigir) => {
+      const c = await abrir({ pagina: VENDA, chave: false, escolha, largura, altura });
+      const m = await c.pg.evaluate(() => {
+        const cx = e => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, d: r.right, b: r.bottom }; };
+        // Visível de verdade: nada por cima do meio do elemento (é onde o aviso de cookies atrapalha).
+        const livre = e => { const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return !!t && (e.contains(t) || t.contains(e)); };
+        const f = document.getElementById("form-lead"), campo = f.elements.Nome, lead = document.querySelector("main .lead"), ck = document.querySelector(".ck");
+        return { form: cx(f), campo: cx(campo), rotulo: cx(campo.closest("label")), h1: cx(document.querySelector("h1")), campoLivre: livre(campo),
+                 botaoLivre: livre(f.querySelector("button[type=submit]")), linhas: Math.round(lead.getBoundingClientRect().height / parseFloat(getComputedStyle(lead).lineHeight)),
+                 aviso: !!ck && !ck.hidden, dentro: !!f.closest("#contato"), forms: document.forms.length, sw: document.documentElement.scrollWidth };
+      });
+      exigir(m.aviso === !escolha, "aviso de cookies fora do esperado");
+      exigir(m.dentro && m.forms === 1, "formulário fora de #contato ou mais de um na página");
+      exigir(m.sw <= largura, `rolagem horizontal (${m.sw}px)`);
+      exigir(m.campoLivre, "o primeiro campo está encoberto");
+      if (largura > 880) {
+        exigir(m.form.b <= altura, `o formulário termina em ${Math.round(m.form.b)}px (máx. ${altura})`);
+        exigir(m.form.x >= m.h1.d && m.form.y < m.h1.b + 200, "o formulário não está ao lado do texto");
+        exigir(m.botaoLivre, "o botão de envio está encoberto");
+      } else {
+        exigir(m.rotulo.y < 600 && m.campo.y < 600, `rótulo em ${Math.round(m.rotulo.y)}px e campo em ${Math.round(m.campo.y)}px (máx. 600)`);
+        exigir(m.linhas <= 3, `parágrafo de abertura com ${m.linhas} linhas (máx. 3)`);
+      }
+      if (PRINTS) { fs.mkdirSync(PRINTS, { recursive: true }); await c.pg.screenshot({ path: path.join(PRINTS, `venda-${largura}-vazio${escolha ? "" : "-com-aviso"}.png`) }); }
+    });
+  }
+
+  teste("17: página de venda, referência com a campanha no fim", async (abrir, exigir) => {
+    const c = await abrir({ pagina: VENDA, chave: false, query: UTM });
+    await c.enviar();
+    exigir(await c.esperarMsg("Abrimos o WhatsApp com os seus dados."), "mensagem: " + await c.msg());
+    const a = await c.abertas();
+    exigir(a.length === 1 && temOsQuatro(a[0].texto) && a[0].texto.endsWith(" (ref. form_lp_cartoes_postos · busca_jan27)"), "referência: " + (a[0] && a[0].texto.slice(-60)));
+    exigir(c.envios.length === 0, "chamou o serviço de formulário");
+    const w = await c.pg.evaluate(() => [...document.querySelectorAll('main a[data-wa][data-origem="lp_cartoes_postos"]')].map(e => new URL(e.href).searchParams.get("text")));
+    exigir(w.length > 0 && w.every(t => t.endsWith(" (ref. lp_cartoes_postos · busca_jan27)")), "botões de WhatsApp: " + JSON.stringify(w));
+  });
+
+  if (PRINTS) teste("prints da página de venda depois do envio", async (abrir, exigir) => {
+    fs.mkdirSync(PRINTS, { recursive: true });
+    for (const [largura, altura] of [[1366, 768], [390, 740]]) for (const [nome, chave, texto] of [["whatsapp", false, "Abrimos o WhatsApp"], ["recebido", true, "Recebido!"]]) {
+      const c = await abrir({ pagina: VENDA, chave, largura, altura });
+      await c.enviar();
+      exigir(await c.esperarMsg(texto), "mensagem: " + await c.msg());
+      await espera(800); // rolagem suave
+      exigir(await c.pg.evaluate(() => { const r = document.getElementById("form-msg").getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }), `${largura}px ${nome}: o aviso ficou fora da tela`);
+      await c.pg.screenshot({ path: path.join(PRINTS, `venda-${largura}-${nome}.png`) });
+    }
+  });
+
   teste("14: ?enviado=1 e eventos de clique continuam", async (abrir, exigir) => {
     let c = await abrir({ chave: false, query: "enviado=1" });
     exigir(await c.msg() === "Recebido! Retornamos pelo WhatsApp informado.", "enviado=1: " + await c.msg());
@@ -657,6 +712,12 @@ async function testarContato(navegador, BASE) {
         await pg.click(`.page-hero a[data-origem="topo_${origem}"]`);
         const ev = await pg.evaluate(() => (window.dataLayer || []).map(a => Array.from(a)).filter(a => a[0] === "event" && a[1] === "click_cta").map(a => a[2].origem));
         if (!ev.includes("topo_" + origem)) problemas.push("evento click_cta não disparou");
+      }
+      if (p === VENDA.url) {
+        if (r.formOrigem !== VENDA.origem || r.campoOrigem !== VENDA.origem) problemas.push(`formulário com origem ${r.formOrigem}/${r.campoOrigem} (esperado ${VENDA.origem})`);
+        await pg.click(`main a[data-origem="${VENDA.origem}"][href="#contato"]`);
+        const ev = await pg.evaluate(() => (window.dataLayer || []).map(a => Array.from(a)).filter(a => a[0] === "event" && a[1] === "click_cta").map(a => a[2].origem));
+        if (ev.join() !== VENDA.origem) problemas.push("click_cta: " + ev.join());
       }
       if (problemas.length) falhas++;
       console.log(`${problemas.length ? "ERR" : "OK "} ${largura}px ${p}  FAQ=${r.nFaq}${problemas.length ? "  " + problemas.join("; ") : ""}`);

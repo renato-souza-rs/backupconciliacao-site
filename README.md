@@ -7,6 +7,8 @@ Publicado em **https://backupconciliacao.com.br** via GitHub Pages.
 ## Conteúdo
 
 - `index.html` — home (sem dependências/build)
+- `conciliacao-de-cartoes-para-postos/` — página de venda: formulário na primeira tela, preço e
+  calculadora (origem `lp_cartoes_postos`). Um formulário só: o `site.js` lê `#form-lead` por id
 - `conciliacao-3-way-postos/` e `conciliacao-bancaria-postos/` — páginas de serviço (SEO)
 - `guias/` — guias práticos para o financeiro de redes de postos (índice + 1 pasta por guia)
 - `operadoras/` — uma página por operadora (índice + 1 pasta por operadora)
@@ -19,6 +21,8 @@ Publicado em **https://backupconciliacao.com.br** via GitHub Pages.
 - `llms-full.txt` — texto integral dos guias, operadoras e Sobre (gerado por
   `scripts/gerar_llms_full.py` a partir do HTML; rode de novo ao editar uma dessas páginas)
 - `robots.txt` / `sitemap.xml` — indexação (robôs de IA liberados explicitamente)
+  - `scripts/atualizar_sitemap.py` põe no `lastmod` a data do último commit que mudou a página fora
+    do rodapé. Rode depois do último commit de página (precisa do histórico: `git fetch --unshallow`)
 - `9678734e48b55fdac521f9ea5d77ca23.txt` — chave IndexNow (Bing/Copilot); não apagar
 - `CNAME` — domínio customizado do GitHub Pages
 
@@ -28,7 +32,8 @@ Antes de abrir PR, rode:
 
 - `python3 scripts/verificar_paginas.py` — FAQ visível = JSON-LD em todas as páginas, links
   internos, regras dos guias e das operadoras (title/description, JSON-LD, CTA), semelhança
-  entre páginas de operadora (máx. 60%) e `llms-full.txt` atualizado.
+  entre páginas de operadora (máx. 60%), regras da página de venda e `llms-full.txt` atualizado.
+  Data atrasada no `sitemap.xml` só gera aviso.
 - `NODE_PATH=$(npm root -g) node scripts/testar_paginas.js [pasta-dos-prints]` — Playwright
   em 1366 e 390 px: sem rolagem horizontal, sem erro de console, FAQ = JSON-LD no navegador,
   Origem do formulário, evento `click_cta` e o contato inteiro (envio, campanha, mensagens,
@@ -122,6 +127,20 @@ Rotina mensal:
 - Leads por guia (GA4) ÷ cliques do guia (Search Console) = taxa de conversão do guia.
   É ela que decide qual guia ganha o próximo esforço, não o tráfego.
 
+## Aviso automático aos buscadores (IndexNow)
+
+`.github/workflows/indexnow.yml` roda em cada push no `main` que mude um `index.html`, o `sitemap.xml`
+ou um `llms*.txt`. Ele chama `scripts/avisar_indexnow.py`, que:
+
+1. lista as páginas e os `llms*.txt` mudados naquele push, sem o que o `_config.yml` exclui e sem
+   caminho que comece com `.` ou `_`;
+2. espera até 5 minutos o GitHub Pages publicar; endereço que não responder 200 fica de fora;
+3. envia a lista ao IndexNow, que repassa ao Bing e a outros buscadores (o Google não participa).
+
+Não usa segredo: a chave é o arquivo `*.txt` de 32 caracteres da raiz. Se o IndexNow recusar, o
+motivo fica no log (aba **Actions**) e nada para. Push que só mude o `sitemap.xml` não envia nada.
+Para ver a lista sem enviar: `python3 scripts/avisar_indexnow.py --simular <commit-antes> <commit-depois>`.
+
 ## Como editar
 
 1. Abra `index.html` em qualquer editor.
@@ -148,12 +167,17 @@ tela "Configurar zona DNS" em **modo avançado**. Registros do site:
 
 Os demais registros da zona são do **e-mail** do domínio — **não remover**. Desde
 13/10/2026 o e-mail é **Google Workspace** (usuário `renatosouza@`, e `contato@` é
-alias dele): MX `1 smtp.google.com`; TXT SPF `v=spf1 include:_spf.google.com
-include:_spf.mail.hostinger.com ~all`; TXT `google._domainkey` (DKIM); TXT `_dmarc`
-`v=DMARC1; p=none`; 2 TXT `google-site-verification`. Os 3 CNAME de DKIM
-`hostingermail-*` e o include da Hostinger no SPF são da caixa Hostinger antiga
-(`contato@`, que não recebe mais nada) e ficaram para permitir rollback: recriar
-MX `5 mx1.hostinger.com` e `10 mx2.hostinger.com` devolve o e-mail à Hostinger.
+alias dele): MX `1 smtp.google.com`; TXT `google._domainkey` (DKIM); 2 TXT
+`google-site-verification`. Medido em 22/12/2026:
+
+- **SPF**: `v=spf1 include:_spf.google.com ~all`. Só o Google envia pelo domínio.
+- **DMARC** (TXT `_dmarc`): `p=reject`. E-mail que não passa por SPF nem DKIM alinhado é
+  recusado por quem recebe. Serviço novo que envie em nome do domínio precisa entrar no SPF
+  ou assinar com DKIM **antes** do primeiro envio.
+
+O SPF não inclui mais a Hostinger. Recriar os MX dela não basta para voltar à caixa antiga:
+o SPF e o DKIM teriam de ser refeitos antes, por causa do `p=reject`.
+
 O site não envia e-mail — a troca de MX não o afeta.
 
 ### O certificado não é emitido sozinho
