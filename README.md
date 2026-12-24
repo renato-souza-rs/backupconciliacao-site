@@ -64,9 +64,13 @@ A chave `FORM_SERVICO_ATIVO`, no bloco do formulário em `site.js`, escolhe o ca
 | `false` (atual) | Abre o WhatsApp da empresa com os dados preenchidos. O serviço de formulário não é chamado. |
 | `true` | Envia pelo FormSubmit (e-mail para `contato@`). Aos 3 s sem resposta oferece WhatsApp e e-mail e continua esperando; em erro, ou aos 20 s, avisa a falha com os mesmos botões, sem apagar os dados. |
 
+O WhatsApp com os dados (o envio e os botões do aviso) abre em janela nova. Onde o navegador não abre
+janela nova, como em alguns navegadores internos de aplicativo, a própria aba vai para o WhatsApp.
+
 Só troque para `true` depois de provar a entrega: abra o site com **`?teste=1`** no endereço, envie o
 formulário e confira a chegada na caixa. `?teste=1` força o caminho do serviço, põe `[TESTE] ` no assunto
-e no começo das mensagens de WhatsApp e não dispara `generate_lead`, `lead_whatsapp` nem `form_erro`.
+(do envio e do e-mail aberto pelo botão "ou envie por e-mail" do aviso) e no começo das mensagens de
+WhatsApp e não dispara `generate_lead`, `lead_whatsapp` nem `form_erro`.
 
 De onde veio o contato, sem gravar nada no aparelho:
 
