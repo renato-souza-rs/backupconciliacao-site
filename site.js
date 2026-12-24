@@ -236,6 +236,7 @@ if (t && n) {
   var RECEBIDO = "Recebido! Retornamos pelo WhatsApp informado.";
   var guardado = {};   // último envio, só na memória da página
   var pendentes = [];  // envios ao serviço ainda sem resposta
+  var ultimaAbertura = 0; // hora da última abertura do WhatsApp com dados (contra toque duplo)
 
   if (EH_TESTE) {
     var assunto = f.querySelector('input[name="_subject"]');
@@ -284,15 +285,29 @@ if (t && n) {
       return c[1] + ": " + (f.elements[c[0]].value.trim() || guardado[c[0]] || "");
     }).join("; ") + ".";
   }
+  // Com "noopener" o window.open devolve sempre null, e o código não saberia quando a janela
+  // não abriu (acontece em navegador interno de aplicativo). Por isso abre sem a opção, corta
+  // o vínculo com esta página logo em seguida e, se a janela não abriu, leva a própria aba.
+  //
+  // Toque duplo: devolve false, sem abrir, se a abertura anterior foi há menos de 1,5 s. O
+  // segundo toque pode ser outro envio, o mesmo botão do aviso ou o botão que o aviso acabou
+  // de pôr debaixo do dedo (a página rola para mostrá-lo).
   function abrirWhatsApp(origem){
-    window.open(linkWhatsApp(mensagem(), origem), "_blank", "noopener");
+    var agora = Date.now(), desde = agora - ultimaAbertura;
+    if (desde >= 0 && desde < 1500) return false;
+    ultimaAbertura = agora;
+    var url = linkWhatsApp(mensagem(), origem);
+    var w = window.open(url, "_blank");
+    if (w) { try { w.opener = null; } catch (_) {} }
+    else { location.href = url; }
     evento("lead_whatsapp", { origem: origem });
+    return true;
   }
   function acoesComDados(textoWhatsApp, origem){
     return [
       botao(textoWhatsApp, "btn-primary", function(){ abrirWhatsApp(origem); }),
       botao("ou envie por e-mail", "btn-ghost", function(ev){
-        abrirEmail({ para: EMAIL, assunto: "Quero usar e pagar após 30 dias", corpo: mensagem(), origem: origem, foco: ev.currentTarget, digitado: true });
+        abrirEmail({ para: EMAIL, assunto: (EH_TESTE ? "[TESTE] " : "") + "Quero usar e pagar após 30 dias", corpo: mensagem(), origem: origem, foco: ev.currentTarget, digitado: true });
       })
     ];
   }
@@ -376,13 +391,20 @@ if (t && n) {
     var peloServico = FORM_SERVICO_ATIVO || EH_TESTE;
     if (peloServico && (!window.fetch || !window.FormData)) return; // segue o POST tradicional
     ev.preventDefault();
-    // "required" aceita só espaços: esvazia para o navegador acusar o campo.
-    CAMPOS.forEach(function(c){ var el = f.elements[c[0]]; if (!el.value.trim()) el.value = ""; });
+    // Texto e telefone: apara as pontas. "required" aceita só espaços; aparado, o campo fica
+    // vazio e o navegador acusa. No campo numérico não se escreve: com digitação inválida o
+    // `value` vem vazio, e escrever nele apagaria o que a pessoa digitou.
+    CAMPOS.forEach(function(c){
+      var el = f.elements[c[0]], v = el.value.trim();
+      if (el.type !== "number" && v !== el.value) el.value = v;
+    });
     if (!f.reportValidity()) return;
     CAMPOS.forEach(function(c){ guardado[c[0]] = f.elements[c[0]].value.trim(); });
     if (peloServico) { enviarPeloServico(); return; }
     // Sem espera: é o gesto da pessoa, e por isso o navegador não bloqueia a janela.
-    abrirWhatsApp("form_" + BASE);
+    // Segundo envio de um toque duplo: nada abre e o aviso fica como está. O preventDefault
+    // já foi chamado lá em cima, então o formulário nunca segue para o `action`.
+    if (!abrirWhatsApp("form_" + BASE)) return;
     aviso("ok", "Abrimos o WhatsApp com os seus dados. É só tocar em Enviar.",
       acoesComDados("Abrir o WhatsApp de novo", "form_" + BASE));
     mostrarBloco();
