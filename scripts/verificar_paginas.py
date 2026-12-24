@@ -23,6 +23,8 @@ Na página de venda (/conciliacao-de-cartoes-para-postos/): title com a frase da
   botões, palavras vetadas, nada carregado de fora, imagens com medida e semelhança de no
   máximo 60% com /conciliacao-3-way-postos/ e com a home.
 Em todas as páginas, também: nenhum link interno ("/...") quebrado.
+Na home e no /sobre/: JSON-LD SoftwareApplication com o preço publicado e sem nota.
+O sitemap.xml com lastmod mais de 7 dias atrás da última mudança da página só gera aviso.
 O llms-full.txt precisa estar igual ao que scripts/gerar_llms_full.py gera.
 Entre as operadoras: semelhança do texto do <main> (nome da operadora trocado
   por X, difflib.SequenceMatcher por palavras) de no máximo 60% entre duas páginas.
@@ -302,6 +304,17 @@ def verificar(caminho, erros, sitemap, llms):
             erros.append(f"{rel}: JSON-LD inválido ({e})")
     t = tipos(objs)
 
+    # O serviço descrito como software, na home e no /sobre/, com o preço publicado
+    if rel in ("index.html", os.path.join("sobre", "index.html")):
+        soft = t.get("SoftwareApplication", {})
+        oferta = soft.get("offers", {})
+        medida = oferta.get("priceSpecification", {})
+        if (soft.get("applicationCategory"), soft.get("operatingSystem")) != ("BusinessApplication", "Web"):
+            erros.append(f"{rel}: sem JSON-LD SoftwareApplication (BusinessApplication, Web)")
+        elif (oferta.get("price"), oferta.get("priceCurrency"), medida.get("price"), medida.get("unitText")) != (
+                "150.00", "BRL", "150.00", "por empresa (CNPJ) por mês") or "aggregateRating" in soft or "review" in soft:
+            erros.append(f"{rel}: SoftwareApplication com oferta fora do esperado ou com nota de avaliação")
+
     # FAQ visível == JSON-LD FAQPage
     visivel = [(norm(q), norm(a)) for q, a in p.faq]
     ld = [(norm(x["name"]), norm(x["acceptedAnswer"]["text"])) for x in t.get("FAQPage", {}).get("mainEntity", [])]
@@ -424,6 +437,25 @@ def semelhanca_operadoras(erros):
         print("maior semelhança: %d%%" % round(pior * 100))
 
 
+def avisar_datas_do_sitemap():
+    """Só avisa: o merge por squash cria um commit com data nova, então atraso não pode ser erro."""
+    from datetime import date
+    import atualizar_sitemap
+    try:
+        entradas = atualizar_sitemap.entradas()
+    except atualizar_sitemap.SemHistorico as e:
+        print(f"AVISO  datas do sitemap.xml não conferidas: {e}")
+        return
+    atrasadas = [(u, a, d) for u, a, d in entradas
+                 if d and (date.fromisoformat(d) - date.fromisoformat(a)).days > 7]
+    for url, atual, data in atrasadas:
+        print(f"AVISO  sitemap.xml: {url} com lastmod {atual}, mas a página mudou em {data}")
+    if atrasadas:
+        print("       rode python3 scripts/atualizar_sitemap.py depois do último commit de página")
+    else:
+        print(f"OK  sitemap.xml: datas em dia ({len(entradas)} endereços)")
+
+
 def main():
     sitemap = open(os.path.join(RAIZ, "sitemap.xml"), encoding="utf-8").read()
     llms = open(os.path.join(RAIZ, "llms.txt"), encoding="utf-8").read()
@@ -443,6 +475,7 @@ def main():
         erros.append("llms-full.txt desatualizado: rode python3 scripts/gerar_llms_full.py")
     else:
         print("OK  llms-full.txt atualizado com o texto das páginas")
+    avisar_datas_do_sitemap()
     for indice in ("guias", "operadoras"):
         if f"{SITE}/{indice}/" not in sitemap:
             erros.append(f"sitemap.xml: sem /{indice}/")
