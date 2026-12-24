@@ -18,6 +18,10 @@ Nos guias (/guias/<slug>/):
 Nas operadoras (/operadoras/<slug>/): as mesmas regras, com JSON-LD Service no
   lugar de Article, data-origem="operadora_<slug>", links para 2 guias e sem
   faixa de palavras.
+Na página de venda (/conciliacao-de-cartoes-para-postos/): title com a frase da busca,
+  canonical, JSON-LD Service com as três ofertas, BreadcrumbList e FAQPage, origem dos
+  botões, palavras vetadas, nada carregado de fora, imagens com medida e semelhança de no
+  máximo 60% com /conciliacao-3-way-postos/ e com a home.
 Em todas as páginas, também: nenhum link interno ("/...") quebrado.
 O llms-full.txt precisa estar igual ao que scripts/gerar_llms_full.py gera.
 Entre as operadoras: semelhança do texto do <main> (nome da operadora trocado
@@ -167,6 +171,84 @@ def tipos(objs):
     return out
 
 
+# ----- Página de venda -----
+VENDA = "conciliacao-de-cartoes-para-postos"
+VENDA_ORIGEM = "lp_cartoes_postos"
+VENDA_PRECOS = [100.0, 150.0, 250.0]
+# Expressões que não podem aparecer no texto da página de venda (docs/marketing/README.md).
+VETADO = re.compile(r"\bgr[áa]tis\b|\bgratuit[oa]s?\b|\btestes?\b|\btrial\b|\bfree\b|sem cobran[çc]a|sem custo|"
+                    r"sem multa|sem prazo m[íi]nimo|sem taxa escondida|primeira cobran[çc]a|\badquirentes?\b", re.I)
+
+
+def verificar_venda(rel, bruto, p, t, n_faq, texto, sitemap, llms, erros):
+    """Regras próprias da página de venda: não é guia nem operadora."""
+    url, falhas = f"{SITE}/{VENDA}/", []
+    titulo, desc = norm(p.title), norm(p.desc)
+    if len(titulo) > 60 or "Conciliação de cartões para postos" not in titulo:
+        falhas.append(f"title com {len(titulo)} caracteres ou sem \"Conciliação de cartões para postos\": {titulo!r}")
+    if not 0 < len(desc) <= 155:
+        falhas.append(f"description com {len(desc)} caracteres (1 a 155)")
+    if f'<link rel="canonical" href="{url}">' not in bruto:
+        falhas.append("canonical diferente da própria URL")
+    for tipo in ("Service", "BreadcrumbList", "FAQPage"):
+        if tipo not in t:
+            falhas.append(f"sem JSON-LD {tipo}")
+    ofertas = [o.get("priceSpecification", {}) for o in t.get("Service", {}).get("offers", [])]
+    if sorted(float(o.get("price", 0)) for o in ofertas) != VENDA_PRECOS or any(
+            o.get("@type") != "UnitPriceSpecification" or o.get("priceCurrency") != "BRL"
+            or o.get("unitText") != "por empresa (CNPJ) por mês" for o in ofertas):
+        falhas.append(f"ofertas do Service fora do esperado: {ofertas}")
+    if n_faq != 4:
+        falhas.append(f"FAQ com {n_faq} perguntas (esperado 4)")
+    if p.form_origem != VENDA_ORIGEM or p.campos_origem != [VENDA_ORIGEM]:
+        falhas.append(f"formulário com origem {p.form_origem!r}/{p.campos_origem} (esperado {VENDA_ORIGEM!r})")
+    com_origem = [o for _, o in p.origens if o == VENDA_ORIGEM]
+    if len(com_origem) < 3:
+        falhas.append(f"{len(com_origem)} elementos com data-origem={VENDA_ORIGEM!r} (mínimo 3)")
+    for link in ("/preco/", "/conciliacao-3-way-postos/"):
+        if link not in re.findall(r'href="([^"]+)"', bruto[bruto.find("<main"):bruto.find("</main>")]):
+            falhas.append(f"sem link para {link} no conteúdo")
+    for nome, conteudo in (("sitemap.xml", sitemap), ("llms.txt", llms)):
+        if url not in conteudo:
+            falhas.append(f"fora do {nome}")
+    if EMOJI.search(bruto):
+        falhas.append("contém emoji")
+    # title, descrições e JSON-LD também são texto que alguém lê
+    metas = re.findall(r'<meta (?:name|property)="[^"]*(?:title|description)" content="([^"]*)"', bruto)
+    for achado in VETADO.finditer("\n".join([texto, titulo, *metas])):
+        falhas.append(f"expressão vetada: {achado.group(0)!r}")
+    if re.search(r'\bsrc="(?:https?:)?//|<link rel="stylesheet" href="(?:https?:)?//', bruto):
+        falhas.append("carrega arquivo de fora do site")
+    for img in re.findall(r"<img\b[^>]*>", bruto):
+        if not (re.search(r'\bwidth="\d+"', img) and re.search(r'\bheight="\d+"', img)):
+            falhas.append(f"imagem sem largura e altura: {img}")
+    if falhas:
+        erros.extend(f"{rel}: {f}" for f in falhas)
+    else:
+        print(f"OK  {rel}: title {len(titulo)}, description {len(desc)}, {len(com_origem)} elementos com a origem")
+
+
+def semelhanca_venda(erros):
+    """A página de venda precisa ter texto próprio: compara com a 3-way e com a home."""
+    from difflib import SequenceMatcher
+    caminho = os.path.join(RAIZ, VENDA, "index.html")
+    if not os.path.exists(caminho):
+        erros.append(f"{VENDA}/index.html: a página de venda não existe")
+        return
+    # Na home o <main> é só a primeira dobra: vale tudo entre o cabeçalho e o rodapé.
+    home = open(os.path.join(RAIZ, "index.html"), encoding="utf-8").read()
+    home = home[home.index("</header>") + len("</header>"):home.index("<footer>")]
+    home = norm(re.sub(r"<[^>]+>", " ", re.sub(r"<!--[\s\S]*?-->|<script[\s\S]*?</script>", " ", home))).split()
+    nova = palavras_main(caminho)
+    print()
+    for nome, outra in (("/conciliacao-3-way-postos/", palavras_main(os.path.join(RAIZ, "conciliacao-3-way-postos", "index.html"))),
+                        ("home", home)):
+        ida, volta = SequenceMatcher(None, nova, outra).ratio(), SequenceMatcher(None, outra, nova).ratio()
+        print(f"Semelhança da página de venda com {nome}: {ida:.0%} e {volta:.0%} (máx. {LIMITE_SEMELHANCA:.0%})")
+        if max(ida, volta) > LIMITE_SEMELHANCA:
+            erros.append(f"{VENDA} × {nome}: {max(ida, volta):.0%} de semelhança (máx. {LIMITE_SEMELHANCA:.0%})")
+
+
 def verificar(caminho, erros, sitemap, llms):
     rel = os.path.relpath(caminho, RAIZ)
     p = Leitor()
@@ -245,6 +327,9 @@ def verificar(caminho, erros, sitemap, llms):
                 erros.append(f"{rel}: link interno quebrado {h}")
 
     caminho_url = rel.replace(os.sep, "/")
+    if caminho_url == f"{VENDA}/index.html":
+        verificar_venda(rel, bruto_html, p, t, len(ld), "\n".join(partes), sitemap, llms, erros)
+        return
     m = re.match(r"(guias|operadoras)/([^/]+)/index\.html$", caminho_url)
     if not m:
         return
@@ -347,6 +432,7 @@ def main():
     for caminho in paginas:
         verificar(caminho, erros, sitemap, llms)
     semelhanca_operadoras(erros)
+    semelhanca_venda(erros)
     for frase in frases_que_insinuam_acesso(llms):
         erros.append(f"llms.txt: frase diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
     # llms-full.txt precisa refletir o texto atual das páginas
