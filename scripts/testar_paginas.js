@@ -143,20 +143,24 @@ const GUIA = { url: "/guias/taxa-cielo-acima-do-contrato-posto/", origem: "guia_
 const PESSOA = { Nome: 'Fulana "Exemplo" <b>& Cia</b>', Rede: "Rede Fictícia #1 & Filhos", CNPJs: "7", WhatsApp: "(11) 90000-1234" };
 const UTM = "utm_source=google&utm_medium=cpc&utm_campaign=busca_jan27";
 const OK_JSON = { status: 200, json: { success: "true", message: "ok" } };
+const TRAVA_MS = 1600; // um pouco mais que a trava de toque duplo do site (1,5 s)
 const espera = ms => new Promise(r => setTimeout(r, ms));
 
 // Abre uma página pronta para o ensaio. `servico(n)` decide a resposta do n-ésimo envio:
-// { status, json, atraso } ou null (nunca responde).
-async function abrirCenario(navegador, BASE, { pagina = HOME, query = "", chave, escolha = "aceito", servico = () => OK_JSON, largura = 1366, altura = 900, relogio = false }) {
+// { status, json, atraso } ou null (nunca responde). `janela` é o que o espião de window.open
+// devolve: um objeto (a janela abriu; cada chamada guarda a sua cópia) ou null (não abriu).
+async function abrirCenario(navegador, BASE, { pagina = HOME, query = "", chave, escolha = "aceito", servico = () => OK_JSON, largura = 1366, altura = 900, relogio = false, janela = { opener: "pai" } }) {
   const ctx = await navegador.newContext({ viewport: { width: largura, height: altura } });
   const c = { ctx, pagina, envios: [], medicao: [], dialogos: 0, avisos: [] };
-  await ctx.addInitScript(esc => {
+  await ctx.addInitScript(({ esc, janela }) => {
     if (esc) try { localStorage.setItem("bc_cookies", JSON.stringify({ escolha: esc, em: Date.now() })); } catch (_) {}
     window.__abertas = [];
-    window.open = (url, alvo, opcoes) => { window.__abertas.push({ url: String(url), alvo, opcoes, gesto: navigator.userActivation.isActive }); return null; };
-    // Último a ouvir o envio: conta as janelas já abertas dentro do próprio evento.
-    window.addEventListener("submit", () => { window.__noEnvio = window.__abertas.length; });
-  }, escolha);
+    window.__prevenidos = [];
+    window.open = (url, alvo, opcoes) => { const w = janela && { ...janela }; window.__abertas.push({ url: String(url), alvo, opcoes, gesto: navigator.userActivation.isActive, janela: w }); return w; };
+    // Último a ouvir o envio: conta as janelas já abertas dentro do próprio evento e
+    // anota se o envio nativo foi cancelado (o formulário nunca pode seguir para o action).
+    window.addEventListener("submit", ev => { window.__noEnvio = window.__abertas.length; window.__prevenidos.push(ev.defaultPrevented); });
+  }, { esc: escolha, janela });
   await ctx.route(url => !url.href.startsWith(BASE), async rota => {
     const req = rota.request(), host = new URL(req.url()).hostname;
     if (/googletagmanager|google-analytics|metricool/.test(host)) c.medicao.push(host);
@@ -206,6 +210,8 @@ async function abrirCenario(navegador, BASE, { pagina = HOME, query = "", chave,
 }
 
 const temOsQuatro = t => Object.values(PESSOA).every(v => t.includes(v));
+// Espera uma condição do lado do teste (ex.: um pedido interceptado chegar).
+const ate = async (cond, limite = 3000) => { const fim = Date.now() + limite; while (Date.now() < fim) { if (cond()) return true; await espera(50); } return cond(); };
 const vazio = v => v.every(x => x === "");
 const intacto = v => JSON.stringify(v) === JSON.stringify(Object.values(PESSOA));
 
@@ -239,7 +245,8 @@ function testesDeContato() {
     await c.enviar();
     exigir(await c.esperarMsg("Abrimos o WhatsApp com os seus dados. É só tocar em Enviar."), "mensagem: " + await c.msg());
     const a = await c.abertas();
-    exigir(a.length === 1 && a[0].url.startsWith("https://wa.me/55") && a[0].alvo === "_blank" && a[0].opcoes === "noopener" && a[0].gesto, "window.open: " + JSON.stringify(a));
+    exigir(a.length === 1 && a[0].url.startsWith("https://wa.me/55") && a[0].alvo === "_blank" && a[0].opcoes === undefined && a[0].gesto, "window.open: " + JSON.stringify(a));
+    exigir(a[0] && a[0].janela && a[0].janela.opener === null, "a janela do WhatsApp ficou com opener");
     exigir(await c.pg.evaluate(() => window.__noEnvio) === 1, "a janela não abriu dentro do próprio envio");
     exigir(a[0] && temOsQuatro(a[0].texto), "faltam dados na mensagem");
     exigir(a[0] && a[0].texto.endsWith(` (ref. form_${pagina.base})`), "referência: " + (a[0] && a[0].texto.slice(-60)));
@@ -248,11 +255,55 @@ function testesDeContato() {
     exigir(intacto(await c.campos()), "o formulário foi limpo");
     // Corrigiu um campo depois de enviar: a nova abertura leva o valor corrigido.
     await c.pg.fill('#form-lead [name="CNPJs"]', "8");
+    await espera(TRAVA_MS); // antes disso a segunda abertura seria tratada como toque duplo (1d)
     await c.clicarMsg("Abrir o WhatsApp de novo");
     const b = await c.abertas();
-    exigir(b.length === 2 && b[1].texto.includes("Postos (CNPJs): 8;") && (await c.eventos("lead_whatsapp")).length === 2, "Abrir o WhatsApp de novo");
+    exigir(b.length === 2 && b[1].texto.includes("Postos (CNPJs): 8;") && b[1].janela.opener === null && (await c.eventos("lead_whatsapp")).length === 2, "Abrir o WhatsApp de novo");
     await c.pg.fill('#form-lead [name="CNPJs"]', PESSOA.CNPJs);
     await conferirPrivacidade(c, exigir, true);
+    exigir(c.envios.length === 0, "chamou o serviço de formulário");
+  });
+
+  // Navegador que não abre janela nova (alguns navegadores internos de aplicativo): a própria
+  // aba vai para o WhatsApp. O wa.me responde 204 aqui, então o navegador fica na página.
+  teste("1c: sem janela nova, a própria aba vai para o WhatsApp", async (abrir, exigir) => {
+    const c = await abrir({ chave: false, janela: null });
+    const idas = [];
+    await c.ctx.route("https://wa.me/**", r => { idas.push(new URL(r.request().url()).searchParams.get("text") || ""); return r.fulfill({ status: 204 }); });
+    await c.enviar();
+    exigir(await ate(() => idas.length === 1), "o envio não levou a própria aba ao wa.me");
+    exigir(idas[0] && temOsQuatro(idas[0]) && idas[0].endsWith(" (ref. form_home)"), "mensagem na própria aba: " + (idas[0] || "").slice(-60));
+    exigir(await c.esperarMsg("Abrimos o WhatsApp com os seus dados.") && (await c.eventos("lead_whatsapp")).length === 1, "lead_whatsapp depois do envio pela própria aba");
+    await espera(TRAVA_MS);
+    await c.clicarMsg("Abrir o WhatsApp de novo");
+    exigir(await ate(() => idas.length === 2), "Abrir o WhatsApp de novo não levou a própria aba ao wa.me");
+    exigir(idas[1] && temOsQuatro(idas[1]) && idas[1].endsWith(" (ref. form_home)") && (await c.eventos("lead_whatsapp")).length === 2, "segunda ida pela própria aba");
+    const a = await c.abertas();
+    exigir(a.length === 2 && a.every(x => x.alvo === "_blank" && x.opcoes === undefined && x.janela === null), "window.open: " + JSON.stringify(a));
+    exigir(c.envios.length === 0, "chamou o serviço de formulário");
+  });
+
+  // Toque duplo: nenhuma abertura do WhatsApp com dados menos de 1,5 s depois da anterior.
+  // O segundo toque pode ser outro envio ou cair no botão que o aviso acabou de criar (a
+  // página rola para mostrar o aviso, e o botão novo para debaixo do dedo).
+  teste("1d: toque duplo abre uma janela só", async (abrir, exigir) => {
+    const c = await abrir({ chave: false });
+    const conta = async () => `${(await c.abertas()).length} janela(s) e ${(await c.eventos("lead_whatsapp")).length} lead_whatsapp`;
+    const de_novo = () => c.pg.evaluate(() => [...document.querySelectorAll("#form-msg button")].find(b => b.textContent === "Abrir o WhatsApp de novo").click());
+    await c.preencher();
+    await c.pg.dblclick("#form-lead button[type=submit]");
+    exigir(await c.esperarMsg("Abrimos o WhatsApp com os seus dados."), "mensagem: " + await c.msg());
+    exigir(await conta() === "1 janela(s) e 1 lead_whatsapp", "clique duplo no envio: " + await conta());
+    await de_novo();
+    exigir(await conta() === "1 janela(s) e 1 lead_whatsapp", "segundo toque no botão do aviso, logo depois do envio: " + await conta());
+    await espera(TRAVA_MS);
+    await c.pg.click("#form-lead button[type=submit]");
+    exigir(await conta() === "2 janela(s) e 2 lead_whatsapp", "o envio feito depois da trava não abriu de novo: " + await conta());
+    await espera(TRAVA_MS);
+    await de_novo(); await de_novo();
+    exigir(await conta() === "3 janela(s) e 3 lead_whatsapp", "clique duplo no botão do aviso: " + await conta());
+    const p = await c.pg.evaluate(() => window.__prevenidos);
+    exigir(p.length === 3 && p.every(Boolean), "envio que seguiria para o action do formulário: " + JSON.stringify(p));
     exigir(c.envios.length === 0, "chamou o serviço de formulário");
   });
 
@@ -262,6 +313,33 @@ function testesDeContato() {
     await c.pg.fill('#form-lead [name="Nome"]', "   ");
     await c.pg.click("#form-lead button[type=submit]");
     exigir((await c.abertas()).length === 0 && await c.msg() === "", "abriu o WhatsApp com campo vazio");
+  });
+
+  teste("1e: pontas aparadas no envio e digitação inválida preservada no campo de postos", async (abrir, exigir) => {
+    let c = await abrir({ chave: true });
+    await c.preencher();
+    const texto = ["Nome", "Rede", "WhatsApp"];
+    for (const k of texto) await c.pg.fill(`#form-lead [name="${k}"]`, `  ${PESSOA[k]}  `);
+    await c.pg.click("#form-lead button[type=submit]");
+    await c.esperarMsg("Recebido!");
+    const e = c.envios[0] || {};
+    exigir(texto.every(k => e[k] === PESSOA[k]), "envio com espaços nas pontas: " + JSON.stringify(texto.map(k => e[k])));
+
+    // "1e" num campo numérico: o navegador guarda o texto, devolve value vazio (badInput) e
+    // barra o envio antes de o nosso código rodar.
+    c = await abrir({ chave: false });
+    await c.preencher();
+    await c.pg.fill('#form-lead [name="CNPJs"]', "");
+    await c.pg.locator('#form-lead [name="CNPJs"]').pressSequentially("1e");
+    await c.pg.click("#form-lead button[type=submit]");
+    await espera(200);
+    const digitado = () => c.pg.evaluate(() => document.querySelector('#form-lead [name="CNPJs"]').validity.badInput);
+    exigir(await digitado() && (await c.pg.evaluate(() => window.__prevenidos)).length === 0, "o navegador deixou passar o número inválido");
+    // Se o envio chegar ao código mesmo assim (navegador sem essa barreira), ele não escreve
+    // no campo: escrever apagaria o que a pessoa digitou e trocaria o aviso por "preencha".
+    await c.pg.evaluate(() => document.getElementById("form-lead").dispatchEvent(new Event("submit", { bubbles: true, cancelable: true })));
+    exigir(await digitado(), "o código apagou o que foi digitado no campo de postos");
+    exigir((await c.abertas()).length === 0 && await c.msg() === "" && c.envios.length === 0, "enviou com número inválido");
   });
 
   teste("2: chave true, sucesso", async (abrir, exigir) => {
@@ -285,7 +363,7 @@ function testesDeContato() {
     exigir((await c.eventos("form_erro")).map(e => e.origem + "/" + e.motivo).join() === "form_home/http_500", "form_erro: " + JSON.stringify(await c.eventos("form_erro")));
     await c.clicarMsg("Enviar meus dados pelo WhatsApp");
     const a = await c.abertas();
-    exigir(a.length === 1 && a[0].gesto && temOsQuatro(a[0].texto) && a[0].texto.endsWith(" (ref. reserva_home)"), "WhatsApp de reserva: " + JSON.stringify(a));
+    exigir(a.length === 1 && a[0].gesto && temOsQuatro(a[0].texto) && a[0].texto.endsWith(" (ref. reserva_home)") && a[0].janela.opener === null, "WhatsApp de reserva: " + JSON.stringify(a));
     exigir((await c.eventos("lead_whatsapp")).map(e => e.origem).join() === "reserva_home", "lead_whatsapp");
     await conferirPrivacidade(c, exigir, true);
   });
@@ -424,6 +502,12 @@ function testesDeContato() {
         await c.clicarMsg("Enviar meus dados pelo WhatsApp");
         const a = await c.abertas();
         exigir(a.length === 1 && a[0].texto.startsWith("[TESTE] ") && temOsQuatro(a[0].texto), "WhatsApp sem [TESTE]");
+        // O e-mail aberto pelo aviso também diz que é ensaio (fora do ensaio: teste 10).
+        await c.clicarMsg("ou envie por e-mail");
+        await c.pg.click('.em-fundo [data-em="gmail"]');
+        const g = (await c.abertas())[1];
+        const su = g ? new URL(g.url).searchParams.get("su") : null;
+        exigir(su === "[TESTE] Quero usar e pagar após 30 dias", "assunto do e-mail do ensaio: " + su);
       }
       for (const ev of ["generate_lead", "lead_whatsapp", "form_erro"]) exigir((await c.eventos(ev)).length === 0, ev + " disparou no ensaio");
     }
