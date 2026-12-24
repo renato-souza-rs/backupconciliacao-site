@@ -1,54 +1,84 @@
 {
- "atualizado": "2026-12-24T02:32-03:00",
+ "atualizado": "2026-12-24T13:14-03:00",
  "itens": [
   {
    "tema": "trib",
-   "titulo": "A reforma tributária e a nova disputa federativa",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUJGRXVqSVBRelYzRU4tcXNPWmxmMEhYR1ZrTlBNSWItaS1KTDd4YkxXUWVCVmZfQUQ1TkZTakdyODk3d1ZuS0FOQzRXd0NxcUFZcUExMlg1QXl6QnM3YVpXVTFlSk1LMDZEaGx2OW5SeTJNSVdDbldqcTJRWFZLaktFRTc0ZHRVeFh3NFdnM1VzZnFmRDltU0N2amZUQk1kaTNnX3pRaDQyUmhKUmRj0gG-AUFVX3lxTE9EMUR1Sng3TTNhM1hQdF9ZZ1JIT01lX2Exa2NodEZIRlBSV1ZLcW9keUkxY1pGX21DWEl4MEpUd3lTUjB6MUJ2VFh1QkRjbi1RQk50SFp1ZzMwd1hNQ0MxYUF5RW8ybTZaU3NLZkVCXzF5YTc0d1ZqMmx5clBwVE1PMUdBX0dQcjU5YnpVdWVNS25JVkV4YjkwcUZqR3M4a2pDTlhleHFoZi1ZZkxwckVWc3VnOHZHcWU4RS1kUWc?oc=5",
+   "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd211VDlHSDR1eTVMdFJZVjRtRkRkVEFZZnRqVFpwaXJ3bVZVZGZKTmJDTVQyRExuRmlLUE5kd051NFhiX1hyeko5ZEtxNE8tOW1McklPSUVjN0ZCLTBzMGc0bDhTMmtuNWFuUzFwMEVrTFN1bXQtWUlwYmRfTndHU2hwTFpNWnYydnFsZnhUQWdxa3dpdldaMmZmdXN0UmdDWUxuNV9nVG52YThhTWsyeXpoOUlPbG5lN1pqejZ3UjFFdzRPTXRtQTNSaDh0eGNfN250THhDc0k2Nnlk?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "site": "www1.folha.uol.com.br",
+   "publicado": "2026-12-24T12:45-03:00",
+   "repercute": 15,
+   "dado": "Receita Federal"
+  },
+  {
+   "tema": "comb",
+   "titulo": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbktwdWNhdnhIemhaVHVObnQwblRjMzdkb1ZxTGxIZTVjNTI5Ql8zWDVUUWE0WGlYSkFlVGpTMDdtNXItdV9RRVRwWTVpMm1KUWZvOHVLblI0X3Q1c28xc18zSE1sN0tZUG45OWVvazhwcjZYdDVCZ0pEUG80RVBLd3hsUk85SFNXSG5iZkQ1ZXlic2ItWFFUcjdqN2pPZGUyeWZ3bzJBM2Jvck1jSXBUVnhBS3lLdU9qcmNmSVdrQndmdlNMek9mbFFQSjloUFIxM0VvNjV2VjnSAecBQVVfeXFMT3czV3MxNFhVOWRCMHp4YUp0cG4zenVBSWV3SjkyekhGLU9wb1Y0YU1mck1YQjIzWnVmSlpBa2JWWEZiMlllaFRQNU9PRnVPRnN2cFVKWXMteXdZSE9DQXFWS0hIcVk2TkQ4ZUNZMkZSTGZhZFFpN3NCc2RHbnJmdmlBcVlvWUFwM2VCSGduU0dQYWNYYmR0YnpEUmVvVDhseXZMeDZQdUxBWjBUZXZqOWR1Vnk2d0ZsaEZFcXk3VWJyZXNwQ2FtTmNwbFFkYmhHenc3Ni15Z2hmb1JEbm84YUEteHpweXVn?oc=5",
    "fonte": "O GLOBO",
    "site": "oglobo.globo.com",
-   "publicado": "2026-12-24T00:04-03:00",
-   "repercute": 17,
+   "publicado": "2026-12-24T12:14-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeldnVmFZVjA2b1V6ZDNqbmJsWUdwWVZNYjl1cVhtQTh5emNBSnpoQWdNR3ZMd0JxNlNKWmNkVGhsaUZ6UW9wdlFSMnljYWNIaFdGV09iVERqM01tTHN0eU5Ka2N2Y1FSX0ZHSDRyLUdjVWllQmhoOExMYWEyNjNFSlV6WnR4WFpUYzVSWVg1Z3ZwYVpNMHQ0ZnAzamNxNVhwRUlYMGhOVjN0NFRoODcwcV83WHpPR214LWVXU2RZYUFXYkpCa2oyMnQ4aS1YanJWOUFpZ2lLVW9wQmNPenAyMtIB7wFBVV95cUxPbXBKRV9UeHFKeUZWM0FUUFFVSXBUT3JkQ01hLUpsRXE1NzVqeVYtYnNPdm4wd0cxS0FkUGd2OTMyM3JHdXpndEpqTGxKdHdsVHZfdE1hRHFiamFQOWg0UnNmSW5JQXdHX3Z4czBaMDB6RGMtbDVXSlc5cUpiSnBURkNhRHBpWVE4bUxhZ2ZKZEpoNzNMYnNFWlc3M0ROVEJ4c0xTVTRQWkRMSjM2bFVYcEVXZW82NmJoQmhTYTQzLW5KX2pfeXlUanBlVkt4eHhjSjFaQkFncGRZeDluM0stVHBYemtLT20ySFFidUJYcw?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2026-12-24T11:10-03:00",
+   "repercute": 9,
    "dado": null
   },
   {
    "tema": "trib",
-   "titulo": "PRD questiona fiscalização do IBS no STF e defende autonomia municipal",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHhEZGVZRXRqUFNkbE1kWEhFRncxOWlBanhSSDVWUUlONUVER3U2UGF4bWlpTG82YW5TbndBYV9nc0lSZmhSU3BBb2Q5ZVdHajc5NjBSc0JoMElhQnJCcjFXRU9ncVBOU1AtVDdwT0d4WWphUEdaX3UxelNnbGY1ek56ellTcjZxZld1OERQSUxQMXVtUnN3QnNRYndSTHFFY0NHcmNHcU50VmpQTVpaY2xFUjZ4TU1SLVl3aA?oc=5",
-   "fonte": "Gazeta do Povo",
-   "site": "gazetadopovo.com.br",
-   "publicado": "2026-12-23T21:42-03:00",
-   "repercute": null,
-   "dado": "STF"
-  },
-  {
-   "tema": "comb",
-   "titulo": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUTV6cWR2LXZsODZQZkZGSEN6OGExU2ZrWlVSUlRvdnE0X3VFTnNyZ2xEWUhXTmVNN1QxdEtfVldiNWFBWUpQWkVwaDdWQ3pBVUhSMEFOVE5Ua2tnM19zRkRmY0lGWXBaMzRuRmtBamhNSTdTalBXQVRTM0MyRkdNSkRyWmhRQ1RJMldoanhzLVphc3RHZ0RYTVZtejd3RnVRWGhnNWRzX3dQN2lEOGZpTWQxc0FYMmNZaVlXNTN4bjJiWDBNQUpEUEQtSkI3Zld6U2lxdWREQzZya3hiOFZ5VGp5YWzSAfMBQVVfeXFMUE9pMlVINHFMd0lyU0ZfbF9lM0duTDF6Tlc4bkM3V3RTS20yblQzdjhXNEZmUWhzLU13X3RzWjl5b09PS3B1bWNybTkxalZQVUp1MWdaXzZ4aG9jWFBqaHZRSnByRVkzN09LQ25NWS0xUVFQdkZiWXlwUWpLaFlBQ3JuZHM0aU8yRkFvd3FXNHcxX0p0WXVCTFFkT3ZIeF9QZXdDbDBtbmFDa1huZzYwYU5VT2pCSzQycEhBc3VrQTloSXhtWjRtWkpOa1l5QkhSRmc3STdqR1VISmg3UXBkOFdHVFQtME9xOHp4QW5laHQ3QzlB?oc=5",
+   "titulo": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXY2R3hjQ2UyUUt0VEVQcVlmdU1kZkMyQWhlN09qWnVTQTVjNVY1U2Q3dUhLTWJYSDhMbzhpbDlnRzJCMzRFY2hwTDdYZEI3bHFqTEhwMThOaXoyZDV0YkhVSzc5MV92WDQ1R0VveGVpaUxLSUZ6cUlDRzRqeU53OEZ5cGVQZ2FodTlPb2tzbkZPdTI2a0cyLXlvUXA5cFlYdXUteTdPdWRGeHBwNGRubGNDemZabDQ4SEkteVJEZl9uc0w4VnNFaFZiSlVqUW5hR3l1UtIB4wFBVV95cUxQS1hGM2xkMTRUZzJtdmxVX2ZlbTk1STBiUmRBcDJoSExyUXUteTg3X2xzNzFqUHVzSHhYRFJpN3BOUjc4MlR1NXdSTzBPalpGUTBpX0x1UHk2ZW0ydzdCaDFVWGc5YUZhcV91UmJOYmdycmFyNFUzUV9IUWQ5N0VBWnZZU2pjRHdRVURyaXhjbGhBVUt5UjgwVkVjQm9QMnlMaGY0Zk1jYW93SjJiMDdZTjlmUzg4M1BGUFBSdW5qNWNGeDZ2VDZ6bFNXeVk4OWxNbHlTdmlXQS1xUWFOOGdLb1VrNA?oc=5",
    "fonte": "Valor Econômico",
    "site": "valor.globo.com",
-   "publicado": "2026-12-23T19:23-03:00",
-   "repercute": 8,
+   "publicado": "2026-12-24T10:04-03:00",
+   "repercute": 4,
    "dado": null
   },
   {
    "tema": "comb",
-   "titulo": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnJTVXZOT2FCc2JRdjJ6R21lcjlla3dMVDFIS2xpYzlMOVBqc2p2T29UYU0tMUZ0ZUllaXF1ek1WTnJHYVRkZ2owTDI5V056ZC1KTXdLUTlPX04yZFNSdHF3ZFN5bTZsUW5IaEM1TmhiSU1KTmh2QlNkZVFzMG9QdUhWbHptdjNXZW5YTFNZRWJjejVVZTl4bkYycDRycDdEdVZNU29WVE5odFFmS2k5MFFGSnhmZi16NTFXNDBmQdIBxAFBVV95cUxQeGtZYl9mWU1ZV04xem9DX2MyamdqRGlDd2VWaHFfTmVRNU1rVGhMVlctUHZXTktYQ0tKRDlwQldxNVlWZUlHMnhaTzVzSlRtXzdudjlMZ0NuNlU2MGVYVlQyV2s5d3I2NEtGQTJMZjZHNXZLdnJSOHBKRW5pUnpHcURkNXRZanBZZVM1RV9EUDRLZUVIc0Z4aHV3OGdnbFBpanNZUDVDbS1Kc3BMYjRwV1NMdUROYjd1Tm5sWFhKNllvbWRY?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-23T19:00-03:00",
+   "titulo": "Inpasa investirá R$ 800 milhões para ampliar usina de etanol na Bahia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFdjV2NfNGRqZmhpQTAxdlBWLTlfb2E3bFk0MFprZmlHSTBScUlYN19kR2lGYUtoS3JBUlpraXF6UzhWMERodHN3dll3bktxWDlnalB4TjU0VmJZOTdRWkg0bFRETkNTeDFLMXI0RG9RZVZmbTBOMEhrbnZ1REpsUkFaTkZGSTl0b1FvTlBuUUo5MWlwdzh2NElEOTh0Nk5aTUkwLUZn?oc=5",
+   "fonte": "CNN Brasil",
+   "site": "cnnbrasil.com.br",
+   "publicado": "2026-12-24T10:00-03:00",
    "repercute": 6,
    "dado": null
   },
   {
    "tema": "comb",
-   "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzFCUEt5S2NuTkUxNU1sRGNmeUQtd1d1VnM5eVNOWTdmQXE2NUNqMnlLdFZtTVNyVWlBV2k5SFR2bHRnWVFuQXdJM1g0S054MzlXdEJxS3kxd0pUbVFiNmg0OGlCY2Vpa25VNkdwcVZoNkJ4a0dFR3ZVeTM2MW8tTkJmMEM1MXVuR3RoUw?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-23T18:00-03:00",
-   "repercute": 3,
+   "titulo": "Sete postos de combustíveis são autuados por aumento injustificado nos preços em Cuiabá",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDktZk1WREtVNGQ5YWc4b0pVZWZUR0NoUFUxWjN4TXluOXNHcmxsQUl3aHBtUnhEZ3g0SUE2X0hkaFYzbWhTeC1FR0I2VUl1dXZvaWoyRGNxOE1TSmhYRFBubWpTblgycUQ2WkVEZHY1OEl4XzhxN0swRkh6dmtaaVpXYkZMcHJtbFdSajRfOTFXMGZzb3lLR1VJX1VaSTlOQ3FWYUJaZ2VPRG80a013b09KMVdMblphN2hfVGtBUWNZUnpHd0VIMHpuaktMNTdfeW5TY3hKeWVZS2tzUG9kU1J30gHwAUFVX3lxTE5VdllObUNKU3pVODBqZDJxSVdwQkRsVDJKWmh3aDRrUTRuY3oyWFduT3QzQW0xQXBxdDFoam9DN0prSmVwd2RFV3EtOG9UMk1GVHh5Q2J3akRvM0pQTlpqc3BEQXFJM3RxcGFuQ1A0SXFyd3c3QUpoTWFUd2pmZzVXTDlEMGJzUmt6VUctTExtM3FHQlYzZFJueFQxcGg5SjBQc1JQNXZ1NFZ2LWRyWkd4cko1VVBMRXRTbWRuUWRWUExrcjJNVVUtZGdhYUtQcU5qcUprdWlPVTc5UzRpcHdheWxBNUhQbkZyRmk2Sjh1cw?oc=5",
+   "fonte": "G1",
+   "site": "g1.globo.com",
+   "publicado": "2026-12-24T09:28-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petróleo tem leve viés de queda com aumento dos estoques e menor risco de novos ataques pelos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ0d0TDR2YUtFR05XNlB0cTVvRXpLbVE1TzRuRzdCU2xZbHVqNzlNM0lqekhvdGx5Y0VQalFYUHEwdTIwQ1BCNC1Dc0xjcFFRVmxOaThCd1dyWGJCTGM5X19MTDRtUDcwdExLMHlDQmthdTJUX0NlQ1pjb0dwcWxMeEkyOEd6YjdPS3VDbVRhRzFiT25zT0hoRnZLUURwbndrdklQb0hFMVAzMVIxdXRobWpyR1k2MFFjZ2dpTWRYbzVYUnZON1FMUnNXdTdZdFA5bnk2Qm1PS3JpVkhFLXJBVHFlTElvNkJV0gH3AUFVX3lxTE5TNXpnOFFjM0dWZDE1XzhoLXh1NTdfc3ZrdmRBRTd1N0JvcVJWMW1PVUR1X0ZnSVlmUktIZGtWTHNIUE5EWENSY1RkUmRqdjQ3ajBVTW01dUJ5Ujh4YjR1Z3NZdllIcnN5cGNIX2dVU1o5TXUzcTBUbWZuekkyUUhBeUNJU2xvMmMwOUVETEoyVGlPSFZpbnJKZ1RFc0xpaEh3QUNLU0YxdnlsWVh0aGVBRDRyLWpPYkJrdTNzWVJsTXdjZ0dXSlh1NTZOakQ0UEh0SzU1ckdaVExsU1dBdExCRjVEbk5iOGJOM1ByZVlIRFp3aVdhc1E?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-24T08:16-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "pag",
+   "titulo": "Vazamento expõe quase 472 mil chaves Pix da Neon; veja o que vazou",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQODdrRkFfY3lQQkZkdGwzaGJGdmlPRU9DSzRJU1RjOVZ5cGdoRmdxN3BVTk1nbGVmaU95LTU0T2QxMlVaYlVMY3I3TE5yVWQzYmI5OGstaVRfXzdscXYtLXp2OUlock9VMlRJQXhKV1hXT3BvQ2VkMkZqT1RaSk5IRzBSWUdDczZ5M28yd1BsLTIyTmtYZTVYc2wyVFJWSDhyOGI2MFhBdDFlOE9Ubi1qa1FQUGtXS2RxdUJOMNIBxwFBVV95cUxOeUlHQ3Azc21KZFAzMF9jV3BkWFB4LUx6YWQzMDI2a3FOY09mLWlDUC1sU2NNcldwSVUyZzhXSlhBdlRkZUF3OUNabGhFOUttamFVejBwdkFEcnVHYW9MdzRkdlkwRmM1RVNkX3ZVM3phUnVqSkhDa2pXSDdkWktVSnhtdDlBLVExU3NmVE11MWdkVnY3Y21BaWZodzRaWmxieklCcmhXMTVCLVQ3ZENuR3dobzZpeWpYem1wT3pibmtmVmlIZGlr?oc=5",
+   "fonte": "TNOnline",
+   "site": "tnonline.uol.com.br",
+   "publicado": "2026-12-23T17:11-03:00",
+   "repercute": null,
    "dado": null
   },
   {
@@ -58,36 +88,6 @@
    "fonte": "Prefeitura de Birigui SP",
    "site": "birigui.sp.gov.br",
    "publicado": "2026-12-23T16:49-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "A PETROBRÁS ASSINOU COM A YINSON A CONSTRUÇÃO DA P-88, MAIS UMA PLATAFORMA PARA O CAMPO DE ALBACORA",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2NtSnNXcUFWbk1pX2F5aW1PZnBiVDRaMFhLaWg4ekJOYkVpVUJvTHRsYXlVMUlpdWc0NWUtTUloSS05cE9xT0NXRWU2cDF1ZmdxcDZ3MHJEMGM3UUNRS0cwV0JYclBaYXVoTndRbnRzRlZuVXk1MXdrSHEtQzJLdTVWR0FmdVFBLUtJcDJxTzBMRHFuUlAzUWhoSWFyWmk0VUhyT29rZElPYXJtSjJGYWtaalJGcTg1dC1RVTFSNGJmNFk5dUxR?oc=5",
-   "fonte": "Petronotícias",
-   "site": "petronoticias.com.br",
-   "publicado": "2026-12-23T14:08-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "ANP aprova consulta e audiência públicas sobre emissões de metano na cadeia de óleo e gás",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTnFvNzJ0cnBwUTdxY0RQZTdON01EczlobnZNY3k5MFlKSzFRV1Jiem5xVS1YNjlvNzRpRkNOS01aRTVVYTd6NnllUTM3ZzFzblNLWVlSUWNtWi1jb3UyUFJzVUxsUWM5SGpWY0ZlTDFxbnh0TzBQamdlcmhMb0R3WGliaVFMUHJZcjBVaTRvOVhPV3VsN2hSaURLQzJHd25kN2p0eHlzWVk3R0V3cnV3R085R01EVkJQTktmS3RKSlBvUFdMMmhPWjBYUVM1ckQ4b21MVXR2UzVJUm5RNjhxWTliQkxtZXNKTWNjYkwtZw?oc=5",
-   "fonte": "UOL Economia",
-   "site": "economia.uol.com.br",
-   "publicado": "2026-12-23T11:18-03:00",
-   "repercute": null,
-   "dado": "ANP"
-  },
-  {
-   "tema": "pag",
-   "titulo": "Corinthians acumula atrasos em salários, direitos de imagem, 13º e vale-alimentação de Natal",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRDTW5ELTR3LXBGUWtUME1oZ0cyLUJLd0NJSDJMcGFtN0NQVzBFNFFfWk9OcVpERXkwZzVuVVpVaERzSExuRE9HWW5Rd282YTlCY3d0UEt2RlF1RVltTWlCbW1wWUI3M2xCUkFRVm5LNlR1RlF6V0JvWGNTVlVXUTJSc1dWdjZNdTJRLWxFeGRMTzRzald5dXc5MGFKOHNaRVlzQ3NjdUNqeG5RaGhVbWgxY1RxYzM2dURlSnBHa25YTFc2UEE?oc=5",
-   "fonte": "Times Brasil | CNBC",
-   "site": "timesbrasil.com.br",
-   "publicado": "2026-12-22T12:43-03:00",
    "repercute": null,
    "dado": null
   }
