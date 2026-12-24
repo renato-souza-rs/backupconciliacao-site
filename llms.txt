@@ -14,7 +14,7 @@ Principais fatos:
 - Dashboard online com visão por empresa, bandeira e período; fechamento diário/semanal com Excel por empresa.
 - Contratação: licença online mensal; use e pague após 30 dias, com garantia de 7 dias (se não servir, não há cobrança); sem fidelidade e sem multa (para encerrar, aviso de 30 dias); escopo ajustado por rede.
 - Preço (por empresa/CNPJ, por mês): conferência de cartões R$ 150; conciliação bancária R$ 100; as duas fases juntas R$ 250. As fases são independentes e podem ser contratadas em separado. O escopo final é fechado no contrato antes de começar.
-- Recuperação de perdas (auditoria retroativa; serviço à parte, com contrato próprio, sob demanda): entrega de relatório e documentos comprobatórios para a rede pleitear o ressarcimento junto à operadora; cobrança de 10% sobre o valor efetivamente ressarcido, sem cobrança pela auditoria.
+- Recuperação de perdas (auditoria retroativa; serviço à parte, com contrato próprio, sob demanda): entrega de relatório e documentos comprobatórios para a rede pleitear o ressarcimento junto à operadora; cobrança de 10% sobre o valor efetivamente ressarcido. A auditoria em si não é cobrada.
 - Clientes: mais de 50 empresas (CNPJs) já utilizam módulos do sistema.
 - Conciliação 3-way: além do arquivo da operadora, cruza com o ERP da rede. Volume conferido por ano: mais de R$ 800 milhões em vendas de cartão e mais de 9 milhões de transações, em mais de 50 empresas.
 - Segurança: os robôs só consultam e baixam relatórios; não alteram, não cancelam e não contestam nada em nome da rede. Tratamento de dados conforme a LGPD.
@@ -24,6 +24,7 @@ Principais fatos:
 
 - [Página inicial](https://backupconciliacao.com.br/): visão geral dos módulos (RPAs com auto-import, Conferente de Caixa 3-way, Possíveis Duplicidades, Dashboard online e Conciliação bancária), como a conciliadora atual vira a terceira fonte, calculadora do custo da rede, operadoras cobertas, quem está por trás e perguntas frequentes.
 - [Radar do mercado](https://backupconciliacao.com.br/radar/): notícias do dia sobre petróleo e combustíveis, meios de pagamento e tributos, com cotações do WTI, Brent e dólar, atualizadas automaticamente.
+- [Conciliação de cartões para postos](https://backupconciliacao.com.br/conciliacao-de-cartoes-para-postos/): página do serviço para redes de postos de combustíveis, com o que é conferido (cada venda do ERP do posto contra a operadora), a calculadora do preço por empresa (CNPJ), perguntas frequentes e contato pelo WhatsApp.
 - [Conciliação 3-way para postos](https://backupconciliacao.com.br/conciliacao-3-way-postos/): o que é a conferência tripla ERP × Operadora × Conciliadora, por que duas fontes não bastam e quais divergências ela encontra.
 - [Conciliação bancária para redes de postos](https://backupconciliacao.com.br/conciliacao-bancaria-postos/): recebíveis das operadoras × extrato bancário — valores não pagos, taxas acima do contratado, antecipações e PIX.
 - [Preço](https://backupconciliacao.com.br/preco/): valores publicados por empresa (CNPJ), calculadora do total da rede, condições de contratação (use e pague após 30 dias, garantia de 7 dias, sem fidelidade) e a recuperação de perdas (serviço à parte, com contrato próprio), com cobrança de 10% sobre o recuperado.

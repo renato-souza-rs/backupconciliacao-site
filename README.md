@@ -7,6 +7,8 @@ Publicado em **https://backupconciliacao.com.br** via GitHub Pages.
 ## Conteúdo
 
 - `index.html` — home (sem dependências/build)
+- `conciliacao-de-cartoes-para-postos/` — página de venda: formulário na primeira tela, preço e
+  calculadora (origem `lp_cartoes_postos`). Um formulário só: o `site.js` lê `#form-lead` por id
 - `conciliacao-3-way-postos/` e `conciliacao-bancaria-postos/` — páginas de serviço (SEO)
 - `guias/` — guias práticos para o financeiro de redes de postos (índice + 1 pasta por guia)
 - `operadoras/` — uma página por operadora (índice + 1 pasta por operadora)

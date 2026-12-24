@@ -616,3 +616,43 @@ section.mm-monitor{padding-top:30px}
 /* "Preferências de cookies" no rodapé: botão com a mesma cara do link vizinho */
 .ck-pref{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 .ck-pref:hover{color:#fff}
+
+/* ----- Página de venda (/conciliacao-de-cartoes-para-postos/). Prefixo lp-.
+   O formulário fica na primeira tela, num cartão escuro (.cta). As medidas são
+   conferidas em scripts/testar_paginas.js: ao mexer aqui, rode o teste. ----- */
+.lp-hero{padding:36px 0 48px}
+.lp-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);grid-template-rows:auto 1fr;gap:0 48px}
+.lp-texto{padding-top:12px}
+.lp-texto .lead{margin-bottom:22px;text-wrap:balance}
+.lp-form{grid-column:2;grid-row:1/3;align-self:start;padding:26px 28px 22px;border-radius:20px;scroll-margin-top:82px}
+.lp-form .cta-form,.lp-form .lp-preco{z-index:1}
+.lp-form .lp-preco{color:#fff;font-size:1.05rem;font-weight:700;margin:0 auto 16px}
+.lp-form .lp-preco b{color:#f1c470;font-size:1.7rem;font-weight:800;letter-spacing:-.02em}
+.lp-form .cta-msg{font-size:1rem;margin:0;max-width:none}
+.lp-form .cta-lgpd{max-width:none;color:#b7cbdd}
+.lp-form .cta-lgpd a{text-decoration:underline}
+.lp-provas{list-style:none;display:flex;flex-direction:column;gap:11px}
+.lp-provas li{position:relative;padding-left:27px;color:var(--tinta);font-weight:600;font-size:.98rem;line-height:1.5}
+.lp-provas li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.lp-passos .flowstep h3{color:var(--azul);margin-bottom:7px;font-size:1.08rem}
+.lp-exemplo{max-width:760px;margin:44px auto 0}
+.lp-exemplo h3{color:var(--azul);font-size:1.15rem;margin-bottom:12px;text-align:center}
+.lp-exemplo .tabela-wrap{margin-bottom:12px}
+.lp-exemplo .lp-dif td{background:#fdf1df;font-weight:700}
+.lp-nota{color:var(--cinza);font-size:.9rem;text-align:center}
+.lp-nota a,.lp-condicoes a{color:var(--azul2);font-weight:700}
+.lp-oferta{max-width:840px;margin:22px auto 0;text-align:center;background:#fffaf2;border:1px solid #f1dcb6;border-radius:var(--raio);padding:26px 24px}
+.lp-oferta h3{color:var(--azul);font-size:1.5rem;letter-spacing:-.02em}
+.lp-oferta p{font-size:1.06rem;margin-top:4px}
+.lp-oferta .lp-condicoes{color:var(--cinza);font-size:.95rem;margin-top:12px}
+@media(max-width:880px){
+  .lp-hero{padding:18px 0 40px}
+  .lp-topo{grid-template-columns:minmax(0,1fr)}
+  .lp-texto{padding-top:0}
+  .lp-texto .eyebrow{margin-bottom:10px;padding:5px 12px;font-size:.72rem}
+  .lp-texto h1{font-size:1.65rem;margin-bottom:10px}
+  .lp-texto .lead{font-size:1rem;line-height:1.5;margin-bottom:16px}
+  .lp-form{grid-column:1;grid-row:auto;padding:16px 18px 20px;margin-bottom:24px}
+  .lp-form .lp-preco{margin-bottom:8px;font-size:1rem}
+  .lp-form .lp-preco b{font-size:1.4rem}
+}
