@@ -6,6 +6,8 @@ Em todas as páginas:
     pelo site.js, depois do aceite no aviso de cookies;
   - todo JSON-LD é JSON válido;
   - o FAQ visível (#faq: <summary> e <p>) é IDÊNTICO ao JSON-LD FAQPage;
+  - title, meta description, og:description e twitter:description não dizem nem insinuam que
+    o robô, a plataforma ou nós acessamos o portal da operadora;
   - o formulário #form-lead tem o campo oculto Origem igual ao seu data-origem.
 Nos guias (/guias/<slug>/):
   - title <= 60 e meta description <= 155 caracteres;
@@ -285,6 +287,12 @@ def verificar(caminho, erros, sitemap, llms):
             pass   # o JSON inválido é acusado mais abaixo
     for frase in (f for parte in partes for f in frases_que_insinuam_acesso(parte)):
         erros.append(f"{rel}: frase diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
+
+    # O mesmo vale para o que aparece no Google e no cartão do link: title e descrições são atributos.
+    metas = dict(re.findall(r'<meta (?:name|property)="([^"]+)" content="([^"]*)"', bruto_html))
+    for campo, valor in [("title", p.title)] + [(c, metas.get(c, "")) for c in ("description", "og:description", "twitter:description")]:
+        for frase in frases_que_insinuam_acesso(html.unescape(valor)):
+            erros.append(f"{rel}: {campo} diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
 
     # Quem opera o site: razão social e CNPJ no rodapé de toda página.
     rodape = bruto_html[bruto_html.rfind('<div class="copy">'):]
