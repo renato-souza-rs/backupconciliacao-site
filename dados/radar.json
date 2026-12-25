@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-24T19:37-03:00",
+ "atualizado": "2026-12-25T02:19-03:00",
  "itens": [
   {
    "tema": "comb",
-   "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGNPQzlMTWhBMmoxTWVocnhfa2E4MVFOeTlxSjYxNzBkSFpsc1dnNUxORi1BZVpPU2lfaXUza3F0MzVOVzFBSWNlOENQNFUzWUktNFdlNVFlUGFtUUxsbzNveURhZktxZmFHZHQ1VEFaT1kwdzFrV1p3REZnUmI0M2JVTDNNWnl6NGNEdNIBkgFBVV95cUxOcHRDMW03LWdGdkRBWWd6QV9FMHgwUUZCRG80TzNVUGRoUHRFYXVObmJsMUtqS3AxSHpSLTI0WENhSERQX0RFc1ZockpGQnZkcUkyMy1kX0pla1VzMmx6VHphMXVlX1RwUVFEaXRhQlpqWFV5LUhsSVFZQlpBLU1RaU1COTl1WGRBR2h6bjY1TFhiQQ?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-24T17:31-03:00",
-   "repercute": 3,
+   "titulo": "São Martinho pode subir 38%, mas preço do etanol coloca recomendação de compra em xeque",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzI1eTc1XzlGNTdjdmttMW5PcVRMQWd5SzFZOTVXTF8wQ09mUUd1emVrY1h2aFBKaHlLVnhla3RISXh6LThGbXpVbVU1SGdnTm4wWkp6ZFUyelJfWW5kMlVfWllyZHdjSGFTc1BkLXpfcGRoV2x1cTh5V2ttYkIxSEQ5Tk9RbC10WEJpN19BTU5oVWN3OTVVci0zZl9oMjdlY2hMWFpRYTBYOGx6Mk1pbVlpTEI2Mk1VSDE0T0dwakQ5OE5yN256dGgzOWdfcTZwa05pOUMwaHpDdW9WNmpFN2hFRkNUZU0?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-24T22:53-03:00",
+   "repercute": null,
    "dado": null
   },
   {
@@ -17,8 +17,18 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXY2R3hjQ2UyUUt0VEVQcVlmdU1kZkMyQWhlN09qWnVTQTVjNVY1U2Q3dUhLTWJYSDhMbzhpbDlnRzJCMzRFY2hwTDdYZEI3bHFqTEhwMThOaXoyZDV0YkhVSzc5MV92WDQ1R0VveGVpaUxLSUZ6cUlDRzRqeU53OEZ5cGVQZ2FodTlPb2tzbkZPdTI2a0cyLXlvUXA5cFlYdXUteTdPdWRGeHBwNGRubGNDemZabDQ4SEkteVJEZl9uc0w4VnNFaFZiSlVqUW5hR3l1UtIB4wFBVV95cUxQS1hGM2xkMTRUZzJtdmxVX2ZlbTk1STBiUmRBcDJoSExyUXUteTg3X2xzNzFqUHVzSHhYRFJpN3BOUjc4MlR1NXdSTzBPalpGUTBpX0x1UHk2ZW0ydzdCaDFVWGc5YUZhcV91UmJOYmdycmFyNFUzUV9IUWQ5N0VBWnZZU2pjRHdRVURyaXhjbGhBVUt5UjgwVkVjQm9QMnlMaGY0Zk1jYW93SjJiMDdZTjlmUzg4M1BGUFBSdW5qNWNGeDZ2VDZ6bFNXeVk4OWxNbHlTdmlXQS1xUWFOOGdLb1VrNA?oc=5",
    "fonte": "Valor Econômico",
    "site": "valor.globo.com",
-   "publicado": "2026-12-24T15:15-03:00",
+   "publicado": "2026-12-24T19:30-03:00",
    "repercute": 15,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGNPQzlMTWhBMmoxTWVocnhfa2E4MVFOeTlxSjYxNzBkSFpsc1dnNUxORi1BZVpPU2lfaXUza3F0MzVOVzFBSWNlOENQNFUzWUktNFdlNVFlUGFtUUxsbzNveURhZktxZmFHZHQ1VEFaT1kwdzFrV1p3REZnUmI0M2JVTDNNWnl6NGNEdNIBkgFBVV95cUxOcHRDMW03LWdGdkRBWWd6QV9FMHgwUUZCRG80TzNVUGRoUHRFYXVObmJsMUtqS3AxSHpSLTI0WENhSERQX0RFc1ZockpGQnZkcUkyMy1kX0pla1VzMmx6VHphMXVlX1RwUVFEaXRhQlpqWFV5LUhsSVFZQlpBLU1RaU1COTl1WGRBR2h6bjY1TFhiQQ?oc=5",
+   "fonte": "InfoMoney",
+   "site": "infomoney.com.br",
+   "publicado": "2026-12-24T17:31-03:00",
+   "repercute": 4,
    "dado": null
   },
   {
@@ -43,22 +53,12 @@
   },
   {
    "tema": "comb",
-   "titulo": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbktwdWNhdnhIemhaVHVObnQwblRjMzdkb1ZxTGxIZTVjNTI5Ql8zWDVUUWE0WGlYSkFlVGpTMDdtNXItdV9RRVRwWTVpMm1KUWZvOHVLblI0X3Q1c28xc18zSE1sN0tZUG45OWVvazhwcjZYdDVCZ0pEUG80RVBLd3hsUk85SFNXSG5iZkQ1ZXlic2ItWFFUcjdqN2pPZGUyeWZ3bzJBM2Jvck1jSXBUVnhBS3lLdU9qcmNmSVdrQndmdlNMek9mbFFQSjloUFIxM0VvNjV2VjnSAecBQVVfeXFMT3czV3MxNFhVOWRCMHp4YUp0cG4zenVBSWV3SjkyekhGLU9wb1Y0YU1mck1YQjIzWnVmSlpBa2JWWEZiMlllaFRQNU9PRnVPRnN2cFVKWXMteXdZSE9DQXFWS0hIcVk2TkQ4ZUNZMkZSTGZhZFFpN3NCc2RHbnJmdmlBcVlvWUFwM2VCSGduU0dQYWNYYmR0YnpEUmVvVDhseXZMeDZQdUxBWjBUZXZqOWR1Vnk2d0ZsaEZFcXk3VWJyZXNwQ2FtTmNwbFFkYmhHenc3Ni15Z2hmb1JEbm84YUEteHpweXVn?oc=5",
-   "fonte": "O GLOBO",
-   "site": "oglobo.globo.com",
-   "publicado": "2026-12-24T12:14-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
    "titulo": "Inpasa investirá R$ 800 milhões para ampliar usina de etanol na Bahia",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFdjV2NfNGRqZmhpQTAxdlBWLTlfb2E3bFk0MFprZmlHSTBScUlYN19kR2lGYUtoS3JBUlpraXF6UzhWMERodHN3dll3bktxWDlnalB4TjU0VmJZOTdRWkg0bFRETkNTeDFLMXI0RG9RZVZmbTBOMEhrbnZ1REpsUkFaTkZGSTl0b1FvTlBuUUo5MWlwdzh2NElEOTh0Nk5aTUkwLUZn?oc=5",
    "fonte": "CNN Brasil",
    "site": "cnnbrasil.com.br",
    "publicado": "2026-12-24T10:00-03:00",
-   "repercute": 6,
+   "repercute": 5,
    "dado": null
   },
   {
@@ -83,11 +83,11 @@
   },
   {
    "tema": "pag",
-   "titulo": "SP | Servidores de Birigui poderão escolher empresa do vale-alimentação para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGo5WExadnhXR0pKbFR2RFJVSVYyMUE3cnhfbERfLVdWRnVDLVN5SDRkUWJ1V0JSZnl6U25ZOVUwUkRzSEZPTll2cmkyUGxSRWU4Rk9sOEFxSGNBbEtBaEtYdk1wZ2xUUzd2Rm9MaWlxRm5mUVJpRF8wUjR0Q1dRXzVlM3FTaExNbGlDQ3BLTmR5ckdrR2lkWTkzWi1SbVd1MlFVLWVpWVdCMUhhNzhBa0xwbWdvQUhWREtDLUdUbldNMW8?oc=5",
-   "fonte": "Prefeitura de Birigui SP",
-   "site": "birigui.sp.gov.br",
-   "publicado": "2026-12-23T16:49-03:00",
+   "titulo": "Vazamento expõe quase 472 mil chaves Pix da Neon; veja o que vazou",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQODdrRkFfY3lQQkZkdGwzaGJGdmlPRU9DSzRJU1RjOVZ5cGdoRmdxN3BVTk1nbGVmaU95LTU0T2QxMlVaYlVMY3I3TE5yVWQzYmI5OGstaVRfXzdscXYtLXp2OUlock9VMlRJQXhKV1hXT3BvQ2VkMkZqT1RaSk5IRzBSWUdDczZ5M28yd1BsLTIyTmtYZTVYc2wyVFJWSDhyOGI2MFhBdDFlOE9Ubi1qa1FQUGtXS2RxdUJOMNIBxwFBVV95cUxOeUlHQ3Azc21KZFAzMF9jV3BkWFB4LUx6YWQzMDI2a3FOY09mLWlDUC1sU2NNcldwSVUyZzhXSlhBdlRkZUF3OUNabGhFOUttamFVejBwdkFEcnVHYW9MdzRkdlkwRmM1RVNkX3ZVM3phUnVqSkhDa2pXSDdkWktVSnhtdDlBLVExU3NmVE11MWdkVnY3Y21BaWZodzRaWmxieklCcmhXMTVCLVQ3ZENuR3dobzZpeWpYem1wT3pibmtmVmlIZGlr?oc=5",
+   "fonte": "TNOnline",
+   "site": "tnonline.uol.com.br",
+   "publicado": "2026-12-23T17:11-03:00",
    "repercute": null,
    "dado": null
   }
