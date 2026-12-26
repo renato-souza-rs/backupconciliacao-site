@@ -75,3 +75,8 @@ Guias práticos para o financeiro de redes de postos, em ordem de intenção de 
 - [Texto integral dos guias, operadoras e Sobre](https://backupconciliacao.com.br/llms-full.txt)
 - [Perguntas frequentes](https://backupconciliacao.com.br/#faq)
 - [LinkedIn](https://www.linkedin.com/in/renatosouza-conciliacao)
+
+## Blog
+
+- [Índice do blog](https://backupconciliacao.com.br/blog/): casos do dia a dia de cartões em postos.
+- [CNPJ antes do cupom fiscal: o que o posto precisa rever agora](https://backupconciliacao.com.br/blog/cnpj-antes-do-cupom-fiscal-posto/): Desde 14 de dezembro de 2026, a nota fiscal eletrônica de venda não pode mais fazer referência a um cupom já emitido. Na prática, o caixa precisa saber se o cliente é empresa, e qual é o CNPJ, antes de fechar a venda. Quem garante isso é o sistema do posto, com regra por forma de pagamento.

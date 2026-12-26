@@ -1182,6 +1182,85 @@ R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras
 
 ---
 
+# CNPJ antes do cupom fiscal: o que o posto precisa rever agora
+
+URL: https://backupconciliacao.com.br/blog/cnpj-antes-do-cupom-fiscal-posto/
+
+Desde 14 de dezembro de 2026, a nota fiscal eletrônica de venda não pode mais fazer referência a um cupom já emitido. Na prática, o caixa precisa saber se o cliente é empresa, e qual é o CNPJ, antes de fechar a venda. Quem garante isso é o sistema do posto, com regra por forma de pagamento.
+
+## O cliente que pede a nota depois
+
+O motorista abastece, passa o cartão da empresa e vai embora com o cupom. Dias depois, o financeiro da transportadora liga: precisa da nota com o CNPJ. Até pouco tempo atrás, muitos postos juntavam os cupons do período e emitiam uma nota só, citando todos eles.
+
+Esse caminho fechou. Se o cupom saiu sem o CNPJ, o acerto posterior ficou muito mais difícil, e o problema volta para o posto.
+
+## O que mudou na regra
+
+- Nota em cima de cupom: a nota eletrônica de saída (NF-e) não pode mais fazer referência ao cupom eletrônico (NFC-e), salvo nota complementar. Vale desde 14 de dezembro de 2026 (Ajuste SINIEF 32/25).
+- Venda que dá crédito de ICMS ao comprador: o varejo deve emitir a NF-e no lugar do cupom, desde 5 de outubro de 2026. O estado pode definir limites e condições (Ajuste SINIEF 23/26).
+- Cupom com CNPJ: continua permitido. A proibição que chegou a ser anunciada foi revogada em abril de 2026 (Ajuste SINIEF 12/26).
+- Cupom já autorizado: não pode ser alterado nem corrigido por carta de correção.
+
+Qual documento usar em cada venda de combustível depende do seu estado e do tipo de cliente. Confirme com o seu contador antes de mudar o sistema.
+
+## Por que a forma de pagamento é o ponto de partida
+
+O frentista não tem como adivinhar quem precisa de nota. A forma de pagamento já dá uma boa pista, e é nela que o sistema pode agir sozinho.
+
+| Forma de pagamento | Quem costuma comprar | Sugestão para o PDV |
+|---|---|---|
+| Cartão frota | Empresa | Exigir o CNPJ para concluir a venda |
+| Venda a prazo ou faturada | Empresa cadastrada | Puxar o CNPJ do cadastro do cliente |
+| Cartão de crédito ou débito | Pessoa ou empresa | Perguntar antes de emitir |
+| Pix e dinheiro | Pessoa ou empresa | Perguntar antes de emitir |
+
+O problema aparece quando o cadastro está bagunçado: cartão frota lançado como crédito comum, ou várias formas diferentes para a mesma operadora. A regra do CNPJ só funciona se a forma de pagamento estiver certa. É o mesmo cadastro que sustenta a conciliação de cartão frota.
+
+## O que conferir hoje
+
+1. Liste as formas de pagamento ativas em cada posto. Marque as que atendem empresa e separe as repetidas.
+2. Conte os cupons sem CNPJ nas vendas de cartão frota e a prazo dos últimos dias.
+3. Simule uma venda com cartão frota e veja se o PDV deixa concluir sem o CNPJ.
+4. Pergunte ao contador quais clientes precisam de NF-e em vez de cupom no seu estado.
+5. Combine a pergunta na pista: “É para empresa? Qual o CNPJ?”, sempre antes de emitir.
+
+## O que negociar com o fornecedor do sistema
+
+Treinar a equipe ajuda, mas troca de turno e fila derrubam qualquer combinado. Leve estes pedidos ao fornecedor do seu ERP:
+
+- Tornar o CNPJ obrigatório por forma de pagamento, com bloqueio antes da emissão.
+- Validar o número digitado e buscar o cliente já cadastrado.
+- Escolher o documento certo, cupom ou NF-e, conforme o cliente.
+- Verificar se a operadora do cartão frota consegue informar o CNPJ direto ao sistema do posto, por integração direta entre os dois sistemas. Onde for possível, ninguém digita nada na pista.
+
+Nem todo sistema e nem toda operadora oferecem isso hoje. Peça a resposta por escrito, com prazo. Peça em nome da rede toda, não posto a posto.
+
+## Quando pedir ajuda
+
+Se cada posto da rede usa nomes diferentes para a mesma forma de pagamento, comece por aí. Sem esse acerto, a trava do CNPJ falha e a conferência dos cartões também.
+
+A Backup Conciliação vive a rotina de cartões em postos há mais de 10 anos e oferece, à parte da plataforma, consultoria para rever formas de pagamento e processos da rede. A parte fiscal continua com o seu contador. Veja o preço por empresa e chame no WhatsApp.
+
+## Dúvidas comuns
+
+### Posso emitir uma nota depois, juntando os cupons do mês?
+
+Não mais. Desde 14 de dezembro de 2026, a NF-e de saída não pode fazer referência a NFC-e, salvo nota complementar. Combine com o contador como atender os clientes que fechavam por período.
+
+### O cupom fiscal com CNPJ foi proibido?
+
+Não. A proibição chegou a ser anunciada, mas foi revogada em abril de 2026. Só que, quando a compra dá crédito de ICMS ao comprador, a regra nacional pede NF-e, com limites que o estado pode definir.
+
+### Esqueci o CNPJ e o cupom já saiu. O que faço?
+
+O cupom autorizado não pode ser alterado nem corrigido por carta de correção. Fale logo com o contador, porque a saída possível depende das regras e dos prazos do seu estado.
+
+### Todo cliente precisa informar o CNPJ?
+
+Não. O consumidor comum segue como antes. A atenção é com a venda para empresa, principalmente em cartão frota e venda a prazo.
+
+---
+
 # Sobre a Backup Conciliação
 
 URL: https://backupconciliacao.com.br/sobre/
