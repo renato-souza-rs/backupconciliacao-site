@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:35-03:00",
+ "atualizado": "2026-12-26T18:34-03:00",
  "itens": [
   {
    "tema": "trib",
@@ -7,8 +7,48 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1JyRVBpaXpyRmNMZUtxMjluQV9uZTUwWEhuUG0zdEJzLTBnaVdldlhfeVJOU085UmV6eUwxZWNYZTJsME1LVWFkWVR0b09Nbllxd2s2NGl3Ni1kVEg2bXhqN3NKWXlPM3VucGhYOUlrU2lLajNYLXFDRUJPNGUtOXJOVWY1eTV1alF5N3JBNG5IQVlROUF3cl8yckE?oc=5",
    "fonte": "Estadão",
    "site": "estadao.com.br",
-   "publicado": "2026-12-26T09:26-03:00",
+   "publicado": "2026-12-26T16:46-03:00",
    "repercute": 10,
+   "dado": null
+  },
+  {
+   "tema": "pag",
+   "titulo": "Pagamentos em criptomoedas no Brasil saltam 113% em 2026, diz Binance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZ0dzV2TWxKaG1EbXA4UUNWbUtfd3pwLVRKWVh4ZHIwclFaZW5peHIyZU0zOHQ0S0xpVFNzU2dRTlNOUzZlQzNGenJIQnVNZlItWEJTbVFMYmp5YmJBbEt2aXI1aEpPZWlwVHBRT3FGSWs4UlBoSDdSVFZnd2ExWEFFdlpBYUliUFhyZ1JVWGp2ZmRWSUFfYlZPUEg2bHdjdjdpbkR6UmNGUTdDbkpoQnZaejB4MUxHbHY4eTZR?oc=5",
+   "fonte": "CNN Brasil",
+   "site": "cnnbrasil.com.br",
+   "publicado": "2026-12-26T15:32-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Plataforma da Petrobras em Búzios atinge capacidade máxima de 180 mil barris por dia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0cyTGhEWWFEVy1FdkRHbmVBaEtJczdBTEdVTTJVLS10QWM3M25iNFFiSzdkSXFTUUJzT2NPSlNic2htT0pla19ncFo1NDRpbmQ0U0NmNEIyMmxsWWFFc0Q0SjFwbmRDZmY3R2dNemRBemtOU0lpZHZzeXAyX3FwWjVPd2gyQ3d6WU9Dd2RUQzI5c3NoS2EwR3JubTNBdFEwYmdzN0xjN08?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "site": "timesbrasil.com.br",
+   "publicado": "2026-12-26T15:30-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "pag",
+   "titulo": "Ataque com IA a banco central e UBS em Miami? Banco suíço lista 10 surpresas para 2027",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84YXRScGt3MnlfY2MxMVdYQ3pYWklrWERGaFYwTWItT205eUpWTEhWTzlvNU1hblplQTBXa1d0Q2J0dEgxMmE1ak8taWpCeXcwdVljNnpfYUNMdTU2WEVjREtYSXBNNkVwT20xY0E0RjNBR1p5dGhF?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "site": "timesbrasil.com.br",
+   "publicado": "2026-12-26T14:35-03:00",
+   "repercute": null,
+   "dado": "Banco Central"
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ085Z1B5Zm0teXlpX0Zkb3N5YzhIaVBjQndUQ2xCR0JrWkx3aG9hRjZrRUhwcV9neDcxZDA2SnF1ZHNiU3RpWXAxMjlxYkpHUWJweUo5dWFuWFlSWG1fV3d1NmgzbFVvZWNQVEtmNl9VSThFLWh0UUR3ZnluMU9RTUhhYTVOZVgwX0syVmdPTHdzT09TNHVONU9iUEh2Mm1CcklNaDVmSGFQLVQ4eFE?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-26T13:31-03:00",
+   "repercute": null,
    "dado": null
   },
   {
@@ -49,46 +89,6 @@
    "site": "investnews.com.br",
    "publicado": "2026-12-25T12:02-03:00",
    "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Imposto de exportação de petróleo é prorrogado: como afeta Petrobras, Brava e PRIO?",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTTU2MXQwOEFNckdERklNU1BvR1JGWkZpdl9KU3pZTWdXSHlTN2NvYU5OUjZ4Z1U1OFRNNVhWX3BhRlpMLWZwXzhSTGZEdERCUktoMlFNZllKVXZ6a3NZV0J3M0dxUmRab3lXMWROdXc3YWRlZzJISzlRR0k5R0pHS3FRb0RFLTRDemV3Ni1qa0tDekp6NDJwUW1CamFTY1h0bDNqREktWGpGMjFjSXdzeS1JbXdPT2hOR1ZGVnZ6WHZMQm1JWXItUklZTmVyMFgzNEFiWXFwdEhvQk5ROFhDdWt5R2pKN2V6cEliY1dNaXF4ekh3bXZMUExBdUpuRnlCM0d4ZVpuSjE2ZmRXVzVOWHp5RkdNaE42cDNFN1NVUWVIVk3SAaMCQVVfeXFMTk01NjF0MDhBTXJHREZJTVNQb0dSRlpGaXZfSlN6WU1nV0h5Uzdjb2FOTlI2eGdVNThUTTVYVl9wYUZaTC1mcF84UkxmRHREQlJLaDJRTWZZSlV2emtzWVdCdzNHcVJkWm95VzFkTnV3N2FkZWcySEs5UUdJOUdKR0txUW9ERS00Q3pldzYtamtLQ3pKejQycFFtQmphU2NYdGwzakRJLVhqRjIxY0l3c3ktSW13T09oTkdWRlZ2elh2TEJtSVlyLVJJWU5lcjBYMzRBYllxcHRIb0JOUThYQ3VreUdqSjdlenBJYmNXTWlxeHpId212TFBMQXVKbkZ5QjNHeGVabkoxNmZkV1c1Tlh6eUZHTWhONnAzRTdTVVFlSFZN?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-25T10:14-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Petrobras investirá R$ 30 mi em pesquisa de combustível sustentável",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWE5VU1RMzJ1WXRyRUlYLU9sVGFpN2FDX1NKa0tCZzNMRjRaZXE3U1QxYk0wdlhDRjM3UC1xZmx2M2l6aHlSWk5rYV9xZ0VnZnVDVFJQZ1FNdE9sTS10cjBTSU9tenVaMVRwdXFuTXV1VDZjZjBqUjl1bnpYb0M2N1c5X3VZcWdtWVh2cV9nOVppOUxTLWJVT05DMUdLRlIzcDUxY2pjNnU5N2l6QXc?oc=5",
-   "fonte": "Poder360",
-   "site": "poder360.com.br",
-   "publicado": "2026-12-25T08:58-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXhsakJyR0xGTnplb0xwcHNjY05Gd2EyVWxaLVZkTEpvZklHQl9ZYjN5YVNpU0JITHE2Z2lEdWJFejJNbnlqeE56LW9RWFRGOHNhWUY5TUczcmNIZFRZZ01mc0M4cXBTdEhRVHhiYjNjWC04QkZKWmZBVzNWRUYwLVBuWlltdElhNGZlSUZ3STFRcm1Uamw0WU1sZWtjVnFqYW5FU1YxWHhZWk5DNkhmeQ?oc=5",
-   "fonte": "Poder360",
-   "site": "poder360.com.br",
-   "publicado": "2026-12-25T08:20-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGNPQzlMTWhBMmoxTWVocnhfa2E4MVFOeTlxSjYxNzBkSFpsc1dnNUxORi1BZVpPU2lfaXUza3F0MzVOVzFBSWNlOENQNFUzWUktNFdlNVFlUGFtUUxsbzNveURhZktxZmFHZHQ1VEFaT1kwdzFrV1p3REZnUmI0M2JVTDNNWnl6NGNEdNIBkgFBVV95cUxOcHRDMW03LWdGdkRBWWd6QV9FMHgwUUZCRG80TzNVUGRoUHRFYXVObmJsMUtqS3AxSHpSLTI0WENhSERQX0RFc1ZockpGQnZkcUkyMy1kX0pla1VzMmx6VHphMXVlX1RwUVFEaXRhQlpqWFV5LUhsSVFZQlpBLU1RaU1COTl1WGRBR2h6bjY1TFhiQQ?oc=5",
-   "fonte": "InfoMoney",
-   "site": "infomoney.com.br",
-   "publicado": "2026-12-24T17:31-03:00",
-   "repercute": 4,
    "dado": null
   }
  ]
