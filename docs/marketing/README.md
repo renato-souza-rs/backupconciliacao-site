@@ -15,8 +15,7 @@ Regras que valem para todos os textos: só os fatos permitidos (preço; "Use e p
 "mais de R$ 800 milhões em vendas de cartão e mais de 9 milhões de transações conferidas
 por ano, em mais de 50 empresas"); nada de comparação com conciliadora ou concorrente, nem
 período da medição; nunca "teste", "grátis", "sem cobrança" ou "antes da primeira
-cobrança"; robô pode, mas nunca dizer ou insinuar que o robô, a plataforma ou nós
-acessamos o portal da operadora, nem como (login, senha, código de verificação); nenhum
+cobrança"; sobre a coleta, só "coleta ativa para garantir a entrega"; nenhum
 cliente nomeado; nenhuma promessa de recuperação ("a rede pleiteia; nós produzimos a
 prova"); nenhuma conciliadora citada pelo nome.
 

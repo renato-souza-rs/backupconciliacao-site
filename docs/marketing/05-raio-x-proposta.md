@@ -31,8 +31,8 @@ contestação junto à operadora; recuperação de valores (é outro serviço, c
 ## O que a rede envia
 
 1. Exportação das vendas do mês daquele posto no ERP (formato que o ERP gerar).
-2. Os relatórios do mês daquela operadora, enviados pela rede, **ou** a rede libera os
-   acessos e os robôs extraem os relatórios. Os robôs só consultam e baixam.
+2. Os relatórios do mês daquela operadora, enviados pela rede, **ou** a coleta
+   ativa, combinada com a rede antes de começar.
 3. Extrato bancário do período com os créditos daquela operadora.
 4. A tabela de taxas contratadas, se a rede tiver.
 

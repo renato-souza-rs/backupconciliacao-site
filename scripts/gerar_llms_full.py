@@ -18,7 +18,7 @@ SAIDA = os.path.join(RAIZ, "llms-full.txt")
 
 CABECALHO = """# Backup Conciliação — texto integral
 
-> Texto integral dos guias práticos, das páginas por operadora e da página Sobre de
+> Texto integral dos guias práticos, das páginas por sistema e por operadora e da página Sobre de
 > https://backupconciliacao.com.br, para buscadores e assistentes de IA. Resumo do
 > site em https://backupconciliacao.com.br/llms.txt. Exemplos com valores são
 > ilustrativos e fictícios; prazos e regras de contestação dependem do contrato de
@@ -129,9 +129,9 @@ class Extrator(HTMLParser):
 
 
 def paginas():
-    """Guias e operadoras na ordem dos índices, depois o /sobre/."""
+    """Guias, sistemas e operadoras na ordem dos índices, depois o /sobre/."""
     ordem = []
-    for secao in ("guias", "operadoras"):
+    for secao in ("guias", "sistemas", "operadoras"):
         indice = open(os.path.join(RAIZ, secao, "index.html"), encoding="utf-8").read()
         for slug in re.findall(r'class="gcard guia-card" href="/%s/([^/]+)/"' % secao, indice):
             ordem.append(f"{secao}/{slug}/")

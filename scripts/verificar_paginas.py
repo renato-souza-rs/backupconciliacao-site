@@ -6,8 +6,8 @@ Em todas as páginas:
     pelo site.js, depois do aceite no aviso de cookies;
   - todo JSON-LD é JSON válido;
   - o FAQ visível (#faq: <summary> e <p>) é IDÊNTICO ao JSON-LD FAQPage;
-  - title, meta description, og:description e twitter:description não dizem nem insinuam que
-    o robô, a plataforma ou nós acessamos o portal da operadora;
+  - title, meta description, og:description e twitter:description seguem o padrão de texto sobre a coleta
+    (só "coleta ativa para garantir a entrega");
   - o formulário #form-lead tem o campo oculto Origem igual ao seu data-origem.
 Nos guias (/guias/<slug>/):
   - title <= 60 e meta description <= 155 caracteres;
@@ -17,9 +17,9 @@ Nos guias (/guias/<slug>/):
   - links para /preco/, /conciliacao-3-way-postos/ e mais 2 guias;
   - formulário e botões do CTA final com data-origem="guia_<slug>";
   - presença no sitemap.xml e no llms.txt; nenhum emoji.
-Nas operadoras (/operadoras/<slug>/): as mesmas regras, com JSON-LD Service no
-  lugar de Article, data-origem="operadora_<slug>", links para 2 guias e sem
-  faixa de palavras.
+Nas operadoras (/operadoras/<slug>/) e nos sistemas (/sistemas/<slug>/): as mesmas
+  regras, com JSON-LD Service no lugar de Article, data-origem="operadora_<slug>" ou
+  "sistema_<slug>", links para 2 guias e sem faixa de palavras.
 Na página de venda (/conciliacao-de-cartoes-para-postos/): title com a frase da busca,
   canonical, JSON-LD Service com as três ofertas, BreadcrumbList e FAQPage, origem dos
   botões, palavras vetadas, nada carregado de fora, imagens com medida e semelhança de no
@@ -28,7 +28,7 @@ Em todas as páginas, também: nenhum link interno ("/...") quebrado.
 Na home e no /sobre/: JSON-LD SoftwareApplication com o preço publicado e sem nota.
 O sitemap.xml com lastmod mais de 7 dias atrás da última mudança da página só gera aviso.
 O llms-full.txt precisa estar igual ao que scripts/gerar_llms_full.py gera.
-Entre as operadoras: semelhança do texto do <main> (nome da operadora trocado
+Entre as operadoras e entre os sistemas: semelhança do texto do <main> (nome da operadora trocado
   por X, difflib.SequenceMatcher por palavras) de no máximo 60% entre duas páginas.
 
 Uso: python3 scripts/verificar_paginas.py   (sai com código 1 se algo falhar)
@@ -42,18 +42,19 @@ SITE = "https://backupconciliacao.com.br"
 RASTREADORES = ("googletagmanager.com", "google-analytics.com", "gtag(", "tracker.metricool.com", "beTracker")
 # Razão social e CNPJ de quem opera o site (os mesmos dos Termos de Uso do portal do cliente).
 IDENTIFICACAO = ("42.183.883 RENATO DE AGUIAR SOUZA", "CNPJ 42.183.883/0001-62")
-# Regra do dono (19/11/2026): citar robô PODE; dizer ou insinuar que o robô/a plataforma/nós ACESSA o portal da
-# operadora, ou contar como (login, senha, código de verificação), NÃO PODE. Texto sobre o que o PRÓPRIO POSTO faz
-# no portal é permitido. A trava olha frase a frase: quem faz (robô, plataforma, nós) + acesso ao portal.
+# Padrão de texto do dono (26/12/2026): sobre a coleta, o site diz só "coleta ativa para garantir a entrega".
+# As expressões abaixo ficam fora do padrão. Texto sobre o que o PRÓPRIO POSTO faz é permitido.
 QUEM_COLETA = re.compile(r"\brob[ôo]s?\b|\bRPAs?\b|\bplataforma\b|\bautoma[çc][ãa]o\b|\bnós\b|\bnoss[oa]s?\b",
                          re.I)
 ACESSO_PORTAL = re.compile(r"\bportal\b|\bportais\b|\blogin\b|\bsenhas?\b|c[óo]digos? de verifica|captcha|"
                            r"\bOTP\b|\b2FA\b", re.I)
-SEMPRE_PROIBIDO = re.compile(r"c[óo]digos? de verifica|do portal ao centavo|entrar em cada portal", re.I)
+SEMPRE_PROIBIDO = re.compile(r"c[óo]digos? de verifica|do portal ao centavo|entrar em cada portal|\brob[ôo]s?\b|\bRPAs?\b|"
+                             r"auto-?import|consulta(?:m|mos)? e baixa|extra[çc][ãa]o (?:autom[áa]tica|d[oea]s? relat)|"
+                             r"\bbaixamos\b|\bextra[íi]mos\b|\brepescagem\b", re.I)
 
 
 def frases_que_insinuam_acesso(texto):
-    """Frases do texto visível que juntam quem coleta (robô, plataforma, nós) e acesso ao portal."""
+    """Frases do texto visível fora do padrão de texto sobre a coleta."""
     texto = re.sub(r"\s+", " ", texto)
     for frase in re.split(r"(?<=[.!?;])\s+", texto):
         if SEMPRE_PROIBIDO.search(frase) or (QUEM_COLETA.search(frase) and ACESSO_PORTAL.search(frase)):
@@ -267,7 +268,7 @@ def verificar(caminho, erros, sitemap, llms):
     if 'src="/site.js"' not in bruto_html:
         erros.append(f"{rel}: sem /site.js (é ele que mostra o aviso de cookies e o link de preferências)")
 
-    # Robô pode; robô/plataforma acessando o portal da operadora, não (regra do dono, 19/11/2026).
+    # Padrão de texto sobre a coleta (dono, 26/12/2026).
     visivel = re.sub(r"<!--[\s\S]*?-->|<style[\s\S]*?</style>|<script[\s\S]*?</script>", " ", bruto_html)
     partes = [html.unescape(re.sub(r"<[^>]+>", " ", visivel))]
 
@@ -286,13 +287,13 @@ def verificar(caminho, erros, sitemap, llms):
         except json.JSONDecodeError:
             pass   # o JSON inválido é acusado mais abaixo
     for frase in (f for parte in partes for f in frases_que_insinuam_acesso(parte)):
-        erros.append(f"{rel}: frase diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
+        erros.append(f"{rel}: frase fora do padrão de texto sobre a coleta: \"{frase[:160]}\"")
 
     # O mesmo vale para o que aparece no Google e no cartão do link: title e descrições são atributos.
     metas = dict(re.findall(r'<meta (?:name|property)="([^"]+)" content="([^"]*)"', bruto_html))
     for campo, valor in [("title", p.title)] + [(c, metas.get(c, "")) for c in ("description", "og:description", "twitter:description")]:
         for frase in frases_que_insinuam_acesso(html.unescape(valor)):
-            erros.append(f"{rel}: {campo} diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
+            erros.append(f"{rel}: {campo} fora do padrão de texto sobre a coleta: \"{frase[:160]}\"")
 
     # Quem opera o site: razão social e CNPJ no rodapé de toda página.
     rodape = bruto_html[bruto_html.rfind('<div class="copy">'):]
@@ -351,7 +352,7 @@ def verificar(caminho, erros, sitemap, llms):
     if caminho_url == f"{VENDA}/index.html":
         verificar_venda(rel, bruto_html, p, t, len(ld), "\n".join(partes), sitemap, llms, erros)
         return
-    m = re.match(r"(guias|operadoras)/([^/]+)/index\.html$", caminho_url)
+    m = re.match(r"(guias|operadoras|sistemas)/([^/]+)/index\.html$", caminho_url)
     if not m:
         return
     secao, slug = m.groups()
@@ -360,7 +361,7 @@ def verificar(caminho, erros, sitemap, llms):
         origem = "guia_" + slug.replace("-", "_")
         tipos_ld = ("Article", "BreadcrumbList", "FAQPage")
     else:
-        origem = "operadora_" + slug
+        origem = ("sistema_" if secao == "sistemas" else "operadora_") + slug.replace("-", "_")
         tipos_ld = ("Service", "BreadcrumbList", "FAQPage")
     falhas = []
     if len(norm(p.title)) > 60:
@@ -417,13 +418,13 @@ def palavras_main(caminho):
     return texto.split()
 
 
-def semelhanca_operadoras(erros):
-    """Matriz de semelhança (difflib, por palavras) entre as páginas de operadora."""
+def semelhanca(secao, erros):
+    """Matriz de semelhança (difflib, por palavras) entre as páginas de uma seção."""
     from difflib import SequenceMatcher
-    paginas = sorted(glob.glob(os.path.join(RAIZ, "operadoras", "*", "index.html")))
+    paginas = sorted(glob.glob(os.path.join(RAIZ, secao, "*", "index.html")))
     nomes = [os.path.basename(os.path.dirname(c)) for c in paginas]
     textos = [palavras_main(c) for c in paginas]
-    print("\nSemelhança entre páginas de operadora (máx. %d%%):" % round(LIMITE_SEMELHANCA * 100))
+    print("\nSemelhança entre páginas de %s (máx. %d%%):" % (secao, round(LIMITE_SEMELHANCA * 100)))
     print("           " + " ".join("%9s" % n[:9] for n in nomes))
     pior = 0
     for i, a in enumerate(nomes):
@@ -439,7 +440,7 @@ def semelhanca_operadoras(erros):
                 r = max(r, SequenceMatcher(None, textos[j], textos[i]).ratio())
                 pior = max(pior, r)
                 if r > LIMITE_SEMELHANCA:
-                    erros.append(f"operadoras/{a} × operadoras/{b}: {r:.0%} de semelhança (máx. {LIMITE_SEMELHANCA:.0%})")
+                    erros.append(f"{secao}/{a} × {secao}/{b}: {r:.0%} de semelhança (máx. {LIMITE_SEMELHANCA:.0%})")
         print("%-10s " % a[:10] + " ".join(linha))
     if len(nomes) > 1:
         print("maior semelhança: %d%%" % round(pior * 100))
@@ -471,10 +472,11 @@ def main():
     paginas = sorted(glob.glob(os.path.join(RAIZ, "**", "index.html"), recursive=True))
     for caminho in paginas:
         verificar(caminho, erros, sitemap, llms)
-    semelhanca_operadoras(erros)
+    semelhanca("operadoras", erros)
+    semelhanca("sistemas", erros)
     semelhanca_venda(erros)
     for frase in frases_que_insinuam_acesso(llms):
-        erros.append(f"llms.txt: frase diz ou insinua que o robô/a plataforma acessa o portal: \"{frase[:160]}\"")
+        erros.append(f"llms.txt: frase fora do padrão de texto sobre a coleta: \"{frase[:160]}\"")
     # llms-full.txt precisa refletir o texto atual das páginas
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import gerar_llms_full
@@ -484,7 +486,7 @@ def main():
     else:
         print("OK  llms-full.txt atualizado com o texto das páginas")
     avisar_datas_do_sitemap()
-    for indice in ("guias", "operadoras"):
+    for indice in ("guias", "operadoras", "sistemas"):
         if f"{SITE}/{indice}/" not in sitemap:
             erros.append(f"sitemap.xml: sem /{indice}/")
     if erros:
