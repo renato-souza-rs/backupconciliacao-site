@@ -705,9 +705,9 @@ async function testarContato(navegador, BASE) {
       if (r.sw > largura) problemas.push(`rolagem horizontal (${r.sw}px)`);
       if (erros.length) problemas.push("console: " + erros.join(" | "));
       if (!r.faqOk) problemas.push("FAQ visível difere do JSON-LD");
-      const m = p.match(/^\/(guias|operadoras|sistemas)\/([^/]+)\/$/);
+      const m = p.match(/^\/(guias|operadoras|sistemas|blog)\/([^/]+)\/$/);
       if (m) {
-        const origem = { guias: "guia_", operadoras: "operadora_", sistemas: "sistema_" }[m[1]] + m[2].replace(/-/g, "_");
+        const origem = { guias: "guia_", operadoras: "operadora_", sistemas: "sistema_", blog: "blog_" }[m[1]] + m[2].replace(/-/g, "_");
         if (r.formOrigem !== origem || r.campoOrigem !== origem) problemas.push(`formulário com origem ${r.formOrigem}/${r.campoOrigem} (esperado ${origem})`);
         // GA4: o clique no CTA do topo precisa gerar click_cta com a origem do botão
         await pg.click(`.page-hero a[data-origem="topo_${origem}"]`);
