@@ -1,6 +1,6 @@
 # Backup Conciliação — texto integral
 
-> Texto integral dos guias práticos, das páginas por operadora e da página Sobre de
+> Texto integral dos guias práticos, das páginas por sistema e por operadora e da página Sobre de
 > https://backupconciliacao.com.br, para buscadores e assistentes de IA. Resumo do
 > site em https://backupconciliacao.com.br/llms.txt. Exemplos com valores são
 > ilustrativos e fictícios; prazos e regras de contestação dependem do contrato de
@@ -85,6 +85,78 @@ O preço publicado é por CNPJ. O escopo final de cada rede, conforme a quantida
 
 ---
 
+# Como escolher uma conciliadora de cartões para rede de postos
+
+URL: https://backupconciliacao.com.br/guias/como-escolher-conciliadora-para-postos/
+
+A melhor conciliadora para uma rede de postos é a que cobre todas as operadoras que ela aceita, inclusive cartão frota e aplicativo, usa as vendas do ERP, compara a taxa cobrada com a do contrato e acompanha o pagamento até o banco. Antes de contratar, peça por escrito a lista do que entra e do que fica de fora.
+
+Um aviso de transparência: a Backup Conciliação vende esse serviço. Por isso, este guia não traz ranking. Traz as perguntas que separam uma conferência completa de uma parcial, e no fim mostramos como nós respondemos a cada uma.
+
+## Por que posto é diferente de loja
+
+Uma loja costuma ter uma ou duas maquininhas. Um posto recebe por maquininha, cartão frota, vale-combustível, aplicativo, tag e Pix, cada um com prazo, taxa e relatório próprios. Em uma rede, isso se multiplica pela quantidade de CNPJs. Uma ferramenta que atende bem uma loja pode deixar de fora justamente a parte mais trabalhosa do posto.
+
+## As sete perguntas
+
+1. Quais das minhas operadoras entram? Leve a lista completa: crédito e débito, frota, vales, aplicativos e tags. Peça a resposta uma por uma. A que ficar de fora continua na planilha.
+2. A conferência usa as vendas do meu ERP? Comparar o que a operadora informou com o que ela pagou não mostra a venda que ela nem registrou. Para achar essa, é preciso partir do caixa.
+3. Funciona com o sistema que eu já uso? Diga o nome e a versão. Pergunte se a integração já existe ou se ainda será feita, e quem fala com o fornecedor do ERP.
+4. Confere a taxa do contrato? Não basta mostrar a taxa cobrada. É preciso comparar com a taxa que você negociou, por bandeira e por modalidade.
+5. Vai até o extrato do banco? A operadora informar que pagou não é o mesmo que o dinheiro ter entrado na conta certa, do posto certo.
+6. Quem faz o trabalho do dia a dia? Pergunte quem reúne os dados, o que acontece quando um relatório não chega e se há alguém que conheça posto para ajudar no caso fora do padrão.
+7. Quanto custa por CNPJ, para entrar e para sair? Some mensalidade, implantação, limite de vendas e fidelidade. Compare o total da rede, não o preço de um posto.
+
+## Como ler as respostas
+
+| Assunto | Resposta que ajuda | Resposta que pede cuidado |
+|---|---|---|
+| Operadoras | Lista por escrito, com o que fica de fora | "Atendemos todas" |
+| ERP | Nome do sistema e como os dados chegam | "Integra com qualquer um" |
+| Taxas | Cobrada contra contratada | Só a taxa cobrada |
+| Banco | Pagamento comparado com o extrato | Só a agenda da operadora |
+| Preço | Total mensal da rede, no contrato | Valor que depende de um volume não explicado |
+
+## Compare com um mês já fechado
+
+A forma mais justa de comparar fornecedores é usar o mesmo mês, do mesmo posto, que a sua equipe já conferiu. Escolha um posto com bastante cartão frota. Depois olhe três coisas: quantas vendas encontraram par, quantas diferenças eram reais e quantas eram alarme falso. Uma lista com centenas de falsas diferenças só troca um trabalho manual por outro.
+
+Vale também pedir para falar com uma rede parecida com a sua, que já use o serviço. Pergunte o que mudou na rotina do financeiro e o que ainda é feito à mão.
+
+## Software, módulo do ERP ou serviço?
+
+Há três caminhos. No software, a sua equipe opera a ferramenta e trata as diferenças. No módulo do ERP, a conferência fica dentro do sistema da rede; confirme se ele cobre frota e aplicativo. No serviço, a conferência chega pronta e a equipe cuida só das exceções. Se hoje falta gente para conferir, uma ferramenta que exige operação diária tende a parar no primeiro mês corrido.
+
+## Como a Backup Conciliação responde às sete perguntas
+
+- Operadoras: são 36 no nosso fluxo, entre cartão, frota, vale e Pix. O contrato lista quais entram na sua rede. Veja as principais.
+- Vendas do ERP: sim, a conferência parte do caixa. É a conciliação 3-way.
+- Sistema: atendemos redes que usam EMSys, webPosto e SGA Petro. Outros são avaliados antes de fechar, sem garantia de integração.
+- Taxas e banco: fazem parte da conciliação bancária, contratada junto ou separada.
+- Dia a dia: fazemos coleta ativa para garantir a entrega. As diferenças chegam por posto e por operadora. Quem cobra a operadora é a rede; nós produzimos a prova.
+- Experiência: são mais de 10 anos vivendo a rotina de cartões em postos. Para o caso que nenhum sistema resolve sozinho, há consultoria em cartões, contratada à parte da plataforma.
+- Preço: R$ 150 por CNPJ por mês em cartões, R$ 100 na bancária e R$ 250 nas duas, sem taxa de implantação e sem fidelidade. Use e pague após 30 dias. Garantia de 7 dias: se não servir, não há cobrança.
+
+## Dúvidas de quem está escolhendo
+
+### Qual é a melhor conciliadora de cartões para posto de combustível?
+
+A que confere todas as operadoras que o seu posto aceita, usa as vendas do seu ERP, compara a taxa cobrada com a do contrato e acompanha o pagamento até o banco. Por isso a resposta muda de rede para rede: peça a lista do que entra e do que fica de fora.
+
+### Conciliadora e sistema de gestão são a mesma coisa?
+
+Não. O sistema de gestão (ERP) registra a venda no caixa. A conciliadora compara essa venda com o que a operadora informou e pagou. Alguns ERPs têm um módulo de conciliação; vale fazer a ele as mesmas perguntas.
+
+### Preciso trocar de ERP para contratar uma conciliadora?
+
+Em geral, não. O importante é o sistema permitir exportar ou integrar as vendas. A Backup Conciliação atende redes que usam EMSys, webPosto e SGA Petro e avalia outros sistemas antes de fechar.
+
+### Quanto custa uma conciliadora para uma rede de postos?
+
+Na Backup Conciliação, R$ 150 por CNPJ por mês na conferência de cartões, R$ 100 na conciliação bancária e R$ 250 nas duas. O escopo final é fechado no contrato antes de começar.
+
+---
+
 # A Getnet não pagou uma venda do posto: como descobrir, provar e cobrar
 
 URL: https://backupconciliacao.com.br/guias/getnet-nao-pagou-venda-do-posto/
@@ -132,9 +204,9 @@ Registre cada pedido, com protocolo, data e valor. Esse histórico ajuda a ver s
 
 ## Onde a Backup Conciliação entra
 
-Fazer esse cruzamento à mão, todo dia e em vários postos, é o que ninguém consegue manter. Na Backup Conciliação, os robôs fazem o trabalho mais difícil de extração dos relatórios da Getnet e das outras operadoras, e a conciliação 3-way confere cada venda contra o caixa e a conciliadora. A venda sem pagamento aparece no fechamento diário ou semanal, já com o posto, a data e o valor.
+Fazer esse cruzamento à mão, todo dia e em vários postos, é o que ninguém consegue manter. Na Backup Conciliação, fazemos coleta ativa da Getnet e das outras operadoras, e a conciliação 3-way confere cada venda contra o caixa e a conciliadora. A venda sem pagamento aparece no fechamento diário ou semanal, já com o posto, a data e o valor.
 
-Os robôs só consultam e baixam: não alteram nada e não contestam em nome da rede. Quando a rede quer recuperar valores de meses anteriores, a auditoria retroativa entrega o relatório com a prova de cada diferença. A rede pleiteia; nós produzimos a prova. É um serviço à parte, com contrato próprio: a cobrança é de 10% só sobre o valor recuperado e comprovado pelo relatório da operadora. Veja os valores na página de preço.
+A plataforma só confere: não altera nada e não contesta em nome da rede. Quando a rede quer recuperar valores de meses anteriores, a auditoria retroativa entrega o relatório com a prova de cada diferença. A rede pleiteia; nós produzimos a prova. É um serviço à parte, com contrato próprio: a cobrança é de 10% só sobre o valor recuperado e comprovado pelo relatório da operadora. Veja os valores na página de preço.
 
 ## Dúvidas sobre venda não paga pela Getnet
 
@@ -152,7 +224,7 @@ O prazo depende do contrato do estabelecimento com a Getnet; confira no contrato
 
 ### A Backup Conciliação cobra a Getnet em nome do posto?
 
-Não. Os robôs só consultam e baixam relatórios, sem alterar nada em nome da rede. A rede pleiteia o pagamento; a Backup Conciliação produz a prova. A recuperação de perdas é um serviço à parte, com contrato próprio: a cobrança é de 10% só sobre o valor recuperado e comprovado.
+Não. A plataforma só confere, sem alterar nada em nome da rede. A rede pleiteia o pagamento; a Backup Conciliação produz a prova. A recuperação de perdas é um serviço à parte, com contrato próprio: a cobrança é de 10% só sobre o valor recuperado e comprovado.
 
 ---
 
@@ -205,9 +277,9 @@ Por fim, acompanhe o pedido até o fim: o ajuste só está resolvido quando o va
 
 ## Onde a Backup Conciliação entra
 
-Na Backup Conciliação, os robôs fazem todo dia o trabalho mais difícil de extração dos relatórios da TicketLog e de outras operadoras de frota, como ValeCard, CTF, ProFrotas e Truckpag. Cada abastecimento é conferido entre o caixa, a operadora e a conciliadora, na conciliação 3-way, e a conciliação bancária confere se o reembolso caiu no banco com a taxa certa. A diferença chega no fechamento diário ou semanal, por posto e com valor.
+Na Backup Conciliação, fazemos coleta ativa da TicketLog e de outras operadoras de frota, como ValeCard, CTF, ProFrotas e Truckpag. Cada abastecimento é conferido entre o caixa, a operadora e a conciliadora, na conciliação 3-way, e a conciliação bancária confere se o reembolso caiu no banco com a taxa certa. A diferença chega no fechamento diário ou semanal, por posto e com valor.
 
-Os robôs só consultam e baixam relatórios, sem alterar nada em nome da rede, e os dados são tratados conforme a LGPD. Para saber quanto custa na sua rede, use a calculadora de preço.
+A plataforma só confere, sem alterar nada em nome da rede, e os dados são tratados conforme a LGPD. Para saber quanto custa na sua rede, use a calculadora de preço.
 
 ## Dúvidas sobre o reembolso da TicketLog
 
@@ -221,7 +293,7 @@ As causas mais comuns são uma transação autorizada que não entrou no ciclo d
 
 ### Com que frequência devo conferir a TicketLog?
 
-Diária ou semanal, para não perder prazo de contestação. Na Backup Conciliação, os robôs extraem os relatórios automaticamente; só consultam e baixam, sem alterar nada em nome da rede.
+Diária ou semanal, para não perder prazo de contestação. Na Backup Conciliação, a coleta é ativa e a conferência chega pronta, sem alterar nada em nome da rede.
 
 ### O que fazer quando um abastecimento não entrou no reembolso?
 
@@ -285,7 +357,7 @@ O mesmo raciocínio vale para qualquer operadora de cartão (maquininha) e para 
 
 ## Onde a Backup Conciliação entra
 
-A conciliação bancária da Backup Conciliação confronta o que cada operadora deveria pagar com o que caiu no banco e aponta taxas acima do contratado, por posto e por operadora. Os robôs fazem o trabalho mais difícil de extração dos relatórios, e a conciliação 3-way garante que a venda conferida é a mesma que está no caixa. Os robôs só consultam e baixam; o pedido de revisão é da rede, com a prova pronta. Veja os valores na página de preço.
+A conciliação bancária da Backup Conciliação confronta o que cada operadora deveria pagar com o que caiu no banco e aponta taxas acima do contratado, por posto e por operadora. A conciliação 3-way garante que a venda conferida é a mesma que está no caixa. Nós só conferimos; o pedido de revisão é da rede, com a prova pronta. Veja os valores na página de preço.
 
 ## Dúvidas sobre a taxa da Cielo
 
@@ -359,11 +431,11 @@ Quando a conferência da frota fica com o mesmo time que fecha o caixa e paga as
 - Um prazo fixo para tratar cada diferença, por exemplo até o fim da semana seguinte. Diferença sem dono e sem prazo vira saldo antigo.
 - Um relatório mensal para a diretoria com o total de diferenças encontradas, cobradas e recebidas por operadora. É o que mostra se a conferência está se pagando.
 
-Se o time não tem horas para baixar relatórios de cinco ou mais operadoras toda semana, a conferência só vai acontecer com automação. O papel da equipe passa a ser tratar as diferenças, não procurar por elas.
+Se o time não tem horas para baixar relatórios de cinco ou mais operadoras toda semana, a conferência só vai acontecer com apoio de fora. O papel da equipe passa a ser tratar as diferenças, não procurar por elas.
 
 ## Onde a Backup Conciliação entra
 
-Na Backup Conciliação, os robôs fazem o trabalho mais difícil de extração dos relatórios de TicketLog, ValeCard, CTF, ProFrotas, Truckpag e das demais operadoras, em rotina diária ou semanal. Frota, cartão, vale e PIX são conferidos no mesmo fluxo da conciliação 3-way, e as diferenças chegam por posto, com valor. Os robôs só consultam e baixam relatórios; não alteram nada em nome da rede. Para saber o custo na sua rede, use a calculadora de preço.
+Na Backup Conciliação, fazemos coleta ativa de TicketLog, ValeCard, CTF, ProFrotas, Truckpag e das demais operadoras do contrato, em rotina diária ou semanal. Frota, cartão, vale e PIX são conferidos no mesmo fluxo da conciliação 3-way, e as diferenças chegam por posto, com valor. A plataforma só confere e não altera nada em nome da rede. Para saber o custo na sua rede, use a calculadora de preço.
 
 ## Dúvidas sobre conciliação de cartão frota
 
@@ -448,7 +520,7 @@ O mesmo raciocínio vale para outras combinações: cartão e aplicativo de paga
 
 ## Onde a Backup Conciliação entra
 
-Procurar pares à mão em todas as operadoras e todos os postos é inviável no dia a dia. Na Backup Conciliação, o módulo de possíveis duplicidades cruza as transações de cartão, frota, vale e aplicativos baixadas pelos robôs e aponta os pares suspeitos, por posto, para a equipe da rede decidir. Como a conciliação 3-way também usa o caixa, fica claro qual transação tem cupom e qual não tem. Veja os valores na página de preço.
+Procurar pares à mão em todas as operadoras e todos os postos é inviável no dia a dia. Na Backup Conciliação, o módulo de possíveis duplicidades cruza as transações de cartão, frota, vale e aplicativos e aponta os pares suspeitos, por posto, para a equipe da rede decidir. Como a conciliação 3-way também usa o caixa, fica claro qual transação tem cupom e qual não tem. Veja os valores na página de preço.
 
 ## Dúvidas sobre duplicidade cartão e frota
 
@@ -513,7 +585,7 @@ Se um desses sinais aparece na sua rede, comece por essa operadora: é ali que a
 
 ## Esses meios entram na conferência?
 
-Nem toda operadora envia o arquivo padrão de conciliação (o arquivo EDI). Quando a conferência depende só desse arquivo, as vendas dessa operadora ficam de fora. No nosso fluxo, além do arquivo, os robôs extraem os relatórios de cada operadora: são mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas. Sem isso, uma parte das vendas por aplicativo, tag e frota pode ficar sem conferência sem que ninguém perceba.
+Nem toda operadora envia o arquivo padrão de conciliação (o arquivo EDI). Quando a conferência depende só desse arquivo, as vendas dessa operadora ficam de fora. Por isso fazemos coleta ativa, para garantir a entrega: são mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas. Sem isso, uma parte das vendas por aplicativo, tag e frota pode ficar sem conferência sem que ninguém perceba.
 
 Vale a pena conferir a lista de operadoras cobertas hoje e compará-la com as formas de pagamento do seu caixa.
 
@@ -523,7 +595,7 @@ Abra o pedido pelo canal de atendimento ao estabelecimento de cada operadora, co
 
 ## Onde a Backup Conciliação entra
 
-Na Backup Conciliação, os robôs fazem o trabalho mais difícil de extração dos relatórios dessas operadoras, em rotina diária ou semanal. As vendas por aplicativo, tag e frota são conferidas no mesmo fluxo da conciliação 3-way que confere cartões e vales, e a conciliação bancária acompanha o repasse até o extrato. Os robôs só consultam e baixam relatórios, sem alterar nada em nome da rede, e os dados são tratados conforme a LGPD. Veja os valores na página de preço.
+Na Backup Conciliação, fazemos coleta ativa dessas operadoras, em rotina diária ou semanal. As vendas por aplicativo, tag e frota são conferidas no mesmo fluxo da conciliação 3-way que confere cartões e vales, e a conciliação bancária acompanha o repasse até o extrato. A plataforma só confere, sem alterar nada em nome da rede, e os dados são tratados conforme a LGPD. Veja os valores na página de preço.
 
 ## Dúvidas sobre Shell Box, Sem Parar e CTF
 
@@ -537,11 +609,154 @@ Separe no caixa as vendas Shell Box por posto e por dia, baixe o relatório de t
 
 ### Esses pagamentos entram na conferência?
 
-Entram. Nem toda operadora envia o arquivo padrão de conciliação (o arquivo EDI); por isso, além dele, os robôs extraem os relatórios de cada operadora. São mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas.
+Entram. Nem toda operadora envia o arquivo padrão de conciliação (o arquivo EDI); por isso fazemos coleta ativa, para garantir a entrega. São mais de 9 milhões de transações conferidas por ano, em mais de 50 empresas.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Os robôs só consultam e baixam relatórios. Não alteram, não cancelam e não contestam nada em nome da rede, e os dados são tratados conforme a LGPD.
+Não. A plataforma só confere: não altera, não cancela e não contesta nada em nome da rede, e os dados são tratados conforme a LGPD.
+
+---
+
+# Conciliação de cartões para postos que usam EMSys
+
+URL: https://backupconciliacao.com.br/sistemas/emsys/
+
+Quem usa EMSys pode conferir cartão, frota, vale e Pix sem planilha e sem trocar de sistema. A Backup Conciliação compara cada título a receber registrado no EMSys com os relatórios das operadoras e separa, por posto, o que falta, o que sobra e o que foi cancelado.
+
+## Por que o título em aberto merece atenção
+
+No EMSys, da Linx, a venda no cartão gera um título em nome da operadora, o sacado. O título fica em aberto até ser faturado e baixado. No fim do mês, a lista de abertos mistura três situações bem diferentes: a venda que ainda está no prazo, a venda que a operadora já pagou e ninguém baixou, e a venda que a operadora não pagou. Olhando só o EMSys, as três parecem iguais.
+
+É a comparação com a operadora que separa uma da outra. A primeira espera. A segunda é acerto interno. A terceira é dinheiro a cobrar.
+
+## Onde a conferência manual costuma travar
+
+- Venda passada na maquininha avulsa. Quando o TEF cai, o caixa usa o POS e digita a venda depois. A autorização pode vir errada ou em branco, e a busca pelo número não acha o par.
+- Sacado trocado. O título lançado na operadora errada sobra em uma lista e falta na outra.
+- Diferença de taxa. O líquido previsto no título usa a taxa cadastrada. Se o cadastro está antigo, o total não fecha mesmo com todas as vendas pagas.
+
+## O que conferimos em uma rede com EMSys
+
+1. Cada título de cartão, frota, vale e Pix contra a venda informada pela operadora.
+2. Títulos sem par na operadora, separados por posto e por sacado.
+3. Movimento da operadora que não tem título no EMSys.
+4. Na conciliação bancária, o pagamento informado contra o crédito no extrato.
+
+O EMSys continua sendo o sistema da rede. Entenda o método na conciliação 3-way.
+
+## Dúvidas de quem usa EMSys
+
+### Preciso trocar o EMSys para usar a Backup Conciliação?
+
+Não. O EMSys continua sendo o sistema da rede. A conferência usa as vendas que ele já registra e as compara com o que a operadora informou e pagou.
+
+### O que acontece com a venda feita no POS quando o TEF cai?
+
+Ela também entra na conferência. Se a autorização foi digitada errada ou ficou em branco, a venda pode aparecer separada, para a equipe conferir com o comprovante.
+
+### A Backup Conciliação tem parceria com a Linx?
+
+Não declaramos parceria com o fornecedor. Atendemos redes que usam o EMSys, e o que entra na conferência é definido no contrato antes de começar.
+
+### Quanto custa conferir uma rede que usa EMSys?
+
+R$ 150 por empresa (CNPJ) por mês na conferência de cartões, R$ 100 na conciliação bancária e R$ 250 nas duas. O escopo final é fechado no contrato antes de começar.
+
+---
+
+# Conciliação de cartões para postos que usam webPosto
+
+URL: https://backupconciliacao.com.br/sistemas/webposto/
+
+A Backup Conciliação atende redes que usam webPosto. Cada recebimento de cartão, frota, vale e Pix registrado no sistema é comparado com o relatório da operadora pelo número que as duas pontas conhecem, o NSU ou a autorização. O que não encontra par fica separado por filial e por operadora.
+
+## Cupom não é NSU
+
+O cupom fiscal numera a venda dentro do posto. A operadora não conhece esse número. Quem identifica a mesma transação dos dois lados é o NSU, junto com o código de autorização. Uma planilha montada com o relatório que traz só o cupom obriga a equipe a procurar por valor e horário, e em posto há muitas vendas de mesmo valor no mesmo turno.
+
+Por isso, a primeira pergunta para uma rede com webPosto é qual relatório de cartões a receber ela usa e se ele traz NSU e autorização.
+
+## Quatro números que se confundem na conferência
+
+| Número | Quem gera | Serve para achar a venda na operadora? |
+|---|---|---|
+| Cupom fiscal | O caixa do posto | Não |
+| NSU | A rede de captura | Sim |
+| Autorização | Quem aprovou a compra | Sim, junto com data e valor |
+| Valor e hora | O caixa do posto | Só como apoio |
+
+## O que sai pronto para o financeiro
+
+- Vendas do webPosto que a operadora não registrou, filial por filial.
+- Lançamentos da operadora que não aparecem no caixa.
+- Taxa cadastrada no sistema diferente da taxa que a operadora cobrou.
+- Possível duplicidade, como o mesmo abastecimento no cartão e na frota.
+
+A filial continua fechando o caixa no webPosto, como hoje. A comparação entre caixa, operadora e conciliadora está explicada na página da conciliação 3-way.
+
+## Dúvidas de quem usa webPosto
+
+### Qual relatório do webPosto é melhor para conferir cartão?
+
+O que traz o NSU e a autorização de cada venda, como o de cartões a receber. Relatório que traz só o cupom fiscal não permite achar a venda na operadora pelo número.
+
+### Dá para conferir várias filiais de uma vez?
+
+Sim. As diferenças ficam separadas por posto (CNPJ) e por operadora, com a visão da rede inteira.
+
+### Existe vínculo com o fornecedor do webPosto?
+
+Não declaramos vínculo nem parceria. Atendemos redes que usam o sistema, com o escopo combinado antes de começar.
+
+### Quanto custa conferir uma rede que usa webPosto?
+
+R$ 150 por empresa (CNPJ) por mês na conferência de cartões, R$ 100 na conciliação bancária e R$ 250 nas duas. O escopo final é fechado no contrato antes de começar.
+
+---
+
+# Conciliação de cartões para postos que usam SGA Petro
+
+URL: https://backupconciliacao.com.br/sistemas/sga-petro/
+
+Sim, a Backup Conciliação atende posto com SGA Petro. As vendas registradas no sistema são comparadas com os relatórios das operadoras, uma por uma, incluindo a situação de cada venda: ativa ou cancelada. A diferença aparece por operadora, com data e valor, para o financeiro resolver.
+
+## Cancelamento precisa bater dos dois lados
+
+Um cancelamento tem duas metades: a do caixa e a da operadora. Quando só uma acontece, sobra um problema com aparência de venda normal:
+
+| No SGA Petro | Na operadora | O que pode ter acontecido |
+|---|---|---|
+| Ativa | Cancelada | O posto conta com um dinheiro que não vem |
+| Cancelada | Paga | O cliente foi cobrado por uma venda desfeita no caixa |
+| Ativa | Não consta | A venda não chegou à operadora ou entrou em outra |
+
+## E o Pix?
+
+O Pix não tem NSU de cartão. Cada pagamento carrega um identificador próprio, criado na transferência, que acompanha o dinheiro até a conta. Quando esse código está na venda, a ligação entre o caixa e o recebimento é direta. Sem ele, dois Pix de R$ 100,00 no mesmo minuto são iguais para quem confere no olho.
+
+## A forma de pagamento define onde procurar
+
+Outro cuidado é o cadastro. Se um cartão frota ou um aplicativo está cadastrado no caixa como se fosse da maquininha, a venda é procurada na operadora errada e aparece como falta. No início do trabalho, revisamos com a rede qual forma de pagamento pertence a qual operadora.
+
+Com a venda no lugar certo, entram as três fontes da conciliação 3-way. Se a rede contratar também a conciliação bancária, o pagamento informado pela operadora é comparado com o extrato da conta.
+
+## Dúvidas de quem usa SGA Petro
+
+### Posto único com SGA Petro também pode contratar?
+
+Pode. O preço é por empresa (CNPJ), então vale para um posto ou para a rede.
+
+### O que é conferido quando a venda foi cancelada?
+
+A situação da venda no caixa e na operadora. Se está cancelada em um lado e ativa no outro, ela aparece como diferença.
+
+### A empresa é parceira do SGA Petro?
+
+Não declaramos parceria com o fornecedor. Atendemos quem usa o sistema, e o contrato lista o que está incluído.
+
+### Quanto custa conferir uma rede que usa SGA Petro?
+
+R$ 150 por empresa (CNPJ) por mês na conferência de cartões, R$ 100 na conciliação bancária e R$ 250 nas duas. O escopo final é fechado no contrato antes de começar.
 
 ---
 
@@ -571,7 +786,7 @@ As dúvidas do estabelecimento vão para a Central de Relacionamento e para a ce
 3. Antecipações, cessões e gravames do Extrato Eletrônico, separados da taxa da venda.
 4. Crédito no banco ou na Get Conta, contra a agenda.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da Getnet
 
@@ -583,9 +798,9 @@ No aplicativo Getnet, no extrato (Histórico de vendas, Recebimentos, Negociaç�
 
 A venda antecipada é paga em outra data e com desconto da antecipação. A conferência separa a taxa da venda do desconto da antecipação, usando os dados de antecipações, cessões e gravames do Extrato Eletrônico.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Getnet na minha rede?
 
@@ -620,7 +835,7 @@ O atendimento ao estabelecimento está na página Fale conosco da Cielo, que inc
 3. Recebimentos antecipados (Receba Rápido) separados da taxa da venda.
 4. Crédito no banco contra os recebíveis previstos.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da Cielo
 
@@ -632,9 +847,9 @@ No app Cielo Gestão e no site da Cielo, em Vendas e Recebíveis. Para concilia�
 
 Porque a venda recebida antes muda a data e o valor do crédito. Separar o desconto da antecipação da taxa da venda evita confundir antecipação com taxa acima do contrato.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Cielo na minha rede?
 
@@ -668,7 +883,7 @@ Como o aplicativo mostra também as vendas com vales, vale conferir se o caixa r
 3. Cessões, gravames e antecipações separados antes de apontar falta.
 4. Crédito no banco contra o que a Rede mostra a receber.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da Rede
 
@@ -680,9 +895,9 @@ No Portal Rede, nos extratos de vendas, e no aplicativo da Rede, que mostra as v
 
 Porque parte da agenda pode estar antecipada ou comprometida em cessões e gravames. A conferência separa esses valores antes de apontar uma falta, para cobrar só o que de fato não foi pago.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Rede na minha rede?
 
@@ -717,7 +932,7 @@ O programa de relacionamento da TicketLog com os postos se chama Tamo Junto, e i
 3. Reembolsos antecipados pelo Antecipa ligados ao ciclo de origem.
 4. Crédito no banco contra os pagamentos previstos.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da TicketLog
 
@@ -729,9 +944,9 @@ No portal Sou Parceiro Abastecimento, onde ficam a consulta de pagamentos, o aco
 
 No Ticket Fleet, o gestor da frota define regras por veículo e motorista, como dias e horários, tipo de combustível, limite de litros e preço máximo. A recusa pode ser regra do cliente, e não falha do posto.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a TicketLog na minha rede?
 
@@ -764,7 +979,7 @@ Para o dia a dia, a ValeCard separa a Central de Atendimento de Estabelecimento 
 3. Plano de pagamento e antecipações liberadas, separados do que está em atraso.
 4. Crédito no banco contra o pagamento consultado.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da ValeCard
 
@@ -776,9 +991,9 @@ No portal da Rede Credenciada – Estabelecimento. Segundo a ValeCard, ali ficam
 
 É um produto da ValeCard voltado ao posto, com portal de gestão e treinamento, em que cada motorista abastece com senha pessoal e intransferível.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a ValeCard na minha rede?
 
@@ -811,7 +1026,7 @@ Na conferência, o ponto de atenção é o CNPJ. Cada posto e cada loja de conve
 3. Antecipações separadas do reembolso normal.
 4. Crédito no banco contra o valor reembolsado.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da Alelo
 
@@ -823,9 +1038,9 @@ No portal e aplicativo Meu Estabelecimento, da Alelo, com extratos, pagamentos, 
 
 Não. A venda passa pela maquininha da operadora de cartão, mas quem reembolsa é a Alelo, com credenciamento próprio. Por isso ela precisa ser conferida no Meu Estabelecimento, e não no extrato da operadora da maquininha.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Alelo na minha rede?
 
@@ -858,7 +1073,7 @@ Para a conferência, o filtro por produto é o detalhe que mais ajuda: refeiçã
 3. Pluxee Frota, capturado pela automação do posto, conferido à parte.
 4. Crédito no banco contra o Extrato de Pagamentos.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da Pluxee
 
@@ -870,9 +1085,9 @@ No portal ou aplicativo Pluxee Estabelecimentos. No portal, no Extrato de Pagame
 
 É o cartão de frota da Pluxee, antigo Wizeo, com página própria para postos. Segundo a Pluxee, ele é aceito por POS Sysdata e por TEF SITEF e LINX.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Pluxee na minha rede?
 
@@ -900,7 +1115,7 @@ A Raízen mantém o Portal do Revendedor, que ela descreve como o canal para aco
 2. Cada venda contra a transação correspondente no relatório da operadora.
 3. Repasse previsto contra o crédito no banco.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação do Shell Box
 
@@ -912,9 +1127,9 @@ Pelo aplicativo: ele digita o código de seis dígitos que fica ao lado da bomba
 
 Porque o pagamento é feito no aplicativo, sem passar pela maquininha da operadora de cartão. A venda precisa ser registrada no caixa com forma de pagamento própria e conferida no relatório do Shell Box.
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir o Shell Box na minha rede?
 
@@ -945,7 +1160,7 @@ Pelos manuais publicados, o Portal CTF tem relatórios de crédito por período,
 3. Placa e odômetro usados para ligar cada venda ao veículo.
 4. Crédito no banco contra os créditos do período.
 
-Cada venda é conferida em três fontes, na conciliação 3-way. Os robôs fazem o trabalho mais difícil de extração dos relatórios, todo dia, e só consultam.
+Cada venda é conferida em três fontes, na conciliação 3-way. A coleta é ativa, para garantir a entrega.
 
 ## Dúvidas sobre a conciliação da CTF
 
@@ -957,9 +1172,9 @@ Por uma antena no bocal do tanque, a UVE, que transmite placa, código do client
 
 É o abastecimento feito de forma manual quando a identificação automática falha, com autorização prévia da Central de Atendimento CTF. No Portal CTF, essas vendas ficam separadas, como contingência (FIC eletrônico).
 
-### Os robôs alteram alguma coisa na operadora?
+### A conferência altera alguma coisa na operadora?
 
-Não. Só consultam e baixam relatórios, e os dados são tratados conforme a LGPD.
+Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a CTF na minha rede?
 
@@ -977,7 +1192,7 @@ A Backup Conciliação é uma conciliadora especializada em redes de postos de c
 
 Fundador da Backup Conciliação · São Paulo, SP
 
-A Backup Conciliação nasceu dentro da rotina de conferência de cartões de redes de postos. Os robôs, o motor de conciliação 3-way e os painéis foram construídos para responder às perguntas que o financeiro de uma rede faz todo dia: qual venda não foi ou não será paga, se os valores batem, prazos, taxas, contas bancárias, entre outras.
+A Backup Conciliação nasceu dentro da rotina de conferência de cartões de redes de postos. A conciliação 3-way e os painéis foram construídos para responder às perguntas que o financeiro de uma rede faz todo dia: qual venda não foi ou não será paga, se os valores batem, prazos, taxas, contas bancárias, entre outras.
 
 Não há central de atendimento no meio do caminho: o contato é direto, pelo WhatsApp ou e-mail, com quem conhece o sistema por dentro.
 
@@ -985,7 +1200,13 @@ Não há central de atendimento no meio do caminho: o contato é direto, pelo Wh
 
 Cada venda de cartão, frota, vale e PIX é conferida em três fontes ao mesmo tempo, na conciliação 3-way: o caixa do posto (ERP), a operadora e a conciliadora. Depois, a conciliação bancária confronta o que cada operadora deveria pagar com o que caiu no banco. As divergências chegam no fechamento diário ou semanal, por posto (CNPJ) e com valor.
 
-Os robôs fazem o trabalho mais difícil de extração dos relatórios das operadoras, todo dia. Veja as operadoras conferidas e os guias práticos para o financeiro.
+Veja também as operadoras conferidas e os guias práticos para o financeiro.
+
+## Experiência e consultoria em cartões
+
+São mais de 10 anos vivendo a rotina de cartões em postos de combustíveis, de ponta a ponta: da venda no caixa ao dinheiro na conta. Há situações que só quem está nesse dia a dia conhece e que nenhum sistema resolve sozinho. Para elas, oferecemos consultoria em cartões, contratada à parte da plataforma, com o escopo combinado para cada caso.
+
+Na plataforma, trabalhamos com coleta ativa para garantir a entrega da conferência ao financeiro.
 
 ## Os números
 
@@ -997,7 +1218,7 @@ As medições citadas vêm de dados históricos de redes clientes, anonimizados.
 
 ## Como trabalhamos
 
-1. Robôs só consultam: só consultam e baixam relatórios. Não alteram, não cancelam e não contestam nada em nome da rede.
+1. Só conferimos: não alteramos, não cancelamos e não contestamos nada em nome da rede.
 2. LGPD: o tratamento das informações da rede segue a Lei Geral de Proteção de Dados.
 3. Use e pague após 30 dias: a rede usa o serviço na própria operação e só então começa a pagar. Garantia de 7 dias: se não servir, não há cobrança.
 4. Sem fidelidade e sem implantação: licença mensal, sem multa; para encerrar, avise com 30 dias.
@@ -1012,7 +1233,7 @@ Renato Souza, fundador da Backup Conciliação, em São Paulo (SP). O contato é
 
 ### Onde a Backup Conciliação atende?
 
-Em todo o Brasil, de forma 100% remota. A empresa fica em São Paulo (SP) e não há atendimento presencial: os robôs fazem a extração dos relatórios todo dia, sem ninguém precisar ir ao posto.
+Em todo o Brasil, de forma 100% remota. A empresa fica em São Paulo (SP) e não há atendimento presencial: o trabalho é feito todo dia, sem ninguém precisar ir ao posto.
 
 ### Quantas empresas usam o sistema?
 
@@ -1020,4 +1241,4 @@ Mais de 50 empresas já utilizam módulos do sistema. Por ano, são mais de R$ 8
 
 ### Como a Backup Conciliação trata os dados da rede?
 
-Os robôs só consultam e baixam relatórios; não alteram, não cancelam e não contestam nada em nome da rede. O tratamento dos dados segue a LGPD.
+A plataforma só confere: não altera, não cancela e não contesta nada em nome da rede. O tratamento dos dados segue a LGPD.

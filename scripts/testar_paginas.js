@@ -5,7 +5,7 @@
 //   - sem erro de console nem erro de JavaScript;
 //   - FAQ visível (#faq) idêntico ao JSON-LD FAQPage, no DOM já renderizado;
 //   - na página de venda: formulário na primeira tela, com e sem o aviso de cookies, e a origem;
-//   - nos guias e operadoras: formulário com Origem certa e evento GA4
+//   - nos guias, operadoras e sistemas: formulário com Origem certa e evento GA4
 //     "click_cta" disparado com a origem do botão do topo.
 // Os scripts de terceiros (GA, Metricool) são bloqueados: o teste é do nosso código.
 //
@@ -27,6 +27,7 @@
 //   PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i -g playwright
 //   CHROME_PATH=/caminho/do/chrome NODE_PATH=$(npm root -g) node scripts/testar_paginas.js
 // Só os testes de contato, sem percorrer todas as páginas: SO_NOVOS=1 na frente do comando.
+// Só os cookies e as páginas, sem os testes de contato: SO_PAGINAS=1 (os dois podem rodar ao mesmo tempo).
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -669,7 +670,7 @@ async function testarContato(navegador, BASE) {
   const BASE = "http://127.0.0.1:" + srv.address().port;
   const navegador = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   const soNovos = process.env.SO_NOVOS === "1";
-  let falhas = await testarContato(navegador, BASE);
+  let falhas = process.env.SO_PAGINAS === "1" ? 0 : await testarContato(navegador, BASE);
   if (!soNovos) for (const largura of [1366, 390]) {
     const pc = await testarCookies(navegador, BASE, largura);
     if (pc.length) falhas++;
@@ -704,9 +705,9 @@ async function testarContato(navegador, BASE) {
       if (r.sw > largura) problemas.push(`rolagem horizontal (${r.sw}px)`);
       if (erros.length) problemas.push("console: " + erros.join(" | "));
       if (!r.faqOk) problemas.push("FAQ visível difere do JSON-LD");
-      const m = p.match(/^\/(guias|operadoras)\/([^/]+)\/$/);
+      const m = p.match(/^\/(guias|operadoras|sistemas)\/([^/]+)\/$/);
       if (m) {
-        const origem = (m[1] === "guias" ? "guia_" + m[2].replace(/-/g, "_") : "operadora_" + m[2]);
+        const origem = { guias: "guia_", operadoras: "operadora_", sistemas: "sistema_" }[m[1]] + m[2].replace(/-/g, "_");
         if (r.formOrigem !== origem || r.campoOrigem !== origem) problemas.push(`formulário com origem ${r.formOrigem}/${r.campoOrigem} (esperado ${origem})`);
         // GA4: o clique no CTA do topo precisa gerar click_cta com a origem do botão
         await pg.click(`.page-hero a[data-origem="topo_${origem}"]`);

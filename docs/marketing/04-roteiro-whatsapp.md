@@ -67,7 +67,7 @@ ou `sobre`, troque por: "Qual é hoje a maior dor no fechamento dos cartões?"
 > operadoras no nosso fluxo: cartão, frota, vale, PIX e aplicativos.
 
 **"E a segurança dos dados da rede?"**
-> Os robôs só consultam e baixam relatórios. Não alteram, não cancelam e não contestam
+> A plataforma só confere: não altera, não cancela e não contesta
 > nada em nome da rede, e os dados são tratados conforme a LGPD.
 
 **"Está caro" / "Não tenho orçamento agora."**
@@ -81,8 +81,8 @@ ou `sobre`, troque por: "Qual é hoje a maior dor no fechamento dos cartões?"
 > recuperado e comprovado pelo relatório da operadora. Não prometemos valor.
 
 **"Não tenho tempo para implantar."**
-> Não há implantação cobrada, e os robôs extraem os relatórios das operadoras
-> automaticamente, em rotina diária ou semanal. A equipe passa a olhar só o que diverge.
+> Não há implantação cobrada, e fazemos coleta ativa para garantir a entrega,
+> em rotina diária ou semanal. A equipe passa a olhar só o que diverge.
 
 ## Acompanhamento se não houver resposta
 
