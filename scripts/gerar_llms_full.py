@@ -129,9 +129,11 @@ class Extrator(HTMLParser):
 
 
 def paginas():
-    """Guias, sistemas e operadoras na ordem dos índices, depois o /sobre/."""
+    """Guias, sistemas, operadoras e blog na ordem dos índices, depois o /sobre/."""
     ordem = []
-    for secao in ("guias", "sistemas", "operadoras"):
+    for secao in ("guias", "sistemas", "operadoras", "blog"):
+        if not os.path.exists(os.path.join(RAIZ, secao, "index.html")):
+            continue   # o blog nasce com o primeiro artigo
         indice = open(os.path.join(RAIZ, secao, "index.html"), encoding="utf-8").read()
         for slug in re.findall(r'class="gcard guia-card" href="/%s/([^/]+)/"' % secao, indice):
             ordem.append(f"{secao}/{slug}/")

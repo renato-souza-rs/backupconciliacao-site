@@ -17,6 +17,8 @@ Nos guias (/guias/<slug>/):
   - links para /preco/, /conciliacao-3-way-postos/ e mais 2 guias;
   - formulário e botões do CTA final com data-origem="guia_<slug>";
   - presença no sitemap.xml e no llms.txt; nenhum emoji.
+No blog (/blog/<slug>/, criado por scripts/novo_artigo.py): as mesmas regras, com 500 a 1.100
+  palavras, data-origem="blog_<slug>" e sem exigir tabela ou lista numerada.
 Nas operadoras (/operadoras/<slug>/) e nos sistemas (/sistemas/<slug>/): as mesmas
   regras, com JSON-LD Service no lugar de Article, data-origem="operadora_<slug>" ou
   "sistema_<slug>", links para 2 guias e sem faixa de palavras.
@@ -352,13 +354,13 @@ def verificar(caminho, erros, sitemap, llms):
     if caminho_url == f"{VENDA}/index.html":
         verificar_venda(rel, bruto_html, p, t, len(ld), "\n".join(partes), sitemap, llms, erros)
         return
-    m = re.match(r"(guias|operadoras|sistemas)/([^/]+)/index\.html$", caminho_url)
+    m = re.match(r"(guias|operadoras|sistemas|blog)/([^/]+)/index\.html$", caminho_url)
     if not m:
         return
     secao, slug = m.groups()
     url = f"{SITE}/{secao}/{slug}/"
-    if secao == "guias":
-        origem = "guia_" + slug.replace("-", "_")
+    if secao in ("guias", "blog"):
+        origem = {"guias": "guia_", "blog": "blog_"}[secao] + slug.replace("-", "_")
         tipos_ld = ("Article", "BreadcrumbList", "FAQPage")
     else:
         origem = ("sistema_" if secao == "sistemas" else "operadora_") + slug.replace("-", "_")
@@ -375,11 +377,13 @@ def verificar(caminho, erros, sitemap, llms):
         falhas.append(f"FAQ com {len(ld)} perguntas (esperado 4)")
     if not p.tem_resposta:
         falhas.append("sem parágrafo-resposta (.resposta)")
-    if not (p.tem_tabela or p.tem_ol):
+    if secao != "blog" and not (p.tem_tabela or p.tem_ol):
         falhas.append("sem tabela nem lista numerada")
     palavras = len(norm(" ".join(p.texto_conteudo)).split())
     if secao == "guias" and not 900 <= palavras <= 1400:
         falhas.append(f"{palavras} palavras (esperado 900–1.400)")
+    if secao == "blog" and not 500 <= palavras <= 1100:
+        falhas.append(f"{palavras} palavras (esperado 500–1.100)")
     if "/preco/" not in p.links:
         falhas.append("sem link para /preco/")
     if "/conciliacao-3-way-postos/" not in p.links:
