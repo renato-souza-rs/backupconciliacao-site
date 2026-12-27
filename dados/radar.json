@@ -1,14 +1,54 @@
 {
- "atualizado": "2026-12-27T02:01-03:00",
+ "atualizado": "2026-12-27T12:57-03:00",
  "itens": [
   {
    "tema": "trib",
-   "titulo": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1JyRVBpaXpyRmNMZUtxMjluQV9uZTUwWEhuUG0zdEJzLTBnaVdldlhfeVJOU085UmV6eUwxZWNYZTJsME1LVWFkWVR0b09Nbllxd2s2NGl3Ni1kVEg2bXhqN3NKWXlPM3VucGhYOUlrU2lLajNYLXFDRUJPNGUtOXJOVWY1eTV1alF5N3JBNG5IQVlROUF3cl8yckE?oc=5",
+   "titulo": "Adiar início da reforma tributária é gesto de boa-fé, afirma Ceron",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzRVRXU2TUJXT0lwQzhzVWJjWDV4OUd0a19TN1h1SzBzNnMwZjBOMzBrMTZjYS16MHk2QTlsQURYaGlGUE9RTHk5OW9OSTQxUzBCT3U0VzQtRWE4dWVtUHBSX1VONFpleTY4dlE1OFY5QTh3MkxPRUNmNWJXMTFpaDNscHBrWDlZTTZydzRlV05VZENkaTNack0tQnB5clJleGlSLVRfZjY5ajYwN1VGNnRJMDZGSU5xTnlMaFJ30gHMAUFVX3lxTFB2VGZCNHhHSVIwbzFwckhvbFRCSGw4c1B3bDEwZExUc0lOOVhKeGhkSE9TU1E3RlJ2b0ZSSWZIUWUwTlpxb1Fmc0lVSGVycWdzNlZyLUhVel96MnBnaVVGRElfdk9pbDFZbnRsSlNvdEQwT3FVOFpWaVcwaGUwc04tMVQzRURZQVo1RE0xT3dJSlVGMFVBVDByX1NpbXRSSF9JNFFndk9mWlNpT1htU1Vjb0VPajlHR3lPcm9wS0dsMjFiZS1ZMXVZMUZJSQ?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-27T11:31-03:00",
+   "repercute": 11,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "São Martinho pode subir 38%, mas preço do etanol coloca recomendação de compra em xeque",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzI1eTc1XzlGNTdjdmttMW5PcVRMQWd5SzFZOTVXTF8wQ09mUUd1emVrY1h2aFBKaHlLVnhla3RISXh6LThGbXpVbVU1SGdnTm4wWkp6ZFUyelJfWW5kMlVfWllyZHdjSGFTc1BkLXpfcGRoV2x1cTh5V2ttYkIxSEQ5Tk9RbC10WEJpN19BTU5oVWN3OTVVci0zZl9oMjdlY2hMWFpRYTBYOGx6Mk1pbVlpTEI2Mk1VSDE0T0dwakQ5OE5yN256dGgzOWdfcTZwa05pOUMwaHpDdW9WNmpFN2hFRkNUZU0?oc=5",
    "fonte": "Estadão",
    "site": "estadao.com.br",
-   "publicado": "2026-12-26T21:07-03:00",
-   "repercute": 11,
+   "publicado": "2026-12-27T09:45-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "VW prepara Tera MPI 1.0 a etanol, segundo publicação; montadora nega",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVTdxUUlWdTdpOWFrSWE4SkxXMllsN1BxTFJEM2hjX0hrUXBZR1QzZnRfN2s1RndQMTh2VXoxUV9vREp5bFlVaV9lOVpqVDlHanZwTGpWQjlHcnlWUkYyTjZ6MVZ6OFNWa3phUHlBT3dTRk0wQzRHYV9LYTF0U3FhNnQ4QUoxT2hObGlWR0dKeVJSLXdUODIzZ3o0QmlXbWtoa0NJWmh1a0E1STNSMGliYUtNYVJSV1NjMDNlbHNmY1NGdTFCb1Y2aUdCVVZWZEdTdnpxc293?oc=5",
+   "fonte": "Estadão",
+   "site": "estadao.com.br",
+   "publicado": "2026-12-27T07:41-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petróleo a US$ 60? O cenário que pode mudar o rumo do dólar em 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUEzOVo1bHA1T1pqV1lRLXltTEVmdl9RZWwzUkgycGpoYzAzRXplMGdYT2RwQjFYTnRPNFdjdlE1R1FCanJZTHNfMzl3aDN5alhCTVpDZGpUWlRlZHJxLVVGVjMxUDNxX0hRX3VzWl90MHRKTDVJR3dJaGNwdklhVHhpQ3U0RTJhTWkyQVVwQkVEXzhrOEFmeEpGVllzb2s?oc=5",
+   "fonte": "BM&C",
+   "site": "bmcnews.com.br",
+   "publicado": "2026-12-27T07:00-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Campo de petróleo pesado na Venezuela pode elevar produção de 7 mil para 210 mil barris por dia",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSkwyTlJsSXlCdFhMaHYtbktjQzNCYXFNenktYTVaUU1KQU95VGxnLXk0MWxjeFpCMHFwdUNMUE1Gbk5hbVNuczBtd3FpaGF1SHZ3ZVRIbFJUWXlzd0FuY0VpbjRvV0V5ck8wejRsY0wtUlczUFJPYlY4elEwM0hHT21SM19EM1RKSERqZTVSS3lSeVM0aEQ0V3ByeWxLbktYdmRUc1Qxb2I0a1Z2Nllna253QjZnaG1LanA5bVZhcHhIZ3NLWE1WWFdJNFJkcHlfQURZMXdPVWVvZldycmdyRlhaeURtUQ?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "site": "timesbrasil.com.br",
+   "publicado": "2026-12-26T20:45-03:00",
+   "repercute": null,
    "dado": null
   },
   {
@@ -18,6 +58,16 @@
    "fonte": "CNN Brasil",
    "site": "cnnbrasil.com.br",
    "publicado": "2026-12-26T15:31-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Plataforma da Petrobras em Búzios atinge capacidade máxima de 180 mil barris por dia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0cyTGhEWWFEVy1FdkRHbmVBaEtJczdBTEdVTTJVLS10QWM3M25iNFFiSzdkSXFTUUJzT2NPSlNic2htT0pla19ncFo1NDRpbmQ0U0NmNEIyMmxsWWFFc0Q0SjFwbmRDZmY3R2dNemRBemtOU0lpZHZzeXAyX3FwWjVPd2gyQ3d6WU9Dd2RUQzI5c3NoS2EwR3JubTNBdFEwYmdzN0xjN08?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "site": "timesbrasil.com.br",
+   "publicado": "2026-12-26T15:30-03:00",
    "repercute": null,
    "dado": null
   },
@@ -33,51 +83,11 @@
   },
   {
    "tema": "comb",
-   "titulo": "São Martinho pode subir 38%, mas preço do etanol coloca recomendação de compra em xeque",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzI1eTc1XzlGNTdjdmttMW5PcVRMQWd5SzFZOTVXTF8wQ09mUUd1emVrY1h2aFBKaHlLVnhla3RISXh6LThGbXpVbVU1SGdnTm4wWkp6ZFUyelJfWW5kMlVfWllyZHdjSGFTc1BkLXpfcGRoV2x1cTh5V2ttYkIxSEQ5Tk9RbC10WEJpN19BTU5oVWN3OTVVci0zZl9oMjdlY2hMWFpRYTBYOGx6Mk1pbVlpTEI2Mk1VSDE0T0dwakQ5OE5yN256dGgzOWdfcTZwa05pOUMwaHpDdW9WNmpFN2hFRkNUZU0?oc=5",
+   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ085Z1B5Zm0teXlpX0Zkb3N5YzhIaVBjQndUQ2xCR0JrWkx3aG9hRjZrRUhwcV9neDcxZDA2SnF1ZHNiU3RpWXAxMjlxYkpHUWJweUo5dWFuWFlSWG1fV3d1NmgzbFVvZWNQVEtmNl9VSThFLWh0UUR3ZnluMU9RTUhhYTVOZVgwX0syVmdPTHdzT09TNHVONU9iUEh2Mm1CcklNaDVmSGFQLVQ4eFE?oc=5",
    "fonte": "Estadão",
    "site": "estadao.com.br",
-   "publicado": "2026-12-25T22:24-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Trump assina lei que autoriza a venda de gasolina com mistura de 15% de etanol",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0wzcFY0QUJVbkFfd1lLOE1FLTdmS2o5VGVPS05iam55c21ST0pLYzdDWjl4S1pYWUFaZkU4OVplVFQ3c25VcGs4R202VW1taWF2Sk91MFJQai1fSkF0TlpSUG9MbFM5VTEydktpUnNwb1lIVnpjOWh6NkpRSDNFaXVCTm5JSmZydzlnOV9xakpmbkZ3M0h0TC1VeVIyOWZZa3oyZkpjMUNZRGdYYUoyTGZfNHkxbXI4UE9HNmdfVHk3aFQ3VWsxdTZwTnk2Q2h5ek5LdEsxbw?oc=5",
-   "fonte": "Correio do Povo",
-   "site": "correiodopovo.com.br",
-   "publicado": "2026-12-25T16:49-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Empresas podem aproveitar créditos de PIS e Cofins na CBS",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFI0MmNHRDNjUTh6YzM0SWI0U19ZX05nSlhtQU1OeUdTbm9QeUV0c015QmNIYldXMWVsX3QzcmxhcHhheHFnYTBCd2ZWM2pWOXZnTndUQXdSb0hsbDI3WU5wQ0l2S3R6cUdSTDZqSU5aNk5KRVRrUjEtSFBBUTBLa1BUcW1obWZEQjFjQndaSWVLVGtiLW83bG5tUXhadmtGOTdJ0gGjAUFVX3lxTE4wUjQyY0dEM2NROHpjMzRJYjRTX1lfTmdKWG1BTU55R1Nub1B5RXRzTXlCY0hiV1cxZWxfdDNybGFweGF4cWdhMEJ3ZlYzalY5dmdOd1RBd1JvSGxsMjdZTnBDSXZLdHpxR1JMNmpJTlo2TkpFVGtSMS1IUEFRMEtrUFRxbWhtZkRCMWNCd1pJZUtUa2Itbzdsbm1ReFp2a0Y5N0k?oc=5",
-   "fonte": "InvestNews",
-   "site": "investnews.com.br",
-   "publicado": "2026-12-25T12:02-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN2g1a3FPa2xNUXRBTVBaTkVHbUdRYnJmUzREMzMxTWhGWWk5RGpyVWJ3aEJaeVV1UTNaMVJHN2VMYklWX1YtT1RudDA0WVkxWjB3UlM0ZlNKSDVjMi1MVzVzMzlKTGdQRnZrckt5eTh0dDY2SElaVGpzOVZPd2ZJVEZ3S1c5N0lhRk1fM0JFSG10NDFRenlVVm9OZGFzb2tobUpSNWhsNXd3WUlBRnV1WDV1S0t4aHJwRXdiX1pzMXY1RUVSV2FBTnc2OA?oc=5",
-   "fonte": "Consultor Jurídico",
-   "site": "conjur.com.br",
-   "publicado": "2026-12-25T07:02-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Demanda por etanol marítimo no Brasil pode crescer 100 vezes em 2027",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWxualFCOTVQUFJwVFFDX1YyOGkwcXpaSDdtUjBHLWpMam9GdzctU1JqVHpSWHg0UGJJSnoyZG40VnZyVmtXb25mMG10clpzdjVJTDVjNXVkVlU5QWNveEZFRUk2TXI4ZExyYTdBUVRRbnY0X3RXWUxReUNqbVhtNE1jMDdNd3RIbE5CSDRESmxMM2pZdUtrZUladlRyQnoweWRBVnpB?oc=5",
-   "fonte": "CNN Brasil",
-   "site": "cnnbrasil.com.br",
-   "publicado": "2026-12-25T04:30-03:00",
+   "publicado": "2026-12-26T13:31-03:00",
    "repercute": null,
    "dado": null
   }
