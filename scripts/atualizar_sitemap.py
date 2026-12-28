@@ -2,7 +2,7 @@
 """Põe no sitemap.xml a data verdadeira de cada página (só biblioteca padrão).
 
 O lastmod de cada endereço passa a ser a data do último commit que mudou o arquivo
-FORA do <footer>. O rodapé é igual em todas as páginas: um link novo nele daria a data
+FORA do <header> e do <footer>. Os dois são iguais em todas as páginas: um link novo neles daria a data
 de hoje ao site inteiro, e data que não corresponde a mudança real faz o buscador
 ignorar o campo.
 
@@ -44,15 +44,15 @@ def arquivo_da_url(url):
     return rel + "index.html" if rel == "" or rel.endswith("/") else rel
 
 
-def sem_rodape(texto):
-    return None if texto is None else re.sub(r"<footer\b[\s\S]*?</footer>", "", texto)
+def sem_menu_e_rodape(texto):
+    return None if texto is None else re.sub(r"<(header|footer)\b[\s\S]*?</\1>", "", texto)
 
 
 def data_da_mudanca(arquivo):
-    """Data (AAAA-MM-DD) do último commit que mudou o arquivo fora do rodapé, ou None."""
+    """Data (AAAA-MM-DD) do último commit que mudou o arquivo fora do menu e do rodapé, ou None."""
     for linha in (git("log", "--format=%H %cs", "--", arquivo) or "").splitlines():
         commit, data = linha.split()
-        if sem_rodape(git("show", f"{commit}:{arquivo}")) != sem_rodape(git("show", f"{commit}^:{arquivo}")):
+        if sem_menu_e_rodape(git("show", f"{commit}:{arquivo}")) != sem_menu_e_rodape(git("show", f"{commit}^:{arquivo}")):
             return data
     return None
 
