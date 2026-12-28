@@ -804,7 +804,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Getnet na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -853,7 +853,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Cielo na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -901,7 +901,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Rede na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -950,7 +950,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a TicketLog na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -997,7 +997,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a ValeCard na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -1044,7 +1044,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Alelo na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -1091,7 +1091,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a Pluxee na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -1133,7 +1133,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir o Shell Box na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -1178,7 +1178,7 @@ Não. Ela só confere, e os dados são tratados conforme a LGPD.
 
 ### Quanto custa conferir a CTF na minha rede?
 
-R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação, sem fidelidade e sem multa (para encerrar, avise com 30 dias).
+R$ 150 por posto (CNPJ) por mês na conferência de cartões, para as operadoras do contrato; sem implantação e sem fidelidade (para encerrar, avise com 30 dias).
 
 ---
 
@@ -1300,7 +1300,7 @@ As medições citadas vêm de dados históricos de redes clientes, anonimizados.
 1. Só conferimos: não alteramos, não cancelamos e não contestamos nada em nome da rede.
 2. LGPD: o tratamento das informações da rede segue a Lei Geral de Proteção de Dados.
 3. Use e pague após 30 dias: a rede usa o serviço na própria operação e só então começa a pagar. Garantia de 7 dias: se não servir, não há cobrança.
-4. Sem fidelidade e sem implantação: licença mensal, sem multa; para encerrar, avise com 30 dias.
+4. Sem fidelidade e sem implantação: licença mensal; para encerrar, avise com 30 dias.
 5. Preço publicado: R$ 150 por CNPJ/mês na conferência de cartões, R$ 100 na conciliação bancária e R$ 250 nas duas. Veja a página de preço.
 6. Recuperação de perdas (serviço à parte, com contrato próprio): 10% só do valor recuperado e comprovado pelo relatório da operadora. A rede pleiteia; nós produzimos a prova.
 
