@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-31T14:02-03:00",
+ "atualizado": "2026-12-31T20:18-03:00",
  "itens": [
+  {
+   "tema": "trib",
+   "titulo": "Receita divulga cartilhas de orientação sobre reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXVrejBYeFZSZTdlZlNKcDZJbmMzT2hnOWY3bng0RTh2c3JibTdVVThqWnRQVExoNVdwTkdMRWdqbklkNGxmM3lBLTZUbEFhZ1hhbTh2QlFxdzVEU3RxVDE4dGN4aVdOd1hMT0xMN2ZWOE04U0l2NWlBc2NibDAwc1FpcTBBSDNtWUpnSVB2VjdSOTV0M003ZFhOOVBENDlBNE41N0dIR0NkOEZfOGRYb0FoMDU5b0lrckJRY01n0gHMAUFVX3lxTFB1X2VmV3dHZEtpenB3eDhZNm9hS3lWejBzMmpWeHF5ZlRDZHUtUFUxR2Y1S2JzamU4eFhYUEo1aFlMOHloNHhwcEM3MG0zV3NWN1BZSVN4c3Z1dXVQQ0pJMjhnZURXVHBlaDRaVFJuMzhoamVoZ3Bnd3ExUXRDYUNJZzlIMGE0YTlKVkRGLUt3SzRTMjg0NnlZSVhoZ2tlRXlUc25lZlFxcndEblphOU5qRE5PWEZIX0pzMXZiVTc1cExTdl9zRWY5RWNpWQ?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-31T18:36-03:00",
+   "repercute": 11,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Petróleo cai mais de 3% após alta inesperada dos estoques nos EUA | Finanças",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWhET2pWNEFHdldmbXhSVThPZmFQWElKcHRKa2JOMmFWSXJSX1pDZ2dvWW1jMTl2Qlk4eGRqV0MxWlg5Mmd3OUhXaGU3d2tqZGdPeDJmOHh1a19wUnBqOTFvYUlNSFRxb21xdV8zODRtNEthczh5RHJyeTNvT2lfSUgyb25sMHlZQmo2MUVOWkVQQUl5MDlfTDhBVDhYdEZrbkdtb0xXVkRkRFZES2dOLVptNWx4dDdLaEdWMFktd2xISFItQk03TA?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2026-12-31T18:00-03:00",
+   "repercute": 8,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1hYRUx5R2ZmRE5rUHFldzRBRlptam5LRUFRZ0E1MUJoY3cxRnU2aEFaQnB4YmZ2cVdCUy13UnNLbFFJOVBGRVhiRDQ0X1h6dWxvdE1SQmlxWnBmNzJ6UkZEODNlaDVVWmFIcVpSSF85OGxXVVBRU1ZQcGRuQmVPZlRBUEROQUJCZkdNa2xLLXVhUlAwSDhTYnBkNmNTVUwzdkZqR1MzcGxRMDhaRm5SUFZkRXppcV9BNDM3Si12eVdDQQ?oc=5",
+   "fonte": "Gazeta do Povo",
+   "site": "gazetadopovo.com.br",
+   "publicado": "2026-12-31T17:45-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "trib",
+   "titulo": "Simples Nacional: regra antecipa imposto sobre recebíveis",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0VZT2Q1dXdxNkp3SGRlbmtvWVJzSG9hNW5OMkNpay1fRm5kYVRTY2tkbWgzX2szZG9CazdrUFZ5RU9QSmpycXpsXzJlR3BERGJzMFY2aFNpS1BpNHd4MTlQd0pCTWlfVXRCdVU4VG5wb1VjdFJBVDVMdUNLYzVoY0lPNjZyblB6NnF4dE5zQnlOeGpabmlOT2ljUU5fckZGWkE?oc=5",
+   "fonte": "Portal Contábeis",
+   "site": "contabeis.com.br",
+   "publicado": "2026-12-31T15:15-03:00",
+   "repercute": null,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbTEyZlFkT3hBUHVjWnNOLXhtVHo1M0RPNWtfLXpfUjM3ZTJJQ2dReDNtc0trLXdsQU9ySnFwTWdOSEpXLTdqVnZPUU92emxqbEhPRE1zaXhSMDJtWUxrVDV3T0p4M1ZqNXhyb3JWRE5lOHVETlhYQVZHODZiQktjQXNWTjlIc203ODBSWkxVLURzRXZKZDFYUm9ZUEtlc2ZZc1NlV2lsNFpETDRhdVhTYXhtcHJVTlhnMm9Ld1lSWXdmaWZnWkJlMlVlUmd0bllyTGp2R00xT0Fud2hDbU55RVZmTW5VZnRNVmZ6VNIB-wFBVV95cUxQVTVxT2xkWUh3Y2lncmlvdXZWVTRQS1pVQnhqVkFaNW9jYzVUUmNYYzE2QXNLZGNyUWJkc1JGQjVST2dha3l0cWlGbjhsNmMzMlVwVVRUQmt2RFNpcHV0N0F2RTJjNjR1QW5VN2pNRFJoVUNEb0g1YllNYWdfLWFqWHVnSEJBamVlbWZwQzVTLU9nWU4zUm5KRFBUNGpsMFNpOFhZZEZ6MlFmQkpod2lqVWp6RnVGYUZ2WTRCdjdNQWs3b1RSaFE3aDZXTWs2bmgzU0FOOFFJMmxQUHI5LUdWdm16VlYwNnJzY3FPU21mdEZaSkVPX0M2ZjZGcw?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2026-12-31T14:13-03:00",
+   "repercute": 4,
+   "dado": null
+  },
   {
    "tema": "pag",
    "titulo": "BRB entra no segundo dia com envio de PIX indisponível após 'ocorrência de segurança'",
@@ -13,32 +63,12 @@
   },
   {
    "tema": "comb",
-   "titulo": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbTEyZlFkT3hBUHVjWnNOLXhtVHo1M0RPNWtfLXpfUjM3ZTJJQ2dReDNtc0trLXdsQU9ySnFwTWdOSEpXLTdqVnZPUU92emxqbEhPRE1zaXhSMDJtWUxrVDV3T0p4M1ZqNXhyb3JWRE5lOHVETlhYQVZHODZiQktjQXNWTjlIc203ODBSWkxVLURzRXZKZDFYUm9ZUEtlc2ZZc1NlV2lsNFpETDRhdVhTYXhtcHJVTlhnMm9Ld1lSWXdmaWZnWkJlMlVlUmd0bllyTGp2R00xT0Fud2hDbU55RVZmTW5VZnRNVmZ6VNIB-wFBVV95cUxQVTVxT2xkWUh3Y2lncmlvdXZWVTRQS1pVQnhqVkFaNW9jYzVUUmNYYzE2QXNLZGNyUWJkc1JGQjVST2dha3l0cWlGbjhsNmMzMlVwVVRUQmt2RFNpcHV0N0F2RTJjNjR1QW5VN2pNRFJoVUNEb0g1YllNYWdfLWFqWHVnSEJBamVlbWZwQzVTLU9nWU4zUm5KRFBUNGpsMFNpOFhZZEZ6MlFmQkpod2lqVWp6RnVGYUZ2WTRCdjdNQWs3b1RSaFE3aDZXTWs2bmgzU0FOOFFJMmxQUHI5LUdWdm16VlYwNnJzY3FPU21mdEZaSkVPX0M2ZjZGcw?oc=5",
-   "fonte": "O GLOBO",
-   "site": "oglobo.globo.com",
+   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEZtTmpVVW9nSk9YaERMaWFrSFFfT1l0MGVFVnEzM3Y1cFAtR3VlZEUwY2pUd0hKZ2hkWFVyY0NKUUxKZkU1bFFTZUUyOUlHWFVvS01WcVo3a3o1Nlg1X2dfeE1rWGZBQjl1UWZXT1p4TW1CLUlJUjZhbWgxZ1J6eEx5aTNrZ0VPTG9aNVIzQ1YydmJjY3R0dlJqcGtRdGtGak1XZnlnSlR2UElaU2dSWC1tVU1jeVpNTUg1bnktZVZtWHg5RVE?oc=5",
+   "fonte": "Agência Brasil",
+   "site": "agenciabrasil.ebc.com.br",
    "publicado": "2026-12-31T11:52-03:00",
-   "repercute": 6,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Editada MP que dispõe sobre apuração e rateio da subvenção a produtores de etanol",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT00wcEZhWnlKMGVRR1pFUU1fUFBaLXpKQnNRXzUzTnUxanVvVzlMNDY0QURsTVZZbldLdml5dkZ5S2ZpdFB6ODNVazBodWdVVG40RVVQLTE0ckE4V0gyb1ROSW9IdUQyd1FCZnQ2dXVCN185Z3dZd3daZmNoMEVjWnlXcTlJaDFEMk5xSGttUW1qWXltdVpnVmJSMDhXUjN4S05MM1RYZmoyVjdZaUJ3Ul9JY1gzRXV6Z3F2U1EzNUxlY3JZbUN0WHRLYmdJTm56eC1IeE45QUpKY2hsRk5JTTE0NUlPUDYxMnpfNg?oc=5",
-   "fonte": "UOL Notícias",
-   "site": "noticias.uol.com.br",
-   "publicado": "2026-12-31T11:38-03:00",
    "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Receita e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM0tXV05tVFFFaHlBQUN4N1FkQkYyOXhTWEZfTTdpa1ktYW9WNGsybkE0SHB5cTltMU9LR1BvZmZNQTFRUk1SZXVTNlNFSUFnVFRpdG53UG9HSmVMOUN4T0pEb1pvVWpKd3hnR3FHd3UzNEV2b25Zanl4bFNIVnhRMkh2c1FRaV9VQUI4T1F4c2lKSHNQZDBHb0lFRTVIbDBMTUVhSi1MakRxTzVmekMyMXY3NmtIZlJveFdqNmtZRFdIRU11SjJOaE0wa09NeFpsYnBVT2Y4bURlWm5YRko3Szg1TnlwZEXSAfYBQVVfeXFMTlFNMlpVdXNSb2FPUXI4M2F2QkRUX093SUNSb1E5eVFlZUo4WlhwV2ZScFlqdDFUa3NEenU1a3dvMmRXUTl1cXNNUEhYZ1VvUDJwckFtSF8ya18zZWFnb3ZDaDhUS21ZdGhLNThGTEJYcnhnYnczblViUzRuQVZrb2pKZTJ1NFdCNkJnRFBUcjBsZEF1V0dvZ0dvUDZ2bmRUY3FsNHlHdXFJNDlMRndZUkRjMmVzajQ0Sm5sZEhlbHh5djh6bU52bXF4d0FId2FidU9vQUVWM3k1SEZNLUo1TFhROVYzVEp4NVlWc0JxSlN4bW42YjRn?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-31T10:31-03:00",
-   "repercute": 9,
    "dado": null
   },
   {
@@ -48,37 +78,7 @@
    "fonte": "CNN Brasil",
    "site": "cnnbrasil.com.br",
    "publicado": "2026-12-31T10:19-03:00",
-   "repercute": 7,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Rendimentos dos Treasuries têm alta firme com petróleo e aperto monetário no radar",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1R5RnNiSlNRLVUxbEZucUVqUGlJdHMtMmpLSnBIOXY2TVFtN1ZYMjNjaFpwc3NpRW96b08yaVQ3Z3VtQmNCQlkxZG1RbFN5enRtTWk2YWlVSkZ1Q1YzREZudWtmYVlGMm9za05KTGZTakl5bXh5cXRpbDVWQnBkcENHV2QtejlBWEdMS3paelhTRWNSVnctTW5DNkZLV2JZLXozTFl4UE53cVkzYkF2WWZsR0pBUGJaS1lJbVFFd1d4VzNUUzhwNnY5NGZ4bW5kZVY00gHiAUFVX3lxTE9QeE5BYVM4Zm04b0tzTmVWWEZVQnNaaGtoWXVzQ1gxTWVveXNJalFxMHJRZ3RMZHNnYkJWRGg0eE5va2JWcmQySS1XUmxZMFBKdi0yR2toNFRMVzRZc1hKYXpDZWl6c29CODNaaWVUYnhWeTFwdHhMZmRSN0dpaUdWWGFLcWRWVHBlSmpCeDZRTHNiTlFXS3Z2WDM2aVBmUHR2ZUFORjZnUWNOZm9ReU1VWHJ6TTZlSnc2aUZfVEFPZTNwcWpFeTRoblE1ZzBrY3dtSG9NWndBeVlESW5Eb2Nlenc?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-31T09:41-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Petróleo cai mais de 3% após alta inesperada dos estoques nos EUA | Finanças",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWhET2pWNEFHdldmbXhSVThPZmFQWElKcHRKa2JOMmFWSXJSX1pDZ2dvWW1jMTl2Qlk4eGRqV0MxWlg5Mmd3OUhXaGU3d2tqZGdPeDJmOHh1a19wUnBqOTFvYUlNSFRxb21xdV8zODRtNEthczh5RHJyeTNvT2lfSUgyb25sMHlZQmo2MUVOWkVQQUl5MDlfTDhBVDhYdEZrbkdtb0xXVkRkRFZES2dOLVptNWx4dDdLaEdWMFktd2xISFItQk03TA?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-31T09:29-03:00",
-   "repercute": 4,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmloVmRWLW9NVFEzdWR6UzgyUThzR2lXN0IyOEMyQkJPcE5Lb05YNzZ5NmQ4ZGs3SWFuYlFYU01ZeHVtR1ZDTGxkSFFuNEJXbVN4aUwyakttLWZMSlROSF9XQTlmNTd0NzdXa3kzaDVQZVNuSnEyejZ6N3hRS3ZRUFlTN2l0UGNZSzZMWlRWaFRFTnVaNDBMd3BYcGhTQmZLeE1KeWZKZDlzWTZfM2RWbncwYlQ2R3JHajNzaUdYbk8tYjlDSWJjZjhHWHlCUDBHVFlDWlJZRlktWUtMR1NpU2Z3SjgwRGJ6TmpRRHlJQ2dlN2xVM2k0VDhMMG9lRnA4M2hBWmN3TUF5dDA?oc=5",
-   "fonte": "Governo Federal",
-   "site": "gov.br",
-   "publicado": "2026-12-31T09:07-03:00",
-   "repercute": null,
+   "repercute": 6,
    "dado": null
   },
   {
