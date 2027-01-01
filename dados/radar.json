@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T14:12-03:00",
+ "atualizado": "2027-01-01T20:24-03:00",
  "itens": [
   {
    "tema": "comb",
@@ -7,8 +7,38 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnNfTEp2SUhvNW5MLWdmeFA5VlBoSnUyUGdIVFE0VTAwRWtlNnNIQ2MzOTlVTVVnTWZCVmRXd1RFakVfeEVhMi1heU03ZVc3OUJyN3VLSEdyb3dibW8xM0hGRmlmNnNrcU1rRjNmOTcxOXJWMndfUm9WV0VHZ1liMjFpRU1YdFQ3b3ZXeVNRRG5WbUFtd2FmbnhHUWxCams?oc=5",
    "fonte": "Estadão",
    "site": "estadao.com.br",
-   "publicado": "2027-01-01T13:33-03:00",
-   "repercute": 3,
+   "publicado": "2027-01-01T19:56-03:00",
+   "repercute": 6,
+   "dado": null
+  },
+  {
+   "tema": "trib",
+   "titulo": "Reforma Tributária: 77% das micro e pequenas empresas mantêm opção pelo Simples, diz pesquisa do Sebrae",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON1FqdEV3VEVlOF8tYzNkZllhZzVBdkd6X2Jmak5IcFpkRVhuZzRPalBMY0hKRGRoTXJ5S3dNSzZWQWYtc2hZRGZCaEVhWTNSTGlndE40aDk4dVJuQm1VMmFjSWROZW9kWV9vSnhKVjZCa3FTUm1VQ2xtRVVBSGJyWHRUbWMtbmg0SE0xZ2FSSVU1U1JFbVZJOEhpeHV5MGlUY0dUQ3puWTJ6TmZESVZLSHQtX0NEOFNUWWRXbm1reVk1UGFVQzdGRGxUY2hrVVJZeW9HeENrYzluaXFGWFc4UTJlTkE4WWc5dkdmMDk1elhYV2dwck9zRGxhcUh0LVZq0gGPAkFVX3lxTFB4WWVhQXNyS2xqd1J0d1BrVHIwV2M2cVRnVkdBeHptQ2k0QThLZ1ZQX1NRYUJ0ei1xVUE5NGRpdjFEaEhLdHRWU0Qxa1JreWh2cXFRcFdZSC11Y201dHB4dWVpdHpmeUZKaVA0alV5MEgxNlNRcE5nWllfUE1IS1hzVTUxUE0zR1V1dlNSN1JQRnpJbzdORkNXYmlBM3pwZjQ0OGFqUF9LV0FFY2hyTTJkNUFSOXhSeXpwZEhIX3VwNDhRcTZWdjEzSWVib09ZSmQ3SVltSDdhUXA5N1czUkNma3BBS2VWU3JoWnlVV0VHM19qcmUwbXU1WnJDbDVBdkVVNUt4dklMNUFjOHg2NE0?oc=5",
+   "fonte": "O GLOBO",
+   "site": "oglobo.globo.com",
+   "publicado": "2027-01-01T19:42-03:00",
+   "repercute": 11,
+   "dado": null
+  },
+  {
+   "tema": "comb",
+   "titulo": "ANP define metas preliminares redução de emissões para distribuidoras de combustíveis em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPXy15NUMxX00td1lTN05HeERWV1BUbnVnYURLSk50akt0UnEwVUpPQ1lBaWxWRzJBZG5yTURLZ3pQUzlxelpvTVBBZEVNZEhTU2dCNGp0M19XaEpaZDdqUFFOanhYRnp4Ukt0ek4yS1lENWpsRS0tSlAydDFHRzhnaGU1QkJucWhFRFlSc2psM3pVcnM4SjdIUkNFdHdRZWF2Uk1aZ19zNzBxRGpzVTVEMFVlc1NmbVpkbUdReDBPNXVCeVlnRzU3SzVPMjBBd3NKMjZ1VTQySzN0cnFsSGfSAewBQVVfeXFMTTBhWGxXSlk0MjRfWkxwUEQyeEtFS0pMRjVCc0N1cElHdWVPNzhvaVJUYnQ3WFc2LUdISkVvcXJ1TmRRaVZGcGo3TXl5WGFZbUZnXzBxaDVsazJteHVBU2NpcjZYZGk1bi1zNzZEU2thT1hWMXlmSXhOQkxJS1VTSFkxU3JYVWotbi1CaGVmdDlTbm9VMHFseW9IaUctbzRkeDVDZzROVVowanR0bTltSnhKek9QUmRQaU1MQmxOUkVrYTlUajFGTVN3b1VNNkdhUk41TVUtUGNUY1R4MlN5Q2tUcEM2R2t5dzFjTGk?oc=5",
+   "fonte": "Valor Econômico",
+   "site": "valor.globo.com",
+   "publicado": "2027-01-01T17:01-03:00",
+   "repercute": null,
+   "dado": "ANP"
+  },
+  {
+   "tema": "pag",
+   "titulo": "Bancos passam a analisar dívidas antes de conceder crédito rotativo",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVgtRmR4NzNJcTM3eDlyOHZ3NG9rUkRZS2FKbUJWbWRHMWdabzhFb3A2SVlvWXBYenNhUUNzWUZLUGR0RE5aZHNTZm1ja0xBbUpMOThCSmVaQVBmVlR2VDNmSlVSeTN5MDRXdlM3NkhRY1UyYUc3aVBSMHA3NlRuN1MwbDVUSXlzSTkzMnlDNzBneUpuZTRpcENXbzNVTnEtVlZzTzVSN2prVWZ6b2gzMU1xbDNEWVVwMFdqcjZSOHRJZlNQdVhQYWtvVmNjMkxfRC1oNXk4d0FlQTQ?oc=5",
+   "fonte": "Agência Brasil",
+   "site": "agenciabrasil.ebc.com.br",
+   "publicado": "2027-01-01T16:49-03:00",
+   "repercute": null,
    "dado": null
   },
   {
@@ -19,26 +49,6 @@
    "site": "www1.folha.uol.com.br",
    "publicado": "2027-01-01T13:29-03:00",
    "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "pag",
-   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlRXQjF1NmlRdUlHbk42QUpXNW5NQlptMjBBQkU1NXhfSkM0c0FCU0k4RWFFejVKY1VoN1pWMXI1b3BUbWtGTVczcUNSSkRiQUE0dzRFZW5UbGl4b0ZZVnF2cXFTdHhpUzR0WUJ3TGo4ZXVITExWRXVJXy1QSS1KbEs3V2FrcmpJLUVTX054allPd2x3RUdNbWc0ZEhWeDRYSzAzRUZmbFdjZ2huU1FNY1ZLbw?oc=5",
-   "fonte": "Agência Brasil",
-   "site": "agenciabrasil.ebc.com.br",
-   "publicado": "2027-01-01T12:01-03:00",
-   "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "trib",
-   "titulo": "Reforma tributária: o que muda com o adiamento? Veja 10 perguntas e respostas",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBIc0JUOVVXZFRhWEQ0R0drTHdjdTRfR3JRS3I3RC1KS1plLWdiRmV3T3g5ZmRXWXZYWllzcC1hNno4RGVOT2RwRDFyQk12QkNpUEl2SHFER0l6dGY4UVpueDRzYWdHa2pqOTZVcHBYMEo2M0pzYjkyM3FCR0dOQS10aHNIanA5VkVKa1FnQS1GUFJzUkk2eWdhM2dkUTBKeFJheVdn?oc=5",
-   "fonte": "Estadão",
-   "site": "estadao.com.br",
-   "publicado": "2027-01-01T11:11-03:00",
-   "repercute": 13,
    "dado": null
   },
   {
@@ -63,12 +73,12 @@
   },
   {
    "tema": "comb",
-   "titulo": "Petróleo cai mais de 3% após alta inesperada dos estoques nos EUA | Finanças",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWhET2pWNEFHdldmbXhSVThPZmFQWElKcHRKa2JOMmFWSXJSX1pDZ2dvWW1jMTl2Qlk4eGRqV0MxWlg5Mmd3OUhXaGU3d2tqZGdPeDJmOHh1a19wUnBqOTFvYUlNSFRxb21xdV8zODRtNEthczh5RHJyeTNvT2lfSUgyb25sMHlZQmo2MUVOWkVQQUl5MDlfTDhBVDhYdEZrbkdtb0xXVkRkRFZES2dOLVptNWx4dDdLaEdWMFktd2xISFItQk03TA?oc=5",
-   "fonte": "Valor Econômico",
-   "site": "valor.globo.com",
-   "publicado": "2026-12-31T18:00-03:00",
-   "repercute": 6,
+   "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JScjd1RlRYSEFYV0JnVEpCVTl2MWx2T3lkQjlaZWpiZTBSdGRXXzRiUy1NTW9YZ3IyM1hKWFhDRk54QktWbjhXeXNEUkFsVjJBSVQxWUQtT09Lc0xFUGFta2d5ZHZVOUhtYnVFeXZCbXYyZTc4bG81QVFZbDRYZHVsQnVjcmtSQ2tvVFBfYW9ubnVkYW1TR2RuMXVsRWVvc3ZKUlNOLTJMc3JiaENicGdkbUVsdWl1bWF0bjV6Q08?oc=5",
+   "fonte": "CNN Brasil",
+   "site": "cnnbrasil.com.br",
+   "publicado": "2027-01-01T03:18-03:00",
+   "repercute": 4,
    "dado": null
   },
   {
@@ -79,16 +89,6 @@
    "site": "g1.globo.com",
    "publicado": "2026-12-31T11:55-03:00",
    "repercute": null,
-   "dado": null
-  },
-  {
-   "tema": "comb",
-   "titulo": "Petrobras recebe R$ 14,86 bi de programa de prevenção ao diesel",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlfZloxQ1JHT0Y5RFpXNFJubWxsakdNc29ISjlHSnFNNEdaSE9NN3lPVjdsWEdDSTI1dFBCbW9NYlRKSnlPalBTb1N5WmcwZkI2THNvUE5tY2xRdUNmWW0wV0N5RHpPN0otUGQ2NFlHLVRPcXBuYmstblBUSVFWU18zSWJNbjJOY0FCZlByTVQ5anF5M256Z29YTEcwdw?oc=5",
-   "fonte": "CNN Brasil",
-   "site": "cnnbrasil.com.br",
-   "publicado": "2026-12-31T10:19-03:00",
-   "repercute": 6,
    "dado": null
   }
  ]
